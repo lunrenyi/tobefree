@@ -20,6 +20,7 @@ criteria:
     - No copyrighted books are bundled or distributed.
 tools:
   - calibre
+  - solopdf
   - koreader
   - thorium-reader
   - sumatra-pdf

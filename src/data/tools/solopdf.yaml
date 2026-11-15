@@ -1,36 +1,34 @@
 name: SoloPDF
-accent: '#4A7C6F'
+accent: '#2563EB'
 initials: SP
 category: office
 price: free
 license: 'MIT'
-website: https://doaipm.com/zh/products/solopdf/
+website: https://solopdf.doaipm.com
 download: https://github.com/zhitongblog/solopdf/releases
 repo: https://github.com/zhitongblog/solopdf
-featured: false
+featured: true
 selfMade: true
 added: '2026-07-05'
-tags: [pdf, 阅读器, 标注, 高亮, markdown]
-platforms: [macos, cli]
-badges: [open-source, no-ads, no-tracking, offline, no-signup]
+tags: [pdf, 阅读器, 标注, 高亮, markdown, ocr, 脱敏]
+platforms: [windows, macos, linux, ios, android, cli]
+badges: [open-source, no-ads, no-tracking, offline, no-signup, cross-platform]
 tagline:
-  zh: 本地优先的 PDF 阅读器，高亮即笔记
-  en: A local-first PDF reader — your highlights become notes
+  zh: "高亮自动变 Markdown 笔记的全平台本地 PDF 阅读器与离线工具箱"
+  en: "Local-first PDF reader & 20-tool offline suite where highlights become Markdown notes"
 description:
-  zh: 免费、无广告的 PDF 阅读器：你划的高亮会自动生成 Markdown 笔记文件，还能按文本指纹在 PDF 更新后重新定位。支持表单填写、中文搜索、暗色模式与加密 PDF。MIT 开源，零遥测。
-  en: A free, ad-free PDF reader that turns your highlights into Markdown note files automatically, relocating them by text fingerprint even after the PDF updates. Handles form filling, Chinese search, dark mode and encrypted PDFs. MIT-licensed, zero telemetry.
+  zh: "免费无广告的跨平台 PDF 阅读器与 20+ 项全离线文档工具箱：划的高亮实时存为普通 .annotations.md 笔记；内置本机 OCR、扫描件自动纠偏与去阴影二值化、合同闪烁像素对比、框选公式转 LaTeX / 提表、底层真脱敏与 56 工具 MCP。MIT 开源，原文件永不修改。"
+  en: "Free, ad-free cross-platform PDF reader and 20+ offline document tools: every highlight saves as a plain .annotations.md file; ships on-device OCR, scan auto-deskew & Sauvola binarization, visual blink diff, math-to-LaTeX & table snip, true redaction, and a 56-tool MCP server. MIT-licensed, strictly copy-out."
 review:
   zh: |
-    读 PDF 时划的重点，大多数软件只是把它存进自己的私有格式。SoloPDF 反过来：每一处高亮都变成一份
-    你能自由带走的 Markdown 笔记文件，而且用文本指纹追踪，PDF 换版后还能自动对上位置。
+    读 PDF 时划的重点，大多数软件要么直接改写 PDF 二进制，要么锁进私有数据库；而处理扫描件、合并拆分或涂黑脱敏时，商业软件弹广告收费，开源工具又常需要挂 Docker。
 
-    它免费、MIT 开源、零遥测，处理全在本地完成，没有上传、没有水印、没有付费墙。同样自带 CLI 和 MCP，
-    能被 AI 直接读取和导出标注。这是我们对"读文档也该自由"的回答。
+    SoloPDF 把这两件事用 ~24MB 的原生应用（Windows / macOS / Linux / iOS / Android 全覆盖）一次解决：每一处高亮、便签和框选截图都会实时保存为同目录下的普通 Markdown 文件（`.annotations.md`），用 SoloMD、Obsidian 或 Git 随时编辑管理，三重锚定算法让 PDF 重新导出后也能找回原位。
+
+    同时它内置了 20 多项纯 Rust 离线文档工具（17 步批量流水线、扫描自动纠偏、Sauvola 去拍照阴影、红青叠印与 A/B 闪烁对比、框选公式转 LaTeX、框选提表、跨论文 `#标签` 综述导出、指令级真涂黑脱敏、数字签名验签与本机离线 OCR），严格遵守 Copy-out 原则永不改坏原文件，并自带 CLI 与 56 个工具的 MCP 服务。
   en: |
-    When you highlight something in a PDF, most apps just lock it into their own private format.
-    SoloPDF flips that: every highlight becomes a Markdown note file you can freely take with you, and
-    text-fingerprint tracking keeps highlights anchored even after the PDF changes.
+    Most PDF apps either mutate your binary PDF or trap your highlights inside a proprietary database, while desktop scan cleanup and redaction tools demand subscriptions or heavy Docker setups.
 
-    It's free, MIT-licensed, zero-telemetry, and everything happens locally — no uploads, no watermarks,
-    no paywall. It also ships a CLI and MCP server so AI can read and export your annotations directly.
-    It's our answer to "reading documents should be free too."
+    SoloPDF solves both in a ~24 MB native app across Windows, macOS, Linux, iOS, and Android: every highlight, sticky note, and region snip is saved right next to your document as a plain `.annotations.md` file — ready for SoloMD, Obsidian, or Git, with triple-layer text-fingerprint anchoring.
+
+    Under the hood, a pure-Rust copy-out engine powers 20+ offline tools (17-step batch pipelines, auto-deskew, Sauvola shadow removal, Red/Cyan pixel & A/B blink diff, math-to-LaTeX & table snip, cross-PDF `#tag` literature synthesis, true content-stream redaction, X.509 signature verification, and on-device OCR), plus a full CLI and 56-tool MCP server.

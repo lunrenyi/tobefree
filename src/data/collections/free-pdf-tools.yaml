@@ -17,9 +17,9 @@ criteria:
     - Local or self-hostable processing is preferred for sensitive documents.
     - Strong watermarking or aggressive pop-ups are avoided.
 tools:
+  - solopdf
   - sumatra-pdf
   - stirling-pdf
-  - solopdf
   - okular
   - pdfsam-basic
   - xournalpp
@@ -31,6 +31,7 @@ tools:
   - rnote
   - saber
 skills:
+  - solopdf-mcp
   - markdownify-mcp
   - anthropic-document-skills
 faq:

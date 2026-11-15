@@ -18,8 +18,8 @@ criteria:
     - "No cap on the number of recognitions or pages."
     - "No account or API key required."
     - "Support for non-Latin scripts is noted per tool."
-tools: [umi-ocr, ocrmypdf, paperless-ngx, stirling-pdf]
-skills: []
+tools: [solopdf, umi-ocr, ocrmypdf, paperless-ngx, stirling-pdf]
+skills: [solopdf-mcp]
 featured: false
 added: '2026-09-18'
 faq:
