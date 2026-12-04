@@ -1,0 +1,56 @@
+name: Tesseract OCR
+accent: '#2563EB'
+initials: TO
+category: office
+price: free
+license: Apache-2.0
+website: https://tesseract-ocr.github.io/
+download: https://github.com/tesseract-ocr/tesseract/releases
+repo: https://github.com/tesseract-ocr/tesseract
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - OCR
+  - 文字识别
+  - 命令行
+  - 离线
+  - 多语言
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 历史最悠久、覆盖 100+ 语言的开源离线 OCR 文字识别引擎
+  en: Battle-tested open-source offline OCR engine supporting over 100 languages
+description:
+  zh: 由 HP 发起、Google 长期赞助维护的开源 OCR 基石引擎。基于 LSTM 神经网络，支持 100 多种语言和竖排排版，可直接通过命令行把图片批量转为纯文本、hOCR 或带可搜索文字层的 PDF，全程本地离线。
+  en: Originally developed by HP and long backed by Google, Tesseract is the foundational open-source LSTM OCR engine supporting 100+ languages. Run it locally from the CLI to turn images into plain text, hOCR, or searchable PDFs completely offline.
+review:
+  zh: |-
+    Apache-2.0 协议开源，GitHub 7.7 万+ 星，几乎是整个开源 OCR 生态（包括 OCRmyPDF、NormCap、Paperless-ngx）的底层基石。
+
+    如果你需要把上千张扫描图片写个脚本批量转成可搜索 PDF 或纯文本，不想交云端 OCR 按次计费的钱，也不想把合同与个人证件传到外部服务器，Tesseract 是最稳妥、跨平台且几乎零依赖的选择。
+
+    要说清楚的：
+
+    - 本体是命令行引擎，没有图形界面；想要截图取字请配合 Umi-OCR 或 NormCap，想要扫描件自动归档请用 OCRmyPDF。
+    - 对清晰印刷体文档极快且稳定，但面对复杂多栏学术论文、公式表格或歪斜手写体时，准确度不如 MinerU、Docling 等新一代视觉文档解析工具。
+  en: |-
+    Apache-2.0 licensed with 77k+ GitHub stars — the foundational OCR engine powering OCRmyPDF, NormCap, Paperless-ngx, and countless scripts.
+
+    For batch-converting folders of scanned pages into plain text or searchable PDFs offline with zero API costs, Tesseract remains rock-solid across Windows, macOS, and Linux, with trained models for over 100 languages.
+
+    Worth noting:
+
+    - CLI-only with no built-in GUI; pair it with NormCap or Umi-OCR for screenshot capture, or OCRmyPDF for PDF pipelines.
+    - Excels on clean printed text, while complex multi-column layouts, math formulas, and dense tables are better served by modern document parsers like MinerU or Docling.

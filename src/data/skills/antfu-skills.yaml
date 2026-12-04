@@ -1,0 +1,53 @@
+kind: skill
+name: Anthony Fu Agent Skills
+accent: '#42B883'
+initials: AF
+license: MIT
+website: https://github.com/antfu/skills
+repo: https://github.com/antfu/skills
+install: npx skills add antfu/skills
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - Vue
+  - Vite
+  - Nuxt
+  - Vitest
+  - 前端技能
+clients:
+  - Claude Code
+  - Cursor
+  - Codex
+  - OpenCode
+  - Windsurf
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: Anthony Fu 整理的现代前端 Agent 技能包：Vue / Nuxt / Vite / Vitest / Slidev 最佳实践
+  en: Anthony Fu’s curated MIT-licensed Agent Skills for Vue, Nuxt, Vite, Vitest, Slidev, and modern TypeScript
+description:
+  zh: 由 Vue / Vite / Vitest 核心团队成员 Anthony Fu 开源维护的高质量前端 Agent Skills 合集，沉淀了一线现代 TypeScript、Vue、Nuxt、Vite、UnoCSS、Vitest 与 Slidev 的最新惯用法，减少大模型写出过时 API 的概率。
+  en: Curated by Vue, Vite, and Vitest core team member Anthony Fu, this MIT-licensed skills collection encodes up-to-date conventions for Vue, Nuxt, Vite, Vitest, UnoCSS, Slidev, and TypeScript tooling so coding agents stop reaching for outdated APIs.
+review:
+  zh: |-
+    MIT 协议开源，GitHub 6100+ 星，前端尤其是 Vue / Vite 生态开发者闭眼可入的高信噪比技能包。
+
+    通用大模型在写 Vue 3、Nuxt 4、Vite 插件或 Vitest 配置时，经常混用过时的 Options API 或老旧配置文件写法。装上这套由生态核心作者亲自维护的技能后，Agent 输出的目录结构、类型定义和工具链配置会明显更贴合现代一线实践。
+
+    要说清楚的：
+
+    - 支持通过 `npx skills add antfu/skills` 按需挑选单个技能安装，不会强迫塞入用不到的框架说明。
+  en: |-
+    MIT-licensed with 6,100+ GitHub stars — a high-signal skill set maintained directly by a core author of the Vite/Vue ecosystem.
+
+    General-purpose LLMs often hallucinate outdated Vite configs or older Vue idioms; adding the specific skills you use keeps generated code aligned with current modern conventions.
+
+    Worth noting:
+
+    - Install selectively via `npx skills add antfu/skills` so you only load the frameworks present in your project.

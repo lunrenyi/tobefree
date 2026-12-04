@@ -1,0 +1,53 @@
+name: Kilobat CLI
+accent: '#0EA5E9'
+initials: KB
+category: network
+price: free
+license: GPL-3.0
+website: https://github.com/seifip/kilobat-cli
+download: https://github.com/seifip/kilobat-cli#quick-start
+repo: https://github.com/seifip/kilobat-cli
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - macOS
+  - 网络诊断
+  - Wi-Fi
+  - DNS
+  - MCP
+  - 命令行
+platforms:
+  - macos
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+tagline:
+  zh: macOS 开源网络诊断命令行工具，集 Wi-Fi、DNS、连接追踪与 MCP 服务于一体
+  en: Open-source macOS network diagnostics CLI with Wi-Fi, DNS, traffic inspection, and a built-in MCP server
+description:
+  zh: 把 macOS 上排查网络问题常用的 Wi-Fi 信号检测、DNS 解析排查、本地进程流量查看、API 请求追踪整合进单一命令行工具，并内置 MCP Server 让 AI 编程助手直接调用本机网络诊断。
+  en: Brings Wi-Fi health checks, DNS troubleshooting, per-process local traffic inspection, and API request tracing into one macOS CLI — plus a built-in MCP server so AI coding agents can run local network diagnostics.
+review:
+  zh: |-
+    GPL-3.0 协议开源，专为 macOS 14+ 打造。
+
+    日常排查「为什么接口突然连不上」往往要在 `dig`、`lsof`、`networkQuality`、`curl` 之间来回切。Kilobat CLI 把这些 macOS 原生网络诊断能力收拢成一条 `kilobat diagnose`，同时原生暴露 MCP 接口，让 Claude Code 或 Cursor 在调试本地服务与外网连通性时直接读取诊断结果。
+
+    要说清楚的：
+
+    - CLI 本体完全免费开源，无账号、无遥测，测试时只会访问你主动指定的目标网络端点；作者另有一款收费的 Kilobat Mac 菜单栏图形版，但 CLI 可完全独立运行。
+    - 需要 macOS 14 及以上版本，通过 Homebrew 从源码构建时需要本机装有 Xcode 16+。
+  en: |-
+    GPL-3.0 licensed, built specifically for macOS 14+.
+
+    Debugging flaky Wi-Fi, DNS mismatches, or blocked local ports usually means juggling `dig`, `lsof`, and `curl`. Kilobat CLI rolls those macOS diagnostics into one clean command (`kilobat diagnose`) and ships an MCP server so AI agents can inspect connectivity issues alongside your code.
+
+    Worth noting:
+
+    - The CLI itself is completely free and open source with no account or analytics (diagnostic commands only contact the endpoints you test). The author also sells a separate freemium Mac menu-bar app, which the CLI does not require.
+    - macOS 14+ only; installing via Homebrew currently builds from source and requires Xcode 16+.

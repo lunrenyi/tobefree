@@ -1,0 +1,53 @@
+name: StreetComplete
+accent: '#D97706'
+initials: SC
+category: utility
+price: free
+license: GPL-3.0
+website: https://streetcomplete.app
+download: https://github.com/streetcomplete/StreetComplete/releases
+repo: https://github.com/streetcomplete/StreetComplete
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - OpenStreetMap
+  - 离线地图
+  - 地理众包
+  - Android
+  - 开源
+platforms:
+  - android
+  - ios
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - cross-platform
+tagline:
+  zh: 用问答任务完善身边离线地图数据的开源 OpenStreetMap 工具
+  en: Open-source quest-based OpenStreetMap mapper that works offline while you walk
+description:
+  zh: 把枯燥的地图测绘做成散步时的简单选择题：路面材质、营业时间、无障碍坡道、单行道方向，离线即可查看周边地图并记录答案，联网后一键回传给全球 OpenStreetMap 公共地图库。
+  en: Turns OpenStreetMap surveying into quick, straightforward quests while you walk — road surfaces, opening hours, wheelchair access, crossings — cached for offline fieldwork and uploaded whenever you reconnect.
+review:
+  zh: |-
+    GPL-3.0 协议开源，GitHub 5000+ 星，是 OpenStreetMap 社区最受欢迎的移动端地图完善工具。
+
+    Organic Maps、CoMaps、OsmAnd 的地图数据全部来自 OpenStreetMap。如果你发现家门口少了一条小路、少标了店铺营业时间，不需要学复杂的专业 GIS 软件，打开 StreetComplete 按地图上的小气泡回答几个简单问题，就能让所有开源离线地图在下一次更新时受益。
+
+    要说清楚的：
+
+    - 离线浏览和本地记录任务不需要联网，但要把修改提交回 OpenStreetMap 公共库时需要登录一个免费的 OSM 账号。
+    - 它的定位是「地图测绘与信息补全」而非路线导航，日常驾车步行导航请搭配 Organic Maps 或 OsmAnd。
+  en: |-
+    GPL-3.0 licensed with over 5,000 GitHub stars — the friendliest way to improve the OpenStreetMap data that powers Organic Maps, CoMaps, and OsmAnd.
+
+    Instead of wrestling with raw GIS tags, StreetComplete drops simple local quests onto an offline-capable map as you walk: Is this street lit? Does this shop take cards? Are there tactile paving strips? Your answers sync back to OSM when you are online again.
+
+    Worth noting:
+
+    - Viewing maps and answering quests works offline, though uploading your edits requires a free OpenStreetMap account.
+    - It is a mapping and surveying companion rather than a turn-by-turn navigator.

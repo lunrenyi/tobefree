@@ -6,7 +6,7 @@ description:
   en: Thirteen free browsers with their engines, blocking approach and account requirements — from clean-by-default daily drivers to fully anonymous options.
 intro:
   zh: 2024 年 Chrome 完成 Manifest V3 迁移之后，拦截类扩展能看到的请求范围被收窄，uBlock Origin 在 Chrome 上退为功能受限的 Lite 版。这件事把「换浏览器」从偏好问题变成了能力问题。这份清单按内核分两支：Firefox 内核那一支扩展能力没有被削，Chromium 内核那一支多数把拦截做进了浏览器本体，绕开扩展机制。所有版本状态截至 2026 年 9 月。
-  en: "After Chrome completed its Manifest V3 migration in 2024, the request scope a blocking extension can see narrowed, and uBlock Origin on Chrome fell back to a feature-limited Lite build. That turned switching browsers from a preference into a capability question. This list splits by engine: the Firefox side keeps extension capability intact, while most of the Chromium side builds blocking into the browser itself and sidesteps the extension mechanism. Status verified September 2026."
+  en: 'After Chrome completed its Manifest V3 migration in 2024, the request scope a blocking extension can see narrowed, and uBlock Origin on Chrome fell back to a feature-limited Lite build. That turned switching browsers from a preference into a capability question. This list splits by engine: the Firefox side keeps extension capability intact, while most of the Chromium side builds blocking into the browser itself and sidesteps the extension mechanism. Status verified September 2026.'
 criteria:
   zh:
     - 核心功能完全免费，不存在付费才能解锁的浏览能力。
@@ -38,6 +38,7 @@ tools:
   - min-browser
   - nyxt
   - servo-browser
+  - helium-browser
 skills: []
 featured: true
 added: '2026-09-18'

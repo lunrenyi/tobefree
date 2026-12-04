@@ -1,0 +1,55 @@
+name: Handy
+accent: '#F43F5E'
+initials: HD
+category: ai
+price: free
+license: MIT
+website: https://handy.computer
+download: https://github.com/cjpais/Handy/releases
+repo: https://github.com/cjpais/Handy
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 语音输入
+  - 离线转写
+  - Whisper
+  - Parakeet
+  - 桌面应用
+platforms:
+  - windows
+  - macos
+  - linux
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 全平台开源离线按键说话桌面输入工具，彻底免费替代 Wispr Flow 等收费听写软件
+  en: Cross-platform MIT-licensed offline push-to-talk speech-to-text desktop app — a free alternative to Wispr Flow
+description:
+  zh: 一款极致简洁的跨平台离线语音听写桌面软件。在任何编辑器、聊天框或文档里按住快捷键说话，松手即通过本机 Whisper 或 Parakeet 模型把语音精准输入到光标处，全程断网、无订阅、不上传录音。
+  en: A clean, completely offline push-to-talk desktop dictation app for Windows, macOS, and Linux. Hold a shortcut in any app, speak, release, and Handy transcribes locally via Whisper or Parakeet directly into your active cursor — no cloud, no subscription.
+review:
+  zh: |-
+    MIT 协议开源，GitHub 4.1 万+ 星，是 Wispr Flow、Superwhisper 等高价订阅制语音输入软件的头号开源免费替代品。
+
+    相比面向长音频文件转字幕的 Buzz 和 Vibe，Handy 专攻「全局随时按键语音输入」这一日常高频场景：用 Rust + Tauri 编写，常驻系统托盘极省内存，内置 Whisper 与超快的 Parakeet 本地模型可选，说完松手文字直接上屏，录音一字节都不会离开你的电脑。
+
+    要说清楚的：
+
+    - 首次运行需在软件内下载一次语音识别模型，之后可完全离线运行。
+    - 需要系统麦克风权限以及模拟粘贴输入所需的辅助功能权限（macOS/Linux Wayland 下按提示开启即可）。
+  en: |-
+    MIT-licensed with 41k+ GitHub stars — the premier free, open-source alternative to subscription dictation apps like Wispr Flow and Superwhisper.
+
+    While Buzz and Vibe shine at transcribing recorded audio files, Handy is built for instant everyday voice typing across every app on your system. Written with Rust/Tauri, it supports local Whisper and ultra-fast Parakeet models so speech lands at your cursor offline with zero telemetry.
+
+    Worth noting:
+
+    - Downloads your chosen speech model once inside the app, then runs completely offline.
+    - Requires microphone access and OS input/accessibility permission to paste text into the active window.

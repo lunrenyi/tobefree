@@ -1,0 +1,55 @@
+name: chaiNNer
+accent: '#F97316'
+initials: CN
+category: creative
+price: free
+license: GPL-3.0
+website: https://chainner.app
+download: https://github.com/chaiNNer-org/chaiNNer/releases
+repo: https://github.com/chaiNNer-org/chaiNNer
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - AI放大
+  - 超分辨率
+  - 节点式
+  - 批量修图
+  - 离线
+platforms:
+  - windows
+  - macos
+  - linux
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 开源节点式本地 AI 图像超分放大与批量处理工作台
+  en: Open-source node-based local AI image upscaling and batch processing GUI
+description:
+  zh: 用可视化连线把传统图像处理与 PyTorch / NCNN / ONNX 开源超分模型串成自动化流水线。支持老照片修复、二次元高清放大、去噪去压缩纹、整文件夹批量处理，全程离线且免费替代 Topaz Photo AI。
+  en: Chain classic image operations with PyTorch, NCNN, and ONNX AI upscaling models inside a visual node editor. Great for restoring old photos, upscaling art, removing JPEG artifacts, and batch-processing folders offline as a free alternative to Topaz Photo AI.
+review:
+  zh: |-
+    GPL-3.0 协议开源，跨 Windows、macOS、Linux 三端桌面客户端。
+
+    相比一键傻瓜式的 Upscayl，chaiNNer 给了你对超分流程的完全掌控权：你可以先去压缩噪点、再接特定风格的 ESRGAN/SPAN 开源模型放大、最后统一裁切改名导出，并把整条节点保存下来对几百张图批量跑一遍，不需要按张数付费，也不上传图片。
+
+    要说清楚的：
+
+    - 软件本体不包含 AI 模型权重，需要自行从 OpenModelDB 等社区下载喜欢的开源超分模型导入。
+    - 节点式界面上手比 Upscayl 略多一步学习成本，只偶尔放大一两张图的普通用户选 Upscayl 更省事。
+  en: |-
+    GPL-3.0 licensed across Windows, macOS, and Linux.
+
+    Where Upscayl focuses on one-click simplicity, chaiNNer gives you full pipeline control: denoise, run any community PyTorch/NCNN/ONNX upscaler, tweak colors, resize, and batch-process entire folders offline — replacing pricey tools like Topaz Photo AI.
+
+    Worth noting:
+
+    - Ships without bundled model weights; you download whichever open upscaling models you prefer (such as from OpenModelDB).
+    - Node-based graphs take a few minutes to learn; if you only upscale an occasional photo, Upscayl is faster to start with.

@@ -1,0 +1,52 @@
+name: SGLang
+accent: '#7C3AED'
+initials: SG
+category: ai
+price: free
+license: Apache-2.0
+website: https://sglang.io
+download: https://github.com/sgl-project/sglang
+repo: https://github.com/sgl-project/sglang
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 大模型推理
+  - 本地部署
+  - RadixAttention
+  - OpenAI兼容API
+  - 多模态
+platforms:
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - self-hostable
+tagline:
+  zh: 主打高吞吐与前缀缓存复用的开源大模型与多模态推理服务引擎
+  en: High-throughput Apache-2.0 serving framework for local LLMs and multimodal models with RadixAttention
+description:
+  zh: 由 LMSYS 社区打造的开源高性能大模型推理引擎，与 vLLM 并列自建推理双雄。凭借 RadixAttention 自动复用多轮对话与 Agent 系统提示词的 KV Cache，显著降低首字延迟、提升并发吞吐，提供完整 OpenAI 兼容接口。
+  en: An open-source high-performance serving engine from the LMSYS community alongside vLLM. Uses RadixAttention to reuse KV cache across multi-turn chats and agent system prompts, slashing latency and boosting throughput behind an OpenAI-compatible API.
+review:
+  zh: |-
+    Apache-2.0 协议开源，GitHub 3.9 万+ 星，是自建生产级开源大模型（DeepSeek、Qwen、Llama 及视觉多模态模型）服务的核心引擎之一。
+
+    当你给 AI Agent 反复发送几千 Token 的系统提示词或工具定义时，SGLang 的 RadixAttention 能把重复前缀的 KV Cache 缓存复用，响应速度和显存利用率比朴素推理高出一大截，且原生支持结构化 JSON 输出加速。
+
+    要说清楚的：
+
+    - 面向 Linux 服务器与 NVIDIA / AMD GPU 生产部署，不是个人笔记本上的傻瓜桌面客户端；普通个人单机跑模型请优先看 Ollama、LM Studio 或 llama.cpp。
+  en: |-
+    Apache-2.0 licensed with 39k+ GitHub stars — one of the two go-to open-source serving engines (alongside vLLM) for self-hosting DeepSeek, Qwen, Llama, and vision-language models.
+
+    Its RadixAttention automatically reuses KV cache across shared system prompts, tool schemas, and multi-turn conversations — a huge win for local agent workloads and structured JSON generation.
+
+    Worth noting:
+
+    - Built for Linux GPU servers rather than casual desktop use; for personal laptops, stick with Ollama, llama.cpp, or LM Studio.

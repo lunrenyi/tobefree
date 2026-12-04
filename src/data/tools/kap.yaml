@@ -1,0 +1,52 @@
+name: Kap
+accent: '#18181B'
+initials: KP
+category: media
+price: free
+license: MIT
+website: https://getkap.co
+download: https://github.com/wulkano/Kap/releases
+repo: https://github.com/wulkano/Kap
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 录屏
+  - macOS
+  - GIF
+  - 开源
+  - 插件生态
+platforms:
+  - macos
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: 颜值极简、支持丰富导出插件的 macOS 开源录屏工具
+  en: Clean, MIT-licensed macOS screen recorder with GIF/MP4/WebM export and a plugin ecosystem
+description:
+  zh: 常驻 macOS 顶部菜单栏的开源录屏工具，框选区域或单个窗口即可一键开录，录完可直接裁切时长、调整分辨率与帧率，导出无水印 GIF、MP4、WebM 或 APNG，并支持隐藏桌面图标与显示按键等插件。
+  en: A minimal menu-bar screen recorder for macOS. Select an area or window, record, trim the clip, adjust FPS and dimensions, and export watermark-free GIF, MP4, WebM, or APNG — extensible via community plugins for keystrokes, hiding desktop icons, and more.
+review:
+  zh: |-
+    MIT 协议开源，GitHub 1.9 万+ 星，是很多设计师和开发者在 Mac 上用了多年的顺手录屏小工具。
+
+    打开就是干干净净的菜单栏图标，点一下拉框即录，录完自带简单的首尾裁剪与尺寸帧率调节，非常适合往博客、文档或 GitHub PR 里贴短演示动图。相比 OBS，它几乎零配置成本。
+
+    要说清楚的：
+
+    - 仅支持 macOS；因为基于 Electron 构建，内存占用和原生内录能力不如纯 Swift 写的 QuickRecorder。
+    - 适合几十秒以内的短演示和 GIF 导出，不适合长时间录课或游戏高码率录制。
+  en: |-
+    MIT-licensed with 19k+ GitHub stars — a long-time favorite menu-bar recorder among Mac designers and developers.
+
+    Click the icon, drag a frame, record, trim the start/end, and export straight to GIF, MP4, WebM, or APNG with zero watermarks. Plugins add handy touches like hiding desktop clutter or showing clicks.
+
+    Worth noting:
+
+    - macOS only; built with Electron, so QuickRecorder is lighter and handles native system audio better on newer macOS releases.
+    - Best for short demos and documentation clips rather than hour-long lectures.

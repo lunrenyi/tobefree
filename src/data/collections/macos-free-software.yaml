@@ -39,6 +39,13 @@ tools:
   - pearcleaner
   - netnewswire
   - lulu
+  - open-contexts
+  - kilobat-cli
+  - diffusionbee
+  - quickrecorder
+  - kap
+  - handy
+  - helium-browser
 skills: []
 featured: true
 added: '2026-09-18'

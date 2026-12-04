@@ -1,0 +1,52 @@
+name: ScreenToGif
+accent: '#3B82F6'
+initials: SG
+category: media
+price: free
+license: MS-PL
+website: https://www.screentogif.com/
+download: https://github.com/NickeManarin/ScreenToGif/releases
+repo: https://github.com/NickeManarin/ScreenToGif
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 录屏
+  - GIF制作
+  - 逐帧编辑
+  - Windows
+  - 无水印
+platforms:
+  - windows
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: Windows 开源轻量录屏与逐帧 GIF/MP4 编辑器，写文档做演示的利器
+  en: Lightweight open-source Windows screen recorder and frame-by-frame GIF/MP4 editor
+description:
+  zh: 拖一个透明取景框套住屏幕区域就能直接录制，录完立刻进入内置逐帧时间轴：删掉多余停顿帧、加按键提示、加标注箭头、裁切画幅、压缩体积，一键导出无水印 GIF、APNG、WebP 或 MP4。
+  en: 'Place a resizable capture frame over any area of your screen, hit record, and edit every single frame in the built-in timeline: trim pauses, add keystroke overlays, arrows, captions, crop, and export watermark-free GIF, APNG, WebP, or MP4.'
+review:
+  zh: |-
+    MS-PL 开源协议，GitHub 2.8 万+ 星，是 Windows 上做产品演示动图和 Bug 复现录屏的绝对神器。
+
+    用 OBS 录完再开剪辑软件导 GIF 太重了，而很多在线转 GIF 网站又加水印限大小。ScreenToGif 安装包不到 10MB，还提供免安装绿色版，录完直接在逐帧编辑器里删掉等待加载的那几秒，导出的动图清晰又小巧，完全离线无水印。
+
+    要说清楚的：
+
+    - 仅支持 Windows 系统；如需导出 MP4/WebM 视频格式，可在设置里直接关联系统中的 FFmpeg。
+    - 定位是短演示录屏与动图精修，不支持像 OBS 那样的多轨直播推流或长时间游戏高帧率录制。
+  en: |-
+    MS-PL open-source license with 28k+ GitHub stars — the gold standard on Windows for crisp demo GIFs and bug-report recordings.
+
+    OBS plus a video editor is overkill when you just want a clean 10-second walkthrough for docs or GitHub issues. ScreenToGif ships as a tiny installer or portable executable and drops you straight into a frame-by-frame editor to cut dead frames and export sharp, watermark-free GIFs or MP4s.
+
+    Worth noting:
+
+    - Windows only (MP4/WebM export uses FFmpeg, which can be configured right in settings).
+    - Built for focused screen clips and frame editing rather than multi-track streaming or long gaming captures.

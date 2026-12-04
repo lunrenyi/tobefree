@@ -1,0 +1,57 @@
+name: Chatterbox TTS
+accent: '#E11D48'
+initials: CB
+category: ai
+price: free
+license: MIT
+website: https://resemble-ai.github.io/chatterbox_demopage/
+download: https://github.com/resemble-ai/chatterbox
+repo: https://github.com/resemble-ai/chatterbox
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - TTS
+  - 语音合成
+  - 声音克隆
+  - 情感控制
+  - MIT开源
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: MIT 开源的情感可控本地神经网络 TTS，支持多语言与零样本音色复刻
+  en: MIT-licensed expressive local neural TTS with emotion exaggeration control and zero-shot voice cloning
+description:
+  zh: 由 Resemble AI 开源的高自然度本地语音合成模型与推理工具，支持通过几秒参考音频实现零样本音色克隆，并独创情绪强弱调节滑块，断网在本机即可生成接近商业级水准的配音。
+  en: Production-grade open-source neural TTS from Resemble AI featuring zero-shot voice cloning from a short reference clip, multilingual support, and an emotion exaggeration control — running locally with no per-character fees.
+review:
+  zh: |-
+    纯 MIT 协议开源，GitHub 2.8 万+ 星，是近年来自然度最接近商业闭源方案（如 ElevenLabs）的开源本地 TTS 之一。
+
+    它最大的亮点不只是音色逼真，还提供了「情感夸张度」控制参数，可以自由调节语气的平淡或起伏，非常适合做有声书、视频旁白和本地语音助手，且全部推理都在自己显卡上完成，不按字符收费、文本不外传。
+
+    要说清楚的：
+
+    - 推理需要 Python 环境，建议配备 NVIDIA GPU 或 Apple Silicon 以获得流畅的生成速度；纯 CPU 也能跑但延迟偏高。
+    - 官方生成的音频内置不可听水印（PerTh）以防滥用，源码开放透明。
+  en: |-
+    Pure MIT license with 28k+ GitHub stars — one of the closest open-source local alternatives to commercial voices like ElevenLabs.
+
+    Chatterbox stands out for natural prosody and an emotion exaggeration slider that lets you dial delivery from calm narration to expressive dialogue, all running offline on your own hardware without character billing.
+
+    Worth noting:
+
+    - Python-based runtime; a CUDA GPU or Apple Silicon is strongly recommended for responsive generation (CPU works slowly).
+    - Outputs include Resemble’s open-source imperceptible PerTh watermark by default for responsible provenance.

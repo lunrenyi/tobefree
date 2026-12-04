@@ -1,0 +1,57 @@
+name: SenseVoice
+accent: '#2563EB'
+initials: SV
+category: ai
+price: free
+license: MIT
+website: https://github.com/FunAudioLLM/SenseVoice
+download: https://github.com/FunAudioLLM/SenseVoice
+repo: https://github.com/FunAudioLLM/SenseVoice
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 语音识别
+  - ASR
+  - 中文粤语
+  - 超快离线
+  - MIT开源
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: 比 Whisper-Large 快十倍以上、中粤英日韩识别极准的开源本地语音识别模型
+  en: MIT-licensed ultra-fast local multilingual ASR excelling at Mandarin, Cantonese, English, Japanese, and Korean
+description:
+  zh: 阿里 FunAudioLLM 开源的多语言语音理解模型与推理工具（SenseVoice-Small），支持普通话、粤语、英语、日语、韩语高精度转写，同时可识别情感与掌声笑声等声音事件，推理速度比 Whisper-Large 快 15 倍。
+  en: Open-source non-autoregressive speech recognition model from FunAudioLLM. Transcribes Mandarin, Cantonese, English, Japanese, and Korean locally with emotion and audio-event detection — up to 15x faster than Whisper-Large.
+review:
+  zh: |-
+    MIT 协议开源，GitHub 近万星，在中文、粤语与东亚多语言语音识别上常常比同体积 Whisper 更准、快得多。
+
+    因为采用非自回归架构，10 秒音频在普通硬件上只需约 70 毫秒就能出字，几乎感受不到延迟，非常适合搭建本地语音助手、会议实时转写或批量处理中文播客与课程录音，且完全离线、免注册。
+
+    要说清楚的：
+
+    - 仓库提供 Python 推理、ONNX 导出及 Gradio 网页演示，没有开箱即用的桌面安装包；普通用户想直接体验也可以通过支持 SenseVoice/sherpa-onnx 的第三方客户端使用。
+    - 优势集中在中文、粤语、英、日、韩五种核心语言，小语种覆盖面不如覆盖 99 种语言的 Whisper。
+  en: |-
+    MIT-licensed with nearly 10k GitHub stars — often noticeably more accurate and dramatically faster than Whisper on Mandarin, Cantonese, Japanese, and Korean audio.
+
+    Its non-autoregressive architecture transcribes 10 seconds of speech in roughly 70 ms, making it a strong local engine for real-time dictation, self-hosted voice assistants, and batch meeting transcription.
+
+    Worth noting:
+
+    - Ships as a Python/ONNX inference repo with a Gradio demo rather than a click-to-install desktop binary.
+    - Focused on Mandarin, Cantonese, English, Japanese, and Korean; for 90+ broader languages, Whisper remains the wider net.

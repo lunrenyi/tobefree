@@ -1,0 +1,52 @@
+name: OpenAI Codex CLI
+accent: '#10A37F'
+initials: CX
+category: ai
+price: free
+license: Apache-2.0
+website: https://github.com/openai/codex
+download: https://github.com/openai/codex/releases
+repo: https://github.com/openai/codex
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - AI编程
+  - 终端Agent
+  - Rust
+  - 沙箱
+  - MCP
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - cross-platform
+tagline:
+  zh: Rust 重写的轻量开源终端编程 Agent，内置 OS 级沙箱且支持接本地兼容模型
+  en: Lightweight Rust-based open-source terminal coding agent with OS sandboxing and local OpenAI-compatible model support
+description:
+  zh: OpenAI 开源（Apache-2.0）的终端 AI 编程代理，采用 Rust 构建，原生利用 macOS Seatbelt 与 Linux Landlock 沙箱限制命令权限。支持直连 OpenAI API，也可配置为 Ollama、LM Studio、vLLM 等任意本地兼容端点离线使用。
+  en: OpenAI’s Apache-2.0 terminal coding agent rewritten in Rust, featuring OS-level command sandboxing (macOS Seatbelt / Linux Landlock) and MCP support. Works with OpenAI API keys or any local OpenAI-compatible server like Ollama, LM Studio, or vLLM.
+review:
+  zh: |-
+    Apache-2.0 协议开源，GitHub 13.7 万+ 星，性能与安全隔离做得很扎实。
+
+    相比早期纯 Node.js 封装，Rust 版的 Codex CLI 启动极快，并把「审批分级 + 操作系统级沙箱」作为一等公民：默认限制网络访问与工作区外写入，降低 Agent 误操作风险。更重要的是它支持自定义 `base_url`，可以零订阅费对接本机 Ollama 或 vLLM 模型。
+
+    要说清楚的：
+
+    - 软件本体开源免费；接云端模型需自付 API Token 或登录对应账号，接本地 Ollama/vLLM 则可零成本免注册运行，但编码能力取决于你本机模型水平。
+  en: |-
+    Apache-2.0 licensed with 137k+ GitHub stars — crisp, fast, and serious about execution safety.
+
+    Rewritten in Rust, Codex CLI starts instantly and pairs approval modes with OS-level sandboxing so the agent stays inside your workspace by default. Because it accepts custom OpenAI-compatible providers, you can point it straight at local Ollama or vLLM with no subscription.
+
+    Worth noting:
+
+    - The CLI itself is free and open source; cloud models require your own API key or account, while local endpoints are free but bounded by your local hardware and model quality.

@@ -1,0 +1,57 @@
+name: Docling
+accent: '#0F62FE'
+initials: DL
+category: ai
+price: free
+license: MIT
+website: https://docling-project.github.io/docling
+download: https://github.com/docling-project/docling
+repo: https://github.com/docling-project/docling
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - OCR
+  - 文档解析
+  - PDF转Markdown
+  - MIT开源
+  - RAG
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: MIT 协议开源的多格式文档与 OCR 解析引擎，一键将 PDF/Office/图片转为 Markdown
+  en: MIT-licensed local document and OCR parser turning PDF, DOCX, PPTX, and images into structured Markdown/JSON
+description:
+  zh: 由 IBM Research 开源并交由 LF AI & Data 托管的文档解析工具链。支持 PDF、DOCX、PPTX、XLSX、HTML 与扫描图片，内置版面理解、表格结构还原、代码与公式识别，纯 MIT 协议可完全本地离线运行。
+  en: An open-source document conversion toolkit originally created by IBM Research and hosted by LF AI & Data. Parses PDF, DOCX, PPTX, XLSX, HTML, and scanned images locally with layout analysis, table reconstruction, and OCR under a clean MIT license.
+review:
+  zh: |-
+    纯 MIT 协议开源，GitHub 7.1 万+ 星，商用与内网私有化部署几乎没有任何协议顾虑。
+
+    相比只盯 PDF 的解析器，Docling 的强项在于「全格式统一输出」：不管是扫描版 PDF、Word 合同、PPT 课件还是 Excel 表格，一条 `docling input.pdf` 命令就能统一转换成结构化 Markdown 或 JSON，并原生提供 LangChain、LlamaIndex 和 MCP 集成，适合企业内网和个人本地 RAG。
+
+    要说清楚的：
+
+    - 同样是命令行与 Python 库形态，首次运行需下载本地版面与 OCR 模型权重，之后可彻底断网运行。
+    - 英文及西文复杂排版表现极稳；中文密集扫描件建议搭配内置的 RapidOCR / EasyOCR 后端以获得更好效果。
+  en: |-
+    Pure MIT license with 71k+ GitHub stars — zero licensing friction for commercial or air-gapped internal deployments.
+
+    Docling’s biggest advantage is breadth: PDFs, DOCX, PPTX, XLSX, HTML, and scanned images all go through one unified local pipeline (`docling file.pdf`) to produce clean Markdown or JSON with table structure preserved, ready for RAG or local archives.
+
+    Worth noting:
+
+    - CLI and Python library rather than a point-and-click desktop GUI; downloads local layout/OCR weights on first run and works fully offline afterward.
+    - Rock-solid on English and technical docs; for dense CJK scans, enable its RapidOCR backend.

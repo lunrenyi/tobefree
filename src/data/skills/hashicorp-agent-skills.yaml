@@ -1,0 +1,52 @@
+kind: skill
+name: HashiCorp Agent Skills
+accent: '#7B42BC'
+initials: HC
+license: MPL-2.0
+website: https://github.com/hashicorp/agent-skills
+repo: https://github.com/hashicorp/agent-skills
+install: npx skills add hashicorp/agent-skills
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - Terraform
+  - DevOps
+  - 基础设施即代码
+  - IaC
+  - 官方技能
+clients:
+  - Claude Code
+  - Cursor
+  - Codex
+  - GitHub Copilot
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: HashiCorp 官方开源的 Terraform 与基础设施即代码（IaC）Agent 技能与插件集
+  en: Official MPL-2.0 Agent Skills and Claude Code plugins from HashiCorp for Terraform and infrastructure workflows
+description:
+  zh: 由 HashiCorp 官方团队维护的开源 Agent Skills 与 Claude Code 插件仓库，覆盖 Terraform 模块编写、风格规范、状态重构、Provider 开发与测试验证，帮助 AI 编程助手产出更安全、符合最新 HCL 规范的基础设施代码。
+  en: Official open-source Agent Skills and Claude Code plugins maintained by HashiCorp covering Terraform module authoring, style conventions, state refactoring, provider development, and testing workflows.
+review:
+  zh: |-
+    MPL-2.0 协议开源，对写 Terraform / OpenTofu 基础设施代码的运维和后端工程师非常实用。
+
+    基础设施代码一旦写错（比如误销毁状态资源或漏配安全组）代价远高于普通业务代码。官方维护的这套技能把 HCL 现代写法、模块拆分原则和 `terraform test` 校验步骤固化成清晰上下文，显著减少 Agent 编造废弃参数的问题。
+
+    要说清楚的：
+
+    - 专注 HashiCorp 技术栈（以 Terraform 为核心），纯本地 Markdown 技能，不强制绑定 HCP 云账号。
+  en: |-
+    MPL-2.0 licensed and maintained directly by HashiCorp — a strong safeguard for engineers using AI to write or refactor Terraform / HCL infrastructure.
+
+    Mistakes in infrastructure-as-code carry real blast radius. These official skills encode modern HCL style, safe refactoring patterns, and `terraform test` verification without requiring any cloud sign-up.
+
+    Worth noting:
+
+    - Focused on the HashiCorp ecosystem (centered on Terraform); works offline as local skill files.

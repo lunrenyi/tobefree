@@ -1,0 +1,53 @@
+kind: skill
+name: GitHub Awesome Copilot
+accent: '#24292F'
+initials: AC
+license: MIT
+website: https://awesome-copilot.github.com/
+repo: https://github.com/github/awesome-copilot
+install: git clone https://github.com/github/awesome-copilot.git
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - Agent技能
+  - 提示词库
+  - GitHub官方
+  - 代码审查
+  - MIT开源
+clients:
+  - GitHub Copilot
+  - Claude Code
+  - Cursor
+  - VS Code
+  - Codex
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: GitHub 官方维护的开源 Agent 技能、指令规范与工作流配置大全（4 万+ 星）
+  en: GitHub’s official MIT-licensed library of community instructions, custom agents, skills, and prompt workflows
+description:
+  zh: GitHub 官方仓库托管的社区精选 AI 编程增强库，汇总数百份覆盖主流编程语言、测试框架、架构重构、安全审查和文档写作的指令文件、自定义 Agent 与可复用 Agent Skills，所有内容纯 Markdown、MIT 开源免费取用。
+  en: Hosted directly by GitHub, this MIT-licensed catalog curates hundreds of battle-tested instruction files, custom agents, prompt templates, and reusable Agent Skills across languages, frameworks, testing, security reviews, and documentation.
+review:
+  zh: |-
+    MIT 协议开源，GitHub 4.1 万+ 星，是目前体量最大、分类最清晰、维护最规范的官方开源 Agent 技能与规则库之一。
+
+    虽然仓库名为 Awesome Copilot，但里面绝大多数指令与 `SKILL.md` 技能都是纯文本规范，不绑定某一家编辑器，复制到 Claude Code、Cursor、Codex 或 OpenCode 里同样直接生效，非常适合作为团队建立编码规范与审查流的一手参考库。
+
+    要说清楚的：
+
+    - 属于大而全的社区精选合集，切忌整仓全部塞进上下文窗口，按当前项目的技术栈挑 2～5 个最贴合的技能按需引入效果最好。
+  en: |-
+    MIT-licensed with 41k+ GitHub stars — one of the largest, cleanest, and best-maintained official libraries of reusable AI coding instructions and skills.
+
+    Despite the Copilot name, the bulk of the collection consists of portable Markdown instructions and skills that drop cleanly into VS Code, Claude Code, Cursor, Codex, or OpenCode without vendor lock-in.
+
+    Worth noting:
+
+    - Pick only the 2–5 skills that match your stack rather than dumping large chunks of the repo into your context window.

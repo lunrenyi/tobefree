@@ -1,0 +1,51 @@
+name: Yap Voice Typing
+accent: '#6366F1'
+initials: YV
+category: ai
+price: free
+license: Freeware
+website: https://yapapp.cc/voice-typing-extension
+download: https://addons.mozilla.org/firefox/addon/yap-voice-typing-dictation/
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 语音输入
+  - Whisper
+  - 浏览器扩展
+  - 离线识别
+  - 语音转文字
+platforms:
+  - web
+badges:
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 在浏览器内本地跑 Whisper 的免费语音输入扩展，99 种语言离线转写
+  en: Free browser extension that runs Whisper locally in-browser for offline voice typing across 99 languages
+description:
+  zh: 支持 Chrome 与 Firefox 的轻量语音输入扩展。在任意网页输入框按下 Alt+Shift+Y 即可开口说话，内置 Whisper 模型直接在浏览器本机完成识别，录音不上传云端，不限时长、无需登录。
+  en: A Chrome and Firefox extension for dictating into any web text field with Alt+Shift+Y. OpenAI’s Whisper model runs locally inside the browser so audio never leaves your machine, with 99-language support and no usage limits or sign-in.
+review:
+  zh: |-
+    闭源免费扩展（Freeware），同时提供 Chrome 和 Firefox 版本。
+
+    在网页写邮件、填表单或和聊天工具对话时，很多语音输入方案都要把录音传到云端，要么就是按分钟收费。Yap Voice Typing 的做法很干净：首次使用时在浏览器内下载一次 Whisper 模型，之后全部在本地完成语音转文字，无广告、无账号墙、无字数或时长上限。
+
+    要说清楚的：
+
+    - 扩展本体不开源，但免费版没有任何付费墙或试用倒计时；同一团队另售付费的桌面端听写软件，这款浏览器扩展是独立且永久免费的产品。
+    - 首次启用需要下载语音模型，且识别范围仅限浏览器内的输入框，无法直接输入到系统桌面应用。
+  en: |-
+    Closed-source freeware extension available for both Chrome and Firefox.
+
+    Most browser voice-typing tools stream your microphone to a cloud server or meter minutes behind a subscription. Yap Voice Typing downloads a Whisper model once on first use and runs transcription locally in the browser across 99 languages — with no ads, no sign-in, and no usage caps.
+
+    Worth noting:
+
+    - The extension is closed source rather than open source, though completely free with no paywall or trial timer. Its maker sells a separate paid desktop dictation app, while this browser extension remains a standalone free product.
+    - Works only inside browser text fields (not native desktop apps) and needs an initial one-time model download.

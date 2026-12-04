@@ -1,0 +1,57 @@
+name: Kokoro FastAPI
+accent: '#10B981'
+initials: KF
+category: ai
+price: free
+license: Apache-2.0
+website: https://github.com/remsky/Kokoro-FastAPI
+download: https://github.com/remsky/Kokoro-FastAPI
+repo: https://github.com/remsky/Kokoro-FastAPI
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - TTS
+  - Kokoro-82M
+  - OpenAI兼容API
+  - Docker
+  - 超轻量
+platforms:
+  - windows
+  - macos
+  - linux
+  - web
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: 用 82M 超轻模型跑出自然人声的本地 TTS 服务，原生兼容 OpenAI 语音接口
+  en: Dockerized ultra-fast local TTS server for Kokoro-82M with an OpenAI-compatible API and web UI
+description:
+  zh: 把爆火的开源轻量模型 Kokoro-82M 封装成开箱即用的本地 Docker/FastAPI 服务与网页播放器。仅 8200 万参数在普通 CPU 上也能高速实时出声，完整兼容 OpenAI `/v1/audio/speech` 接口，可直接接入 Open WebUI 与电子书朗读器。
+  en: Wraps the remarkably natural 82M-parameter Kokoro TTS model into a ready-to-run local FastAPI server, Docker image, and web UI. Fast enough for real-time CPU synthesis and drop-in compatible with OpenAI’s `/v1/audio/speech` endpoint.
+review:
+  zh: |-
+    Apache-2.0 协议开源，解决了很多大模型 TTS 吃显存、部署麻烦的问题。
+
+    Kokoro-82M 证明了小模型也能有极佳听感：参数只有 8200 万，CPU 就能实时合成，搭配 GPU 更是几十倍实时速度。Kokoro FastAPI 一条 Docker 命令就能在本地拉起带网页试听的 OpenAI 兼容语音接口，把 Open WebUI 或自建应用的 TTS 地址指向本机即可零成本替换云端收费 API。
+
+    要说清楚的：
+
+    - 英语及主流西语音色极其自然，中文和其他语种表现相对不如专门针对中文优化的 CosyVoice 或 F5-TTS。
+    - 面向 Docker 自建或开发者本地调用，不是双击安装的传统桌面 App。
+  en: |-
+    Apache-2.0 licensed — bringing the breakout 82M-parameter Kokoro model into a plug-and-play local service.
+
+    At just 82 million parameters, Kokoro runs in real time on plain CPUs and blazingly fast on GPUs while sounding dramatically better than traditional lightweight TTS. Kokoro FastAPI exposes a drop-in OpenAI `/v1/audio/speech` API plus a built-in web UI, making it trivial to wire into Open WebUI or ebook readers.
+
+    Worth noting:
+
+    - English voices are standout; for Mandarin Chinese, CosyVoice or F5-TTS will sound more natural.
+    - Distributed as a Docker/FastAPI server rather than a standalone desktop installer.

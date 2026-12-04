@@ -6,7 +6,7 @@ description:
   en: Eighteen free, ad-free Android apps covering video, podcasts, browsing, maps, two-factor codes, passwords, file transfer, reading, notes, budgeting and habits — all open source.
 intro:
   zh: 安卓应用商店里，免费 App 的常见形态是开屏广告加信息流广告，再卖一个「去广告版」。另一类问题更隐蔽：有人拿开源项目改个图标重新上架，加上广告 SDK 收费，搜名字搜出来的未必是原作者发的版本。F-Droid 是绕开这些的一条路，它只收开源应用，从源码自己编译，带广告、带追踪的应用会被标出来。这份清单里 NewPipe 和 Cromite 不在 Play 商店，要从官网或 F-Droid 装；其余多数在 Play 商店也有官方版本。
-  en: "On Android app stores, the usual shape of a free app is a splash ad plus in-feed ads, then a paid \"ad-free edition.\" A quieter problem sits alongside it: someone takes an open-source project, changes the icon, adds an ad SDK and relists it for money, so searching a name does not guarantee the original developer's build. F-Droid is one way around all of this — it carries only open-source apps, builds them from source itself, and flags apps that contain ads or tracking. In this list, NewPipe and Cromite are not on the Play Store and come from their official sites or F-Droid; most of the rest also have official Play Store listings."
+  en: 'On Android app stores, the usual shape of a free app is a splash ad plus in-feed ads, then a paid "ad-free edition." A quieter problem sits alongside it: someone takes an open-source project, changes the icon, adds an ad SDK and relists it for money, so searching a name does not guarantee the original developer''s build. F-Droid is one way around all of this — it carries only open-source apps, builds them from source itself, and flags apps that contain ads or tracking. In this list, NewPipe and Cromite are not on the Play Store and come from their official sites or F-Droid; most of the rest also have official Play Store listings.'
 criteria:
   zh:
     - 没有广告，没有「去广告」内购。
@@ -15,7 +15,7 @@ criteria:
     - 免费版有实际限制的，写在下面的问答里。
   en:
     - No ads, and no in-app purchase to remove them.
-    - "Open source, installed from official channels: the project site, F-Droid or the developer's own store listing."
+    - 'Open source, installed from official channels: the project site, F-Droid or the developer''s own store listing.'
     - Everyday use needs no account; where one is needed, it is stated.
     - Where the free tier has a real limit, it is spelled out in the FAQ.
 tools:
@@ -41,6 +41,11 @@ tools:
   - tubular
   - libretube
   - gotify
+  - streetcomplete
+  - qfield
+  - gpstest
+  - read-you
+  - capy-reader
 skills: []
 featured: false
 added: '2026-09-24'
@@ -62,4 +67,4 @@ faq:
     - q: Aegis or Bitwarden for two-factor codes?
       a: Codes go to Aegis. It requests no network permission, encrypts secrets with a master password or fingerprint and keeps them only on the phone, and imports from Google Authenticator and Authy. Export an encrypted backup right after setup — a lost phone with no backup means the codes are gone. Site passwords go to Bitwarden, whose free tier has no limit on passwords or devices.
     - q: Organic Maps or OsmAnd?
-      a: "For everyday travel, Organic Maps: it works as soon as it is installed, and search and navigation run offline. For hiking, long-distance cycling, recording GPX tracks and contour lines, OsmAnd. OsmAnd's free tier allows seven map downloads, each typically a province or a mid-sized country; beyond that you buy Maps+, and the F-Droid build has the same limit."
+      a: 'For everyday travel, Organic Maps: it works as soon as it is installed, and search and navigation run offline. For hiking, long-distance cycling, recording GPX tracks and contour lines, OsmAnd. OsmAnd''s free tier allows seven map downloads, each typically a province or a mid-sized country; beyond that you buy Maps+, and the F-Droid build has the same limit.'

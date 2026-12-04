@@ -1,0 +1,52 @@
+name: Open Contexts
+accent: '#2563EB'
+initials: OC
+category: utility
+price: free
+license: Apache-2.0
+website: https://opencontexts.app/
+download: https://github.com/zshnb/open-contexts/releases/latest
+repo: https://github.com/zshnb/open-contexts
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - macOS
+  - 窗口切换
+  - 侧边栏
+  - 效率工具
+  - 开源
+platforms:
+  - macos
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: macOS 开源单窗口切换器与工作区侧边栏，用快捷键直达任意窗口
+  en: Open-source macOS window switcher and sidebar for jumping straight to any window
+description:
+  zh: 针对 macOS 默认 ⌘Tab 只能按应用切换的痛点，Open Contexts 允许按单个窗口快速检索、切换，并把跨应用的多个窗口保存成工作区分组，常驻在屏幕边缘侧边栏里一键召回。
+  en: Fixes macOS’s app-level ⌘Tab switching by letting you search and jump directly to individual windows, save cross-app window groups, and keep them one click away in a screen-edge sidebar.
+review:
+  zh: |-
+    Apache-2.0 协议开源，支持 macOS 13 及以上版本。
+
+    macOS 上同个浏览器或编辑器开三四个窗口时，系统自带的 ⌘Tab 经常切不到想看的那一个。Open Contexts 把切换粒度细化到「单个窗口」，支持按应用名和窗口标题即时搜索，还能把写代码、写文档常用的跨应用窗口打包成 Group，一键切换整套上下文。
+
+    要说清楚的：
+
+    - 客户端本体无广告、无需注册、无内置使用统计，所有窗口与分组配置都留在本地；自动检查更新默认关闭，只有手动开启 Sparkle 检查时才会连接 GitHub。
+    - 仅支持 macOS 13+，需要授予系统的辅助功能权限才能读取与切换其他应用窗口。
+  en: |-
+    Apache-2.0 licensed, for macOS 13 and later.
+
+    When you have three browser windows and two editors open, macOS’s built-in ⌘Tab groups them by app instead of letting you jump straight to the window you want. Open Contexts switches at the individual-window level, searches by app name or window title, and lets you group windows across apps into reusable workspaces pinned to a sidebar.
+
+    Worth noting:
+
+    - The Mac app itself has no ads, no account requirement, and no built-in analytics; all window and group data stays local, and Sparkle update checks are opt-in/manual by default.
+    - macOS 13+ only, and requires standard Accessibility permission to inspect and focus windows.

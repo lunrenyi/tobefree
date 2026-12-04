@@ -1,0 +1,55 @@
+name: NormCap
+accent: '#EC4899'
+initials: NC
+category: utility
+price: free
+license: GPL-3.0
+website: https://dynobo.github.io/normcap/
+download: https://github.com/dynobo/normcap/releases
+repo: https://github.com/dynobo/normcap
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - OCR
+  - 截图取字
+  - 跨平台
+  - 离线
+  - 剪贴板
+platforms:
+  - windows
+  - macos
+  - linux
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: Windows / macOS / Linux 全平台通用的开源离线截图取字工具
+  en: Cross-platform open-source offline screenshot-to-text OCR utility for Windows, macOS, and Linux
+description:
+  zh: 像截图一样框选屏幕任意区域，直接把图片、视频字幕、报错弹窗、加密 PDF 里的文字识别并复制到剪贴板。底层基于 Tesseract，支持多语言离线包和智能排版解析，三端桌面系统全覆盖。
+  en: Drag a selection box over any part of your screen — error dialogs, video frames, locked PDFs, or images — and copy the extracted text straight to your clipboard. Powered locally by Tesseract across Windows, macOS, and Linux.
+review:
+  zh: |-
+    GPL-3.0 协议开源，补齐了 Umi-OCR 缺少原生 macOS 版本的空白。
+
+    日常工作里最常见的 OCR 需求其实很简单：从截图、视频画面或不能选中的弹窗里复制一段报错或文字。NormCap 启动后直接进入框选模式，松开鼠标文字就进了剪贴板，支持普通文本、自动合并段落和仅提取 URL/邮箱等启发式模式，全程不联网。
+
+    要说清楚的：
+
+    - 中文等额外语言包可在应用设置里一键下载，下载后即永久离线可用。
+    - 中文混合排版的识别精准度略逊于基于 PaddleOCR 的 Umi-OCR，但它的优势是原生支持 macOS、Windows、Linux（含 Wayland）三大平台。
+  en: |-
+    GPL-3.0 licensed and genuinely cross-platform — filling the macOS gap left by Windows/Linux-focused tools like Umi-OCR.
+
+    Launch NormCap, drag over any unselectable text on screen, and the recognized text lands straight in your clipboard. It even includes smart parsing modes for joining paragraphs or extracting only URLs and email addresses, all locally.
+
+    Worth noting:
+
+    - Additional language packs download once inside settings and work offline thereafter.
+    - Because it uses Tesseract under the hood, dense CJK layouts are slightly less accurate than PaddleOCR-based tools, though Latin scripts and code snippets are fast and dependable.

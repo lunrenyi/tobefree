@@ -1,0 +1,57 @@
+name: CosyVoice
+accent: '#0284C7'
+initials: CV
+category: ai
+price: free
+license: Apache-2.0
+website: https://funaudiollm.github.io/cosyvoice3
+download: https://github.com/FunAudioLLM/CosyVoice
+repo: https://github.com/FunAudioLLM/CosyVoice
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - TTS
+  - 中文语音合成
+  - 方言
+  - 流式合成
+  - Apache开源
+platforms:
+  - windows
+  - macos
+  - linux
+  - web
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: 支持普通话、粤语、四川话等方言与多语种的开源本地超自然语音合成
+  en: Apache-2.0 multilingual local neural TTS with top-tier Chinese, regional dialects, and streaming synthesis
+description:
+  zh: 阿里通义实验室 FunAudioLLM 开源的多语种本地语音大模型，覆盖中、英、日、韩及粤语、四川话、上海话等多种方言，支持自然语言指令控制语气情绪与低延迟双向流式输出，可离线自建。
+  en: Open-source multilingual speech generation model from FunAudioLLM supporting Chinese, English, Japanese, Korean, and multiple Chinese dialects, with instruction-controlled emotion/style and low-latency local streaming.
+review:
+  zh: |-
+    Apache-2.0 协议开源，GitHub 2.4 万+ 星，中文语感、多音字和方言表现处于目前开源本地 TTS 的天花板级别。
+
+    做中文视频配音、有声阅读或本机语音对话助手时，CosyVoice 不只支持零样本音色克隆，还能直接用指令词要求它「用开心/低沉/粤语的语气来念」，并且具备极低首包延迟的流式合成能力，完全免费可自建。
+
+    要说清楚的：
+
+    - 部署需要 Python 与 PyTorch 环境，显存建议 6GB 以上以流畅运行最新代模型权重。
+    - 模型体积比轻量级的 Piper 大得多，树莓派等弱算力设备仍建议选用 Piper。
+  en: |-
+    Apache-2.0 licensed with 24k+ GitHub stars — one of the strongest open-source local TTS models for Chinese, Japanese, Korean, English, and regional Chinese dialects.
+
+    Beyond zero-shot voice cloning, CosyVoice accepts natural-language style instructions (such as cheerful, whispered, or dialect delivery) and supports low-latency streaming output for local voice assistants.
+
+    Worth noting:
+
+    - Requires Python/PyTorch and ideally a 6 GB+ GPU; for tiny low-power devices like a Raspberry Pi, stick with Piper.

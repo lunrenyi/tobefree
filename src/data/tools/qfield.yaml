@@ -1,0 +1,57 @@
+name: QField
+accent: '#65A30D'
+initials: QF
+category: learning
+price: free
+license: GPL-2.0
+website: https://qfield.org
+download: https://github.com/opengisch/QField/releases
+repo: https://github.com/opengisch/QField
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - GIS
+  - QGIS
+  - 离线地图
+  - 野外测绘
+  - 地理信息
+platforms:
+  - android
+  - ios
+  - windows
+  - macos
+  - linux
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: QGIS 官方生态的离线移动地理信息与野外地图采集 App
+  en: Open-source mobile GIS and offline map fieldwork app built directly on QGIS
+description:
+  zh: 把桌面端 QGIS 工程和离线底图直接带到手机和平板上。无网络环境下也能高精度查看自定义图层、GPS 定位打点、测量距离面积并填写野外调研表单，数据完全保存在本地文件里。
+  en: Takes full QGIS projects and offline map layers onto phones and tablets. View custom vector/raster maps, record GPS points and tracks, measure geometry, and fill field survey forms completely offline with local storage.
+review:
+  zh: |-
+    GPL-2.0 协议开源，和目录里已收录的桌面 GIS 标杆 QGIS 无缝衔接。
+
+    普通离线地图只适合看路导航，但一旦涉及地质考察、林业巡护、户外地形等高线叠加、自定义 Shapefile/GeoPackage 图层查看，就需要 QField。你在电脑上用 QGIS 打包好工程拷进手机，哪怕进深山完全无信号，也能照常查看专业图层并采集 GPS 点位。
+
+    要说清楚的：
+
+    - 本机文件导入导出完全免费、免注册、可彻底离线；官方额外提供付费的 QFieldCloud 团队云同步服务，个人单机使用完全不需要开通。
+    - 上手门槛比普通导航 App 高，适合需要自定义地图图层或野外数据采集的用户。
+  en: |-
+    GPL-2.0 licensed and built natively around QGIS.
+
+    Consumer offline maps handle roads and trails, but when you need custom GeoPackage layers, contour overlays, or structured GPS field forms without cell service, QField is the open-source standard. Package a QGIS project on your computer, copy it over USB, and work fully offline.
+
+    Worth noting:
+
+    - Local file workflows are 100% free, offline, and account-free; the optional QFieldCloud sync service is paid and completely skippable for solo local use.
+    - Aimed at GIS, mapping, and fieldwork rather than casual turn-by-turn driving directions.

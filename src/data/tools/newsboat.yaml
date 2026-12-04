@@ -1,0 +1,55 @@
+name: Newsboat
+accent: '#EA580C'
+initials: NB
+category: productivity
+price: free
+license: MIT
+website: https://newsboat.org/
+download: https://github.com/newsboat/newsboat/releases
+repo: https://github.com/newsboat/newsboat
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - RSS
+  - 终端
+  - 键盘流
+  - 离线阅读
+  - 播客
+platforms:
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 极速、纯键盘驱动的开源终端 RSS/Atom 阅读器与播客下载器
+  en: Fast, keyboard-driven open-source RSS/Atom feed reader and podcast downloader for text terminals
+description:
+  zh: 专为终端重度用户打造的开源 RSS 阅读器（经典 Newsbeuter 的活跃继任者）。订阅列表就是一个纯文本 `urls` 文件，文章缓存在本地 SQLite 里断网也能秒搜，同时支持同步 FreshRSS、Miniflux、TT-RSS 与播客离线下载。
+  en: The actively maintained successor to Newsbeuter for terminal users. Subscriptions live in a plain-text `urls` file, articles cache locally in SQLite for instant offline search, and it syncs with FreshRSS, Miniflux, or TT-RSS — plus built-in podcast downloading via Podboat.
+review:
+  zh: |-
+    MIT 协议开源，用 Rust 和 C++ 编写，内存占用极低，打开上千条订阅源毫无卡顿。
+
+    如果你本来就整天泡在终端里，Newsboat 让你完全不用离开键盘就能刷完博客、新闻、GitHub Release 和播客，还能配合 `~/.newsboat/urls` 直接放进 Git 仓库跨机器同步，彻底告别信息流算法和浏览器标签页焦虑。
+
+    要说清楚的：
+
+    - 纯文本终端界面，不支持在终端里直接渲染复杂排版图片（但一键可调用外部浏览器或图片查看器打开）。
+    - 原生支持 Linux、macOS、BSD；Windows 用户需在 WSL 下运行。
+  en: |-
+    MIT-licensed, written in Rust and C++, and fast enough to chew through hundreds of feeds on negligible memory.
+
+    Because your subscriptions are just a plain-text file and articles cache locally in SQLite, Newsboat makes backing up, filtering, and reading feeds offline effortless — and integrates cleanly with self-hosted FreshRSS or Miniflux backends.
+
+    Worth noting:
+
+    - Text-only TUI (one keypress opens rich media articles in your browser).
+    - Native to Linux, macOS, and BSD; Windows users run it inside WSL.

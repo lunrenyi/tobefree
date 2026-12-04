@@ -1,0 +1,57 @@
+name: MinerU
+accent: '#4F46E5'
+initials: MU
+category: ai
+price: free
+license: Apache-2.0
+website: https://opendatalab.github.io/MinerU/
+download: https://github.com/opendatalab/MinerU
+repo: https://github.com/opendatalab/MinerU
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - OCR
+  - PDF转Markdown
+  - 公式识别
+  - RAG
+  - 文档解析
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: 把复杂学术 PDF、公式与表格精准转为 Markdown/JSON 的开源本地文档解析神器
+  en: High-accuracy open-source local PDF-to-Markdown/JSON parser with formula, table, and multi-column OCR
+description:
+  zh: OpenDataLab 开源的高精度文档解析工具，专为解决双栏论文、复杂表格、LaTeX 数学公式、页眉页脚去噪和扫描件 OCR 而生，输出干净的结构化 Markdown 与 JSON，非常适合本地知识库与大模型 RAG 预处理。
+  en: Open-source document extraction toolkit from OpenDataLab built to handle multi-column academic papers, tables, LaTeX equations, reading-order detection, and scanned PDFs — outputting clean Markdown and JSON locally for RAG and LLMs.
+review:
+  zh: |-
+    GitHub 8.4 万+ 星，采用 Apache-2.0 协议（附 MinerU 开源补充条款），是目前本地 PDF 转 Markdown 与公式表格识别的第一梯队开源方案。
+
+    传统 OCR 工具遇到双栏论文、跨页表格、内嵌数学公式或扫描版中文书籍时，导出的文本往往顺序错乱、公式变乱码。MinerU 结合版面分析、公式识别、表格还原和阅读顺序重排，能把一整本复杂 PDF 离线转成结构规整的 Markdown。
+
+    要说清楚的：
+
+    - 首次运行需要下载本地模型权重；虽然支持纯 CPU 模式，但处理几十页扫描件时配备 6GB+ 显存的 GPU 或 Apple Silicon 速度会快得多。
+    - 以 Python 命令行和可自建 API 服务为主，适合开发者、科研人员和搭建本地知识库的用户。
+  en: |-
+    84k+ GitHub stars under Apache-2.0 (with MinerU’s additional license terms) — one of the strongest local open-source tools for turning messy PDFs into clean Markdown.
+
+    Where classic OCR scrambles two-column papers, breaks tables, and mangles LaTeX equations, MinerU strips headers/footers, preserves reading order, reconstructs tables, and converts formulas cleanly on your own hardware.
+
+    Worth noting:
+
+    - Requires an initial model download; CPU execution works, though a GPU (6 GB+ VRAM) or Apple Silicon speeds up large scanned documents dramatically.
+    - CLI and self-hostable API focused — ideal for researchers, engineers, and local RAG pipelines.

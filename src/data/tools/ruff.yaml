@@ -1,0 +1,54 @@
+name: Ruff
+accent: '#D7FF64'
+initials: RF
+category: dev
+price: free
+license: MIT
+website: https://docs.astral.sh/ruff
+download: https://github.com/astral-sh/ruff/releases
+repo: https://github.com/astral-sh/ruff
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - Python
+  - Linter
+  - 代码格式化
+  - Rust
+  - 开源
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: Rust 编写的极速 Python 代码检查与格式化工具，一套顶 Flake8 + Black + isort
+  en: Extremely fast MIT-licensed Python linter and code formatter written in Rust, replacing Flake8, Black, and isort
+description:
+  zh: 由 Astral（uv 同一团队）开源的 Python 静态检查与格式化工具。内置 800+ 条规则，运行速度比传统 Python 工具快 10～100 倍，单工具替代 Flake8、Black、isort、pyupgrade 等一长串开发依赖，支持自动修复。
+  en: An ultra-fast Python linter and formatter written in Rust by Astral (the team behind uv). Ships 800+ built-in rules with automatic fixes at 10–100x the speed of legacy tools, replacing Flake8, Black, isort, and pyupgrade in one binary.
+review:
+  zh: |-
+    MIT 协议开源，GitHub 5.1 万+ 星，几乎已经成为现代 Python 项目的默认标配。
+
+    以前一个 Python 仓库动辄要配 Black、isort、Flake8 外加七八个插件，跑一次全量检查要等十几秒；Ruff 把这些全部重写进一个零依赖的 Rust 二进制里，几十万行代码不到一秒扫完，还能直接自动修复大部分低级问题。
+
+    要说清楚的：
+
+    - 它是静态风格检查与格式化工具，不做完整的静态类型检查（类型检查请配合 Pyright、mypy 或 Astral 的 ty）。
+  en: |-
+    MIT-licensed with 51k+ GitHub stars — effectively the modern default for Python projects.
+
+    Instead of wiring up Black, isort, Flake8, and half a dozen plugins that take seconds per run, Ruff packs 800+ rules and a Black-compatible formatter into one Rust binary that checks large codebases in a fraction of a second.
+
+    Worth noting:
+
+    - Handles linting and formatting, not full static type checking (pair it with mypy or Pyright for type analysis).

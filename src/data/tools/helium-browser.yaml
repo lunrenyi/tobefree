@@ -1,0 +1,52 @@
+name: Helium Browser
+accent: '#38BDF8'
+initials: HB
+category: browser
+price: free
+license: GPL-3.0
+website: https://helium.computer
+download: https://github.com/imputnet/helium/releases
+repo: https://github.com/imputnet/helium
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 浏览器
+  - Chromium
+  - 去广告
+  - 隐私
+  - 开源
+platforms:
+  - windows
+  - macos
+  - linux
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 剔除全部 Google 追踪与臃肿功能、原生内置 uBlock Origin 的开源极简 Chromium 浏览器
+  en: Privacy-first, bloat-free open-source Chromium browser with zero Google telemetry and uBlock Origin built in
+description:
+  zh: 由知名开源工具团队 imput（Cobalt 作者）打造的 GPL-3.0 隐私浏览器。基于 ungoogled-chromium 进一步打磨，默认零遥测、无加密货币钱包、无强制 AI 侧边栏，开箱自带 uBlock Origin 广告拦截与干净的现代界面。
+  en: A GPL-3.0 privacy browser from the imput team (makers of Cobalt). Built atop ungoogled-chromium with zero Google telemetry, no crypto clutter, no forced AI sidebars, and uBlock Origin pre-installed for clean, fast browsing out of the box.
+review:
+  zh: |-
+    GPL-3.0 协议开源，GitHub 2.3 万+ 星，是近年来增长极快的「干净版 Chrome」替代选择。
+
+    很多用户喜欢 Chromium 的网页兼容性与速度，但既受不了 Chrome 的隐私追踪，也嫌 Brave 塞了加密货币和推广功能，而纯 ungoogled-chromium 装扩展又偏麻烦。Helium 正好卡在这个甜点位上：彻底去除了 Google 后台连接，默认开箱拦截广告，安装 Chrome 扩展也顺滑得多。
+
+    要说清楚的：
+
+    - 相比老牌的 Firefox / LibreWolf，项目更年轻，版本迭代快；因为主动去除了 Google 账号体系，不提供官方云端书签同步（可用 Floccus 等开源扩展自建同步）。
+  en: |-
+    GPL-3.0 licensed with 23k+ GitHub stars — quickly becoming the sweet-spot Chromium alternative for people tired of both Chrome’s tracking and Brave’s bundled extras.
+
+    Helium strips out Google’s background services and bloat while keeping Chromium’s web compatibility, shipping uBlock Origin out of the box with smoother extension support than raw ungoogled-chromium.
+
+    Worth noting:
+
+    - Younger than Firefox or LibreWolf and iterating briskly; intentionally omits Google account sync (pair it with open-source Floccus if you want bookmark syncing).

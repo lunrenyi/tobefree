@@ -97,6 +97,7 @@ skills:
   - unfetch-mcp
   - wikipedia-mcp
   - ziplark-mcp
+  - aws-mcp
 faq:
   zh:
     - q: MCP Server 适合谁？

@@ -1,0 +1,52 @@
+name: Bambu Studio
+accent: '#00AE42'
+initials: BS
+category: cad
+price: free
+license: AGPL-3.0
+website: https://github.com/bambulab/BambuStudio
+download: https://github.com/bambulab/BambuStudio/releases
+repo: https://github.com/bambulab/BambuStudio
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 3D打印
+  - 切片软件
+  - CAD
+  - 开源
+  - 多色打印
+platforms:
+  - windows
+  - macos
+  - linux
+badges:
+  - open-source
+  - no-ads
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 基于 PrusaSlicer 深度演进的开源 3D 打印切片软件，支持多盘排版与多色模型涂色
+  en: AGPL-3.0 open-source 3D printing slicer forked from PrusaSlicer with multi-plate layout and multicolor painting
+description:
+  zh: 采用 AGPL-3.0 协议开源的桌面端 3D 打印切片工具，导入 STL / 3MF / STEP 模型后可完成多盘摆放、树状支撑生成、多色涂绘与 G-code 预览导出，支持离线切出标准切片文件及局域网直连打印，也兼容众多第三方开源打印机。
+  en: An AGPL-3.0 open-source 3D printing slicer supporting STL, 3MF, and STEP files with multi-plate projects, tree supports, multicolor painting, and full G-code preview. Exports standard G-code completely offline and supports LAN-only printing.
+review:
+  zh: |-
+    AGPL-3.0 协议开源，源自 PrusaSlicer，并反过来催生了社区版 OrcaSlicer，在易用性、STEP 原生导入和多色模型涂绘上做得非常顺手。
+
+    本地打开 3D 模型完成修复、摆盘、加支撑和导出 G-code/3MF 全程无需登录账号、完全离线免费，无水印无导出限制。
+
+    要说清楚的：
+
+    - 离线切片和局域网模式不强制账号；但如果使用拓竹官方云打印或在线模型库集成则需要登录账号。若你更偏好完全去云端组件且内置更多校准测试工具的社区分支，也可以选择目录里的 OrcaSlicer。
+  en: |-
+    AGPL-3.0 licensed, evolved from PrusaSlicer (and the upstream base for OrcaSlicer), offering smooth STEP import, multi-plate workflows, automatic tree supports, and intuitive multicolor painting.
+
+    Slicing models and exporting standard G-code or 3MF files works completely offline with no sign-up and no commercial restrictions.
+
+    Worth noting:
+
+    - Local slicing and LAN-only printing need no account, while optional cloud printing and MakerWorld integration do. If you want an even more community-driven fork with built-in calibration tests and fewer vendor ties, check out OrcaSlicer in this directory.

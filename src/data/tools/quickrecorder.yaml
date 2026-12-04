@@ -1,0 +1,52 @@
+name: QuickRecorder
+accent: '#06B6D4'
+initials: QR
+category: media
+price: free
+license: AGPL-3.0
+website: https://lihaoyun6.github.io/quickrecorder/
+download: https://github.com/lihaoyun6/QuickRecorder/releases
+repo: https://github.com/lihaoyun6/QuickRecorder
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 录屏
+  - macOS
+  - 内录音频
+  - ScreenCaptureKit
+  - 无水印
+platforms:
+  - macos
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: 基于 macOS 原生 ScreenCaptureKit 的轻量开源录屏工具，免虚拟声卡直接录系统声音
+  en: Lightweight native macOS screen recorder built on ScreenCaptureKit with direct system audio capture
+description:
+  zh: 体积仅几 MB 的原生 macOS 开源录屏工具。无需安装 BlackHole 等第三方虚拟声卡驱动，即可直接录制系统内录音频、单窗口、多应用组合、鼠标高亮与画中画摄像头，支持 HEVC 硬件编码且彻底无水印。
+  en: A tiny native Swift screen recorder for macOS. Captures system audio directly without virtual audio drivers like BlackHole, supports window/app/area recording, presenter overlay, and hardware HEVC encoding — completely free and watermark-free.
+review:
+  zh: |-
+    AGPL-3.0 协议开源，GitHub 8800+ 星，直击 macOS 原生 QuickTime 录屏不能录系统声音的多年老痛点。
+
+    以前在 Mac 上想录一段带电脑声音的教程，要么装 OBS 配虚拟声卡，要么花钱买商业录屏软件。QuickRecorder 调用苹果官方 ScreenCaptureKit API，不装额外驱动就能同时录屏幕、麦克风和电脑内录声音，甚至能隐藏桌面杂乱图标或只录某几个指定窗口，CPU 占用极低。
+
+    要说清楚的：
+
+    - 仅支持 macOS 12.3 及以上版本（部分高级窗口排除和内录特性需要 macOS 13+）。
+    - 专注「轻快高质量录制」，没有内置时间轴剪辑器，录完后可用 LosslessCut 或 Kdenlive 剪辑。
+  en: |-
+    AGPL-3.0 licensed with 8,800+ GitHub stars — solving macOS’s classic headache of recording system audio without wrestling with virtual sound drivers.
+
+    Built directly on Apple’s ScreenCaptureKit in native Swift, QuickRecorder captures full screens, individual windows, or specific apps together with system audio and mic input at very low CPU overhead, with zero watermarks or duration caps.
+
+    Worth noting:
+
+    - macOS 12.3+ only (full audio and window-filtering features work best on macOS 13+).
+    - Focused purely on fast capture; pair it with LosslessCut or Kdenlive if you need post-editing.

@@ -34,6 +34,7 @@ tools:
   - sniffnet
   - termshark
   - zerotier
+  - kilobat-cli
 skills: []
 featured: false
 added: '2026-09-18'

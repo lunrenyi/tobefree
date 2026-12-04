@@ -1,0 +1,53 @@
+kind: skill
+name: Supabase Agent Skills
+accent: '#3ECF8E'
+initials: SB
+license: MIT
+website: https://supabase.com/docs/guides/getting-started/ai-skills
+repo: https://github.com/supabase/agent-skills
+install: npx skills add supabase/agent-skills
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - PostgreSQL
+  - Supabase
+  - 数据库优化
+  - RLS安全
+  - 官方技能
+clients:
+  - Claude Code
+  - Cursor
+  - Codex
+  - OpenCode
+  - Windsurf
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: Supabase 官方开源的 PostgreSQL 性能调优、索引设计与安全策略 Agent 技能
+  en: Official MIT-licensed Agent Skills from Supabase for PostgreSQL performance, indexing, and Row-Level Security
+description:
+  zh: Supabase 官方推出的开源 Agent Skills（MIT 协议），核心包含详尽的 PostgreSQL 最佳实践技能——覆盖索引选型、慢查询排查、连接池、Schema 设计、行级安全策略（RLS）与 Edge Functions，哪怕不托管在 Supabase 云上也极有价值。
+  en: Official MIT-licensed Agent Skills from Supabase focused heavily on PostgreSQL engineering best practices — indexing, query optimization, schema design, connection pooling, and Row-Level Security — valuable for any Postgres codebase, not just Supabase cloud.
+review:
+  zh: |-
+    MIT 协议开源，GitHub 3100+ 星，亮点在于它并非浮于表面的云产品推销，而是实打实的 PostgreSQL 生产级数据库工程规范。
+
+    让 AI 写数据库迁移脚本时，最容易踩的坑是漏加复合索引、写出全表扫描查询或配错行级权限（RLS）导致越权。加载这套官方技能后，Agent 在写 SQL 和审查 Schema 时会主动对照权威清单检查性能与安全边界，完全本地读取、无需注册。
+
+    要说清楚的：
+
+    - 即使你用的是纯自建 PostgreSQL 而非 Supabase 托管服务，其中的 Postgres Best Practices 技能同样通用且直接有效。
+  en: |-
+    MIT-licensed with 3,100+ GitHub stars — far more than vendor docs, its core PostgreSQL Best Practices skill is a serious database engineering reference for coding agents.
+
+    AI-generated migrations frequently miss composite indexes, lock tables, or leave overly permissive RLS policies. Loading this skill nudges agents to follow production Postgres standards offline with zero account required.
+
+    Worth noting:
+
+    - Useful even on plain self-hosted PostgreSQL databases where you never touch Supabase’s hosted cloud.

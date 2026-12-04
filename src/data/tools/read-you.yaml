@@ -1,0 +1,52 @@
+name: Read You
+accent: '#0D9488'
+initials: RY
+category: productivity
+price: free
+license: GPL-3.0
+website: https://github.com/Ashinch/ReadYou
+download: https://github.com/Ashinch/ReadYou/releases
+repo: https://github.com/Ashinch/ReadYou
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - RSS
+  - Android
+  - Material You
+  - 离线阅读
+  - 开源
+platforms:
+  - android
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: 颜值极高的 Material You 风格 Android 开源 RSS 阅读器，支持离线全文与 FreshRSS 同步
+  en: Clean Material You open-source Android RSS reader with offline full-text parsing and FreshRSS/Fever sync
+description:
+  zh: 遵循 Material You 设计语言的开源 Android RSS 阅读器。不强制依赖云账号即可直接导入 OPML 本地订阅，支持一键抓取文章全文离线阅读、自定义字体排版，也兼容 FreshRSS、Miniflux、Fever、Google Reader API 同步。
+  en: An open-source Android RSS reader crafted in Material You style. Works completely standalone with local OPML import and offline full-text extraction, or connects to self-hosted FreshRSS, Miniflux, Fever, and Google Reader API servers.
+review:
+  zh: |-
+    GPL-3.0 协议开源，GitHub 7700+ 星，在 F-Droid 上就能直接安装的 Android 开源阅读器颜值担当。
+
+    很多开源 RSS 客户端功能齐全但界面停留在十年前，Read You 的排版、留白、夜间模式和手势交互都非常舒服；对只输出摘要的订阅源能一键抓全文缓存，坐地铁没信号也能安心看长文，零广告零追踪。
+
+    要说清楚的：
+
+    - 仅支持 Android 平台。
+    - 既可以纯本地免注册使用，也可以对接自建 FreshRSS / Miniflux 实现多端已读状态同步。
+  en: |-
+    GPL-3.0 licensed with 7,700+ GitHub stars and available directly on F-Droid — proof that open-source RSS apps can look and feel genuinely modern.
+
+    Typography, spacing, dark mode, and gestures are thoughtfully tuned, and built-in full-text parsing makes summary-only feeds comfortable to read offline on flights or commutes without a single ad or tracker.
+
+    Worth noting:
+
+    - Android only.
+    - Works standalone with zero account, or syncs read state with self-hosted FreshRSS and Miniflux.

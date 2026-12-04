@@ -1,0 +1,57 @@
+name: IOPaint
+accent: '#8B5CF6'
+initials: IO
+category: creative
+price: free
+license: Apache-2.0
+website: https://www.iopaint.com/
+download: https://github.com/Sanster/IOPaint
+repo: https://github.com/Sanster/IOPaint
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - AI修图
+  - 局部重绘
+  - 去水印
+  - 扩图
+  - 离线
+platforms:
+  - windows
+  - macos
+  - linux
+  - web
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+  - self-hostable
+tagline:
+  zh: 本机离线跑的开源 AI 消除路人、去水印与局部重绘修图工具（原 Lama Cleaner）
+  en: Local open-source AI image inpainting, object removal, and outpainting tool (formerly Lama Cleaner)
+description:
+  zh: 无需把私人照片上传给在线去水印网站，也不用买 Photoshop 订阅。IOPaint 在本机启动简洁的网页修图界面，内置 LaMa、Stable Diffusion、Flux Fill 等开源模型，涂抹即可无痕消除杂物、文字水印或扩展画面边缘。
+  en: Remove unwanted objects, blemishes, text, or watermarks and outpaint edges entirely on your own computer — no cloud uploads and no Photoshop subscription. Runs LaMa, Stable Diffusion, and other open inpainting models through a clean local web UI.
+review:
+  zh: |-
+    Apache-2.0 协议开源，GitHub 2.3 万+ 星，前身是大名鼎鼎的 Lama Cleaner。
+
+    很多人装一套庞大的 ComfyUI 只是为了「把照片里的路人或杂物抹掉」，其实杀鸡焉用牛刀。IOPaint 专注做好「局部擦除与重绘」这一件事：用轻量级的 LaMa 模型哪怕纯 CPU 几秒就能抹干净杂物，有显卡还能切到扩散模型按提示词局部替换内容，全部在本机完成。
+
+    要说清楚的：
+
+    - 通过 `pip install iopaint` 启动本地服务，首次使用某模型时自动从 Hugging Face 下载权重，之后可完全断网使用。
+    - 面向精准修补与扩图，而非从零文生图的完整工作流。
+  en: |-
+    Apache-2.0 licensed with 23k+ GitHub stars — the direct successor to Lama Cleaner.
+
+    If all you need is clean object removal, blemish cleanup, or outpainting without uploading family photos to ad-filled web tools, IOPaint nails that workflow. The lightweight LaMa model runs quickly even on CPU, and with a GPU you can switch to diffusion models for prompt-guided inpainting.
+
+    Worth noting:
+
+    - Launches a local web UI via `pip install iopaint`; downloads selected model weights once and runs offline afterward.
+    - Purpose-built for inpainting, cleanup, and outpainting rather than full text-to-image node pipelines.

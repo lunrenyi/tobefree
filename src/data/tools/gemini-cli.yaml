@@ -1,0 +1,51 @@
+name: Gemini CLI
+accent: '#4285F4'
+initials: GC
+category: ai
+price: free
+license: Apache-2.0
+website: https://geminicli.com
+download: https://github.com/google-gemini/gemini-cli
+repo: https://github.com/google-gemini/gemini-cli
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - AI编程
+  - 终端Agent
+  - MCP
+  - 开源
+  - 命令行
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - cross-platform
+tagline:
+  zh: Google 开源的终端 AI 编程与任务 Agent，原生支持 MCP 且带免费个人额度
+  en: Google’s Apache-2.0 open-source terminal AI agent with native MCP support and a generous free personal tier
+description:
+  zh: 完全开源（Apache-2.0）的命令行 AI Agent。可直接读取与编辑本地代码库、执行 Shell 命令、接入任意 MCP Server 和内置网页搜索，用个人 Google 账号登录即可获得每日免费调用额度，也支持自带 API Key。
+  en: An Apache-2.0 open-source terminal AI agent that reads and edits codebases, runs shell commands, connects to MCP servers, and grounds answers with web search. Includes a free personal usage tier via Google login or bring-your-own API key.
+review:
+  zh: |-
+    Apache-2.0 协议开源，GitHub 10.9 万+ 星，是少数既把客户端完全开源、又给个人开发者提供较高免费云端额度的终端 AI Agent。
+
+    直接在项目目录运行 `npx @google/gemini-cli` 就能让它读懂百万级上下文代码库、跑测试、修报错，并通过 MCP 接入你本地的数据库或文档工具，对不想每月掏 20 美元订阅费的学生和独立开发者非常友好。
+
+    要说清楚的：
+
+    - 客户端开源免费，但调用云端 Gemini 模型需要联网并登录 Google 账号或填入 API Key，因此**不满足离线与免注册**；个人免费额度下请留意官方的数据隐私与训练政策，涉密项目建议切换至付费 API 或全本地开源方案。
+  en: |-
+    Apache-2.0 licensed with 109k+ GitHub stars — notable for pairing a fully open-source terminal agent with a genuinely usable free personal tier.
+
+    Run `npx @google/gemini-cli` inside a repo to explore large codebases, edit files, run tests, and plug in MCP servers without paying a monthly coding-assistant subscription.
+
+    Worth noting:
+
+    - The CLI is open source and free, but hosted Gemini inference requires internet access plus a Google login or API key (so it is neither offline nor account-free). Review Google’s data policy on the free tier before using it on sensitive repositories.

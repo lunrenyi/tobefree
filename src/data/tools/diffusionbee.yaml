@@ -1,0 +1,52 @@
+name: DiffusionBee
+accent: '#EAB308'
+initials: DB
+category: ai
+price: free
+license: AGPL-3.0
+website: https://diffusionbee.com
+download: https://github.com/divamgupta/diffusionbee-stable-diffusion-ui/releases
+repo: https://github.com/divamgupta/diffusionbee-stable-diffusion-ui
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - AI绘画
+  - macOS
+  - Stable Diffusion
+  - 一键安装
+  - 离线
+platforms:
+  - macos
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: macOS 一键安装的本地离线 AI 绘画桌面应用，零命令行配置
+  en: One-click local AI image generation desktop app for macOS — no Python or terminal setup
+description:
+  zh: 专为 Mac（尤其是 Apple Silicon M 系列芯片）打包的开源本地生图应用。双击 DMG 安装即可使用文生图、图生图、局部重绘、ControlNet 与自定义模型导入，完全免去折腾 Python 环境与命令行依赖的麻烦。
+  en: A self-contained open-source desktop app for running Stable Diffusion and Flux locally on macOS (optimized for Apple Silicon). Supports text-to-image, image-to-image, inpainting, upscaling, and custom models with zero Python or CLI setup.
+review:
+  zh: |-
+    AGPL-3.0 协议开源，GitHub 1.3 万+ 星，是 Mac 新手本地体验离线 AI 绘画门槛最低的开源选择之一。
+
+    在 Mac 上折腾 ComfyUI 或 WebUI 往往要装 Homebrew、Python 虚拟环境和各种依赖，劝退了不少设计师和普通用户。DiffusionBee 把运行时全部打包进一个原生 `.app`，装完下载模型就能彻底断网出图，不收点数费，作品完全留在本机。
+
+    要说清楚的：
+
+    - 仅支持 macOS（强烈建议 Apple Silicon M1 及以上机型且至少 16GB 统一内存，旧款 Intel Mac 速度很慢）。
+    - 功能深度和最新插件跟进速度不如 ComfyUI，适合追求「开箱即用」的 Mac 用户。
+  en: |-
+    AGPL-3.0 licensed with 13k+ GitHub stars — one of the lowest-friction ways to run local AI image generation on a Mac.
+
+    Installing ComfyUI or Python web UIs often trips up non-technical users. DiffusionBee bundles everything into a standard macOS `.dmg`: install, pull a model once, and generate or inpaint completely offline with no credit meters or accounts.
+
+    Worth noting:
+
+    - macOS only; works best on Apple Silicon with 16 GB+ unified memory.
+    - Less extensible than ComfyUI for cutting-edge node workflows, trading deep customization for plug-and-play simplicity.

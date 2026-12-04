@@ -1,0 +1,52 @@
+name: GPSTest
+accent: '#059669'
+initials: GT
+category: utility
+price: free
+license: Apache-2.0
+website: https://github.com/barbeau/gpstest
+download: https://github.com/barbeau/gpstest/releases
+repo: https://github.com/barbeau/gpstest
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - GPS
+  - 北斗
+  - 卫星定位
+  - 离线工具
+  - Android
+platforms:
+  - android
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: 开源无广告的 Android 多星座卫星定位与离线经纬度诊断工具
+  en: Open-source, ad-free Android GNSS/GPS satellite monitor and offline coordinates utility
+description:
+  zh: 实时查看手机接收到的 GPS、北斗、GLONASS、Galileo 双频卫星信号强度、定位精度、海拔高度与经纬度坐标，支持完全离线冷启动测试与清除/注入星历数据，彻底远离应用商店里满屏广告的测速定位工具。
+  en: Displays real-time GPS, BeiDou, GLONASS, and Galileo satellite signal strength, dual-frequency status, accuracy, altitude, and raw coordinates completely offline — a clean open-source replacement for ad-ridden GPS utilities.
+review:
+  zh: |-
+    Apache-2.0 协议开源，在 F-Droid 和 Google Play 上长期维护的 Android 卫星定位诊断标杆。
+
+    户外徒步或排查手机离线地图「为什么一直漂移搜不到星」时，GPSTest 能直接告诉你当前搜到了几颗北斗/GPS 卫星、载噪比是多少、硬件是否支持双频 L5 定位，并且能把精确经纬度一键复制分享。
+
+    要说清楚的：
+
+    - 纯 Android 原生工具，完全离线运行，不收集任何位置日志，F-Droid 版本连 Google 服务依赖都彻底剥离。
+    - 它只负责卫星诊断、精度验证与坐标查看，本身不提供离线地图渲染或路线导航。
+  en: |-
+    Apache-2.0 licensed and long-maintained on both GitHub and F-Droid — the go-to GNSS diagnostic tool on Android.
+
+    When your offline map struggles to lock on outdoors, GPSTest shows exactly which GPS, Galileo, GLONASS, and BeiDou satellites your hardware sees, their signal-to-noise ratios, altitude, and fix accuracy — with zero ads or telemetry.
+
+    Worth noting:
+
+    - Android only; the F-Droid build strips out all Google Play dependencies for a completely offline utility.
+    - It is a satellite and coordinate diagnostic companion, not a map viewer or navigator.

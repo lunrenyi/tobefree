@@ -1,0 +1,53 @@
+name: Sure Finance
+accent: '#16A34A'
+initials: SF
+category: finance
+price: free
+license: AGPL-3.0
+website: https://sure.am
+download: https://github.com/we-promise/sure
+repo: https://github.com/we-promise/sure
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 个人财务
+  - 净资产
+  - 自建
+  - Docker
+  - 记账
+platforms:
+  - web
+  - linux
+  - macos
+  - windows
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+  - self-hostable
+tagline:
+  zh: 界面精致、社区接力维护的开源自建个人财务与净资产追踪系统
+  en: Polished, community-maintained open-source self-hosted personal finance and net-worth tracker
+description:
+  zh: 在知名开源理财项目 Maybe 停止官方维护后，由核心社区接手持续演进的 AGPL-3.0 开源个人财务管理平台。支持 Docker 一键自建，把银行账户、投资持仓、负债、多币种净资产趋势和预算收支全部留在自己的服务器上。
+  en: The active community-maintained fork carrying forward the Maybe personal finance codebase under AGPL-3.0. Self-host via Docker to track accounts, investments, liabilities, multi-currency net worth, and budgets on your own hardware.
+review:
+  zh: |-
+    AGPL-3.0 协议开源，GitHub 1.9 万+ 星，是少数界面质感能媲美商业理财应用、同时彻底开源可自建的个人资产看板。
+
+    如果你不想把身家明细交到云端记账 App 手里，又觉得 GnuCash 界面太像上世纪的会计软件，Sure 用 Docker 跑在自家 NAS 或旧电脑上，就能直观看到净资产曲线、资产负债结构和月度现金流，支持 CSV 导入导出且不绑定任何银行云服务。
+
+    要说清楚的：
+
+    - 以 Docker 自建 Web 服务为主，需要基础的容器部署能力；自动化银行直连（如欧美 Plaid/SimpleFIN）为可选配置，手动记账和 CSV 导入完全免费离线。
+  en: |-
+    AGPL-3.0 licensed with 19k+ GitHub stars — carrying the torch after Maybe wound down official development, with a UI that genuinely rivals polished commercial finance apps.
+
+    Run Sure on your own NAS or home server via Docker to track net worth, investments, loans, and monthly cash flow across currencies without handing financial records to a SaaS vendor.
+
+    Worth noting:
+
+    - Distributed primarily as a self-hosted Docker web app; optional third-party bank sync connectors are separate, while manual tracking and CSV import/export are completely free and self-contained.

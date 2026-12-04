@@ -2,11 +2,11 @@ title:
   zh: 免费文字转语音（TTS）工具
   en: Free Text-to-Speech Tools
 description:
-  zh: 三款在本机运行的免费语音合成工具，不按字符收费、不需要 API Key、断网照常出声。
-  en: Three free speech synthesis tools that run locally — no per-character billing, no API key, and sound with the network off.
+  zh: 在本机运行的免费开源语音合成（TTS）工具，覆盖超轻量级到接近商业级的神经网络人声与中文方言，不按字符收费、断网照常出声。
+  en: Free open-source local text-to-speech (TTS) tools ranging from ultra-lightweight engines to expressive neural voices — no per-character billing, no API keys, and offline-capable.
 intro:
   zh: 文字转语音这块的免费方案长期卡在一个两难里：听感好的都是云端 API，按字符计费，你要念的每一段文本都得先传给别人；能离线的那批音色机械到只适合无障碍朗读。2023 年之后本地神经网络 TTS 把这条线往上抬了一截，小到能在树莓派上实时出声的模型已经接近商业服务的听感。这份清单按「音色自然度」和「体积 / 语言覆盖」两个方向分，三款都不收钱、不要账号、推理全在本机。
-  en: "Free text-to-speech has long been stuck in a dilemma: the natural-sounding options are cloud APIs billed per character, which means every passage you want spoken is sent to someone else first, while the offline options sound mechanical enough to suit screen readers and little more. Since 2023 local neural TTS has lifted that line — models small enough for real-time output on a Raspberry Pi now land near commercial services in listening quality. This list splits along two axes, naturalness against size and language coverage. All three are free, account-free, and run inference entirely on your machine."
+  en: 'Free text-to-speech has long been stuck in a dilemma: the natural-sounding options are cloud APIs billed per character, which means every passage you want spoken is sent to someone else first, while the offline options sound mechanical enough to suit screen readers and little more. Since 2023 local neural TTS has lifted that line — models small enough for real-time output on a Raspberry Pi now land near commercial services in listening quality. This list splits along two axes, naturalness against size and language coverage. All three are free, account-free, and run inference entirely on your machine.'
 criteria:
   zh:
     - 合成在本机完成，文本不上传到任何服务器。
@@ -24,6 +24,10 @@ tools:
   - localai
   - voicestudio
   - voxcpm
+  - chatterbox
+  - f5-tts
+  - cosyvoice
+  - kokoro-fastapi
 skills: []
 featured: false
 added: '2026-09-18'

@@ -38,6 +38,9 @@ tools:
   - quicklook
   - ear-trumpet
   - spacedrive
+  - open-contexts
+  - normcap
+  - gpstest
 skills: []
 featured: true
 added: '2026-09-18'
@@ -59,7 +62,7 @@ faq:
     - q: How do I find what filled the disk?
       a: WinDirStat draws a treemap where each file occupies area proportional to its size, so the folder or single file eating the space is immediately visible — usually caches, logs or a forgotten virtual machine image. For duplicates and near-identical photos use Czkawka, which compares by content hash rather than filename. For browser caches and usage traces use BleachBit, which deletes only what you tick and invents no problems.
     - q: AutoHotkey or Espanso?
-      a: "AutoHotkey is a Windows automation language that binds any sequence of actions to a hotkey — remapping keys, batch clicking, controlling windows, building small tools — with a high ceiling and the cost of writing scripts. Espanso does one thing: type a few characters and they expand into a block of text, across Windows, macOS and Linux. For email templates, code snippets, addresses and phone numbers, Espanso is enough and needs no scripting."
+      a: 'AutoHotkey is a Windows automation language that binds any sequence of actions to a hotkey — remapping keys, batch clicking, controlling windows, building small tools — with a high ceiling and the cost of writing scripts. Espanso does one thing: type a few characters and they expand into a block of text, across Windows, macOS and Linux. For email templates, code snippets, addresses and phone numbers, Espanso is enough and needs no scripting.'
     - q: Is backup the same as sync?
       a: No, and conflating them is a common mistake. A sync tool such as Syncthing keeps both ends identical — delete a file by accident and it disappears on the other side too. A backup retains historical versions, so an accidental deletion or a ransomware encryption can be rolled back to a point in time. Kopia does encrypted, deduplicated incremental backups to a local disk, a NAS or object storage. You need both; neither substitutes for the other.
     - q: Can I install Windows software without downloading installers one by one?

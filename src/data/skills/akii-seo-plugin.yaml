@@ -1,0 +1,50 @@
+kind: skill
+name: Akii SEO & AI Search Optimizer
+accent: '#22C55E'
+initials: AK
+license: MIT
+website: https://akii.com/portfolio#search-optimizer
+repo: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer
+install: /plugin marketplace add https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - SEO
+  - GEO
+  - AEO
+  - Claude Code插件
+  - 网站审计
+clients:
+  - Claude Code
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+tagline:
+  zh: MIT 开源的 Claude Code SEO / AEO / GEO 优化插件，含 12 项技能与 5 个审计代理
+  en: MIT-licensed Claude Code plugin for SEO, AEO, and GEO audits — 12 skills, 5 agents, and 3 commands
+description:
+  zh: 面向站长与开发者的开源 Claude Code 插件，内置 12 个技能、5 个专用子代理与 3 条快捷命令，可直接在本地代码库或站点上执行技术 SEO 体检、AI 搜索可见度（GEO/AEO）诊断、结构化 Schema 生成、关键词聚类与死链检查。
+  en: An open-source Claude Code plugin packing 12 skills, 5 agents, and 3 commands to audit technical SEO and AI search visibility (AEO/GEO), plan content, generate structured JSON-LD schema, cluster keywords, and detect broken links.
+review:
+  zh: |-
+    MIT 协议开源，直接运行在你现有的 Claude Code 会话模型之上，无需额外注册 Akii 账号即可安装使用。
+
+    相比零散的手写 SEO 提示词，它把技术 SEO 审查、Schema 标记生成、死链检查以及面向 Google AI Overviews、ChatGPT、Perplexity 等引擎的 GEO 优化流程标准化成了模块化的技能与子代理，适合独立开发者和内容站长在发版前做系统自查。
+
+    要说清楚的：
+
+    - 插件本体免费开源，但安装需在 Claude Code 中依次执行 README 里的添加市场与安装插件两条命令，且模型消耗遵循你自己的 Claude Code 额度。
+    - AI 可见度评分基于公开信号或可选外部观察数据估算，不保证实际搜索排名。
+  en: |-
+    MIT-licensed and runs directly on your existing Claude Code session model with no separate Akii account required.
+
+    Rather than ad-hoc SEO prompts, it organizes technical audits, JSON-LD schema generation, broken-link checks, and AEO/GEO guidance into 12 structured skills and 5 focused agents — handy for indie makers and site owners auditing before shipping.
+
+    Worth noting:
+
+    - Installed via the two `/plugin` commands in the repository README; usage runs on your own Claude Code session allowance.
+    - AI visibility estimates are heuristic signals from public data (or an optional connected service) and do not guarantee search rankings.

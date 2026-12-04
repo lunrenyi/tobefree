@@ -1,0 +1,54 @@
+name: Biome
+accent: '#60A5FA'
+initials: BM
+category: dev
+price: free
+license: MIT / Apache-2.0
+website: https://biomejs.dev
+download: https://github.com/biomejs/biome/releases
+repo: https://github.com/biomejs/biome
+featured: false
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - 代码格式化
+  - Linter
+  - Rust
+  - 前端工具链
+  - ESLint替代
+platforms:
+  - windows
+  - macos
+  - linux
+  - cli
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+  - cross-platform
+tagline:
+  zh: 用 Rust 写的一体化前端格式化与代码检查工具，单个二进制替代 Prettier + ESLint
+  en: Blazing-fast Rust all-in-one formatter and linter replacing Prettier + ESLint for JS, TS, CSS, and JSON
+description:
+  zh: 面向 JavaScript、TypeScript、JSX、JSON、CSS 和 GraphQL 的开源一体化代码工具链。用一个零依赖的 Rust 可执行文件同时搞定格式化和数百条 Lint 规则，运行速度比传统方案快 10～35 倍，配置仅需一份 `biome.json`。
+  en: An open-source unified toolchain for JavaScript, TypeScript, JSX, JSON, CSS, and GraphQL. One fast Rust binary handles both formatting and hundreds of lint rules — 10–35x faster than Prettier + ESLint with a single `biome.json` config.
+review:
+  zh: |-
+    MIT / Apache-2.0 双协议开源，GitHub 2.6 万+ 星，是前端项目摆脱「装十几个 ESLint + Prettier 冲突插件」泥潭的绝佳方案。
+
+    单二进制分发、毫秒级保存格式化、清晰友好的报错提示，还有官方 VS Code / Zed / JetBrains 插件。对绝大多数中小型 Web 与 Node 项目，换上 Biome 后 CI 时间和依赖树体积都会肉眼可见地瘦身。
+
+    要说清楚的：
+
+    - 针对 Vue、Svelte、Astro 等特殊单文件模板的深度规则仍在持续完善中；如果重度依赖某个冷门自定义 ESLint 插件，迁移前先检查对应规则覆盖度。
+  en: |-
+    Dual-licensed MIT / Apache-2.0 with 26k+ GitHub stars — the cleanest escape from juggling a dozen conflicting ESLint and Prettier packages.
+
+    A single Rust binary formats and lints your project in milliseconds with clear diagnostics and official editor extensions for VS Code, Zed, and JetBrains.
+
+    Worth noting:
+
+    - Support for framework-specific templates like Vue, Svelte, and Astro is improving steadily, though projects relying heavily on niche custom ESLint plugins should verify rule coverage first.

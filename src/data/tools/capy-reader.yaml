@@ -1,0 +1,52 @@
+name: Capy Reader
+accent: '#D97706'
+initials: CR
+category: productivity
+price: free
+license: GPL-3.0
+website: https://capyreader.com/
+download: https://github.com/jocmp/capyreader/releases
+repo: https://github.com/jocmp/capyreader
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-04'
+tags:
+  - RSS
+  - Android
+  - Miniflux
+  - FreshRSS
+  - 开源
+platforms:
+  - android
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - offline
+  - no-signup
+tagline:
+  zh: 轻巧克制、活跃维护的 Android 开源 RSS 阅读器，原生支持本地订阅与 Miniflux/FreshRSS
+  en: Fast, actively maintained open-source Android RSS reader supporting local feeds, FreshRSS, and Miniflux
+description:
+  zh: 一款设计干练、响应极快的开源 Android RSS 客户端。支持免账号本地订阅、离线缓存与全文提取，同时原生对接 FreshRSS、Miniflux 和 Feedbin，无广告、无订阅费，也没有臃肿的社区推荐流。
+  en: A crisp, fast open-source Android RSS client focused purely on reading. Supports local account-free feeds with offline caching and full-text extraction alongside native FreshRSS, Miniflux, and Feedbin sync — zero ads or paywalls.
+review:
+  zh: |-
+    GPL-3.0 协议开源，持续高频迭代，是 Android 上非常顺手的现代轻量 RSS 阅读器。
+
+    它在「本地离线直连」和「自建服务同步」之间平衡得很好：新手导入 OPML 就能直接用，折腾 NAS 自建了 FreshRSS 或 Miniflux 的用户也能原生登录同步已读和星标，阅读界面干净利落，支持正文抓取与离线图片缓存。
+
+    要说清楚的：
+
+    - 仅支持 Android（提供 GitHub Release、F-Droid 与 Google Play 渠道）。
+    - 专注 RSS 文章阅读本身，不包含播客播放或邮件收发功能。
+  en: |-
+    GPL-3.0 licensed and briskly maintained — a sleek, distraction-free Android RSS app.
+
+    Capy Reader handles both standalone local OPML feeds and self-hosted FreshRSS/Miniflux syncing cleanly, with snappy scrolling, full-article fetching, and offline image caching.
+
+    Worth noting:
+
+    - Android only (available via GitHub Releases, F-Droid, and Google Play).
+    - Strictly an RSS reader with no podcast player or email clutter.

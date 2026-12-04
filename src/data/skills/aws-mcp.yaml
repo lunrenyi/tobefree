@@ -1,0 +1,55 @@
+kind: mcp
+name: AWS MCP Servers
+accent: '#FF9900'
+initials: AW
+license: Apache-2.0
+website: https://awslabs.github.io/mcp/
+repo: https://github.com/awslabs/mcp
+install: uvx awslabs.aws-documentation-mcp-server@latest
+featured: true
+popular: true
+selfMade: false
+added: '2026-12-04'
+tags:
+  - AWS
+  - MCP
+  - 云基础设施
+  - 官方文档
+  - 架构图
+clients:
+  - Claude Desktop
+  - Claude Code
+  - Cursor
+  - Windsurf
+  - Cline
+  - Any MCP client
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - no-signup
+tagline:
+  zh: AWS 官方开源的 MCP 服务全家桶：实时查官方文档、生成架构图、CDK 与成本分析
+  en: Official Apache-2.0 suite of AWS MCP servers for live documentation, architecture diagrams, CDK, Terraform, and cost analysis
+description:
+  zh: AWS Labs 官方维护的开源 MCP Server 集合（近万星），模块化提供 AWS 实时官方文档查询、架构图自动绘制、CDK / Terraform 最佳实践、Lambda、EKS 与成本诊断等几十个专用服务，按需用 `uvx` 单条命令即可接入。
+  en: Official modular open-source MCP server collection from AWS Labs covering live AWS documentation search, architecture diagram generation, CDK/Terraform guidance, EKS, serverless, and cost analysis — launched individually via `uvx`.
+review:
+  zh: |-
+    Apache-2.0 协议开源，GitHub 近 1 万星，是目前云厂商里工程化做得最完整、更新最勤快的官方 MCP 服务套件。
+
+    其中仅「AWS Documentation MCP」和「AWS Diagram MCP」这两个子服务就不依赖任何 AWS 账号或密钥：查最新云文档参数、根据代码自动画架构图开箱即用；涉及查询自身云资源的子服务则完全复用你本机的 AWS CLI 凭证，无需把密钥交给第三方中转。
+
+    要说清楚的：
+
+    - 套件内含几十个独立子服务，建议按需单独启用一两个（如文档或 CDK），避免一次性挂载过多工具拖慢上下文。
+    - 需要本机安装 `uv`（Python 包管理器）以通过 `uvx` 零配置运行。
+  en: |-
+    Apache-2.0 licensed with nearly 10k GitHub stars — one of the most thorough, modular official MCP suites from any cloud provider.
+
+    Standalone servers like AWS Documentation and AWS Diagram need no AWS account or credentials at all, while resource-aware servers reuse your local AWS CLI profile directly without third-party proxies.
+
+    Worth noting:
+
+    - Enable only the 1–2 specific servers you need (e.g., docs or CDK) rather than loading the entire catalog into your agent’s context.
+    - Uses `uvx` for zero-boilerplate local launches.
