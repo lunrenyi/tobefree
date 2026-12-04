@@ -4,10 +4,14 @@ import { SITE } from '../consts';
 export const GET: APIRoute = () => {
   const sitemapUrl = new URL('sitemap-index.xml', SITE.url).href;
   const llmsUrl = new URL('llms.txt', SITE.url).href;
+  const llmsEnUrl = new URL('llms-en.txt', SITE.url).href;
+  const llmsZhUrl = new URL('llms-zh.txt', SITE.url).href;
   const llmsFullUrl = new URL('llms-full.txt', SITE.url).href;
 
   const body = `# To Be Free — Free, Ad-Free Software Directory
-# LLM Context: ${llmsUrl}
+# LLM Compact Index: ${llmsUrl}
+# LLM English Index: ${llmsEnUrl}
+# LLM Chinese Index: ${llmsZhUrl}
 # LLM Full Corpus: ${llmsFullUrl}
 
 User-agent: *

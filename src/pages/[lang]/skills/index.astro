@@ -1,8 +1,8 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SkillCard from '../../../components/SkillCard.astro';
-import { SKILL_KINDS, skillKindById, pick, type Locale } from '../../../consts';
-import { useTranslations, type Lang } from '../../../i18n/utils';
+import { SITE, SKILL_KINDS, skillKindById, pick, type Locale } from '../../../consts';
+import { useTranslations, localizedPath, type Lang } from '../../../i18n/utils';
 import { getAllSkills, skillLocalePaths } from '../../../lib/skills';
 
 export function getStaticPaths() {
@@ -30,9 +30,40 @@ function searchString(s: (typeof all)[number]): string {
     .join(' ')
     .toLowerCase();
 }
+const abs = (p: string) => new URL(p, SITE.url).href;
+const pageTitle =
+  lang === 'zh'
+    ? '免费开源 MCP 服务与 AI Agent 技能大全'
+    : 'Free Open-Source MCP Servers & Agent Skills';
+const pageDescription =
+  lang === 'zh'
+    ? `精选收录 ${all.length} 个免费开源 MCP Server 与 AI Agent 技能，支持 Claude Code、Cursor、Windsurf、Cline 等主流 AI 编程客户端，无广告且即装即用。`
+    : `Curated directory of ${all.length} free, open-source MCP servers and AI Agent Skills for Claude Code, Cursor, Windsurf, Cline, and any MCP client.`;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('nav.home'), item: abs(localizedPath(lang, '')) },
+      { '@type': 'ListItem', position: 2, name: pageTitle, item: abs(localizedPath(lang, 'skills')) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: pageTitle,
+    description: pageDescription,
+    url: abs(localizedPath(lang, 'skills')),
+    mainEntity: {
+      '@type': 'ItemList',
+      name: pageTitle,
+      numberOfItems: all.length,
+    },
+  },
+];
 ---
 
-<BaseLayout title={t('skills.title')} description={t('skills.sub')}>
+<BaseLayout title={pageTitle} description={pageDescription} jsonLd={jsonLd}>
   <section class="section container">
     <div class="section-head">
       <p class="eyebrow">🔌 {t('skills.title')}</p>

@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../consts';
 import { getLangFromUrl, useTranslations, altLangPath } from '../i18n/utils';
+import { trimSeoText } from '../lib/seo';
 
 interface Props {
   title?: string;
@@ -24,9 +25,13 @@ const {
   jsonLd,
 } = Astro.props;
 
-const pageTitle = title
-  ? `${title} · ${SITE.name}`
+const cleanTitle = title
+  ? trimSeoText(title, lang === 'zh' ? 30 : 54, lang)
+  : undefined;
+const pageTitle = cleanTitle
+  ? `${cleanTitle} · ${SITE.name}`
   : `${SITE.name} — ${t('site.tagline')}`;
+const metaDescription = trimSeoText(description, lang === 'zh' ? 105 : 158, lang);
 
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
 const ogImage = new URL(image, SITE.url).href;
@@ -43,20 +48,20 @@ const ogAltLocale = lang === 'zh' ? 'en_US' : 'zh_CN';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
-    <meta name="description" content={description} />
+    <meta name="description" content={metaDescription} />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href={canonical} />
 
     <!-- hreflang -->
-    <link rel="alternate" hreflang={lang === 'zh' ? 'zh-CN' : 'en-US'} href={canonical} />
-    <link rel="alternate" hreflang={lang === 'zh' ? 'en-US' : 'zh-CN'} href={altHref} />
+    <link rel="alternate" hreflang={lang === 'zh' ? 'zh-CN' : 'en'} href={canonical} />
+    <link rel="alternate" hreflang={lang === 'zh' ? 'en' : 'zh-CN'} href={altHref} />
     <link rel="alternate" hreflang="x-default" href={xDefaultHref} />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content={SITE.name} />
     <meta property="og:title" content={pageTitle} />
-    <meta property="og:description" content={description} />
+    <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
@@ -68,7 +73,7 @@ const ogAltLocale = lang === 'zh' ? 'en_US' : 'zh_CN';
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:description" content={metaDescription} />
     <meta name="twitter:image" content={ogImage} />
 
     <meta name="theme-color" content="#fbf6ee" media="(prefers-color-scheme: light)" />
@@ -80,6 +85,7 @@ const ogAltLocale = lang === 'zh' ? 'en_US' : 'zh_CN';
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM Context Summary" />
+    <link rel="alternate" type="text/plain" href={lang === 'zh' ? '/llms-zh.txt' : '/llms-en.txt'} title={lang === 'zh' ? 'LLM Chinese Catalog' : 'LLM English Catalog'} />
     <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLM Full Catalog" />
 
     {jsonLd &&

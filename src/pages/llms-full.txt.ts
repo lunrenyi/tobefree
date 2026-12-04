@@ -79,7 +79,14 @@ export const GET: APIRoute = async () => {
       md += `- Website: ${d.website}${d.repo ? ` | Repo: ${d.repo}` : ''}\n`;
       md += `- License: ${d.license || 'Open Source'} | Clients: ${d.clients.join(', ')}${d.install ? ` | Install: \`${d.install}\`` : ''}\n`;
       md += `- Summary (EN): ${pick(d.tagline, 'en')} — ${pick(d.description, 'en')}\n`;
-      md += `- 简介 (ZH): ${pick(d.tagline, 'zh')} — ${pick(d.description, 'zh')}\n\n`;
+      md += `- 简介 (ZH): ${pick(d.tagline, 'zh')} — ${pick(d.description, 'zh')}\n`;
+      if (d.review?.en) {
+        md += `- Editorial Review (EN): ${d.review.en.replace(/\s+/g, ' ').trim()}\n`;
+      }
+      if (d.review?.zh) {
+        md += `- 编辑评测 (ZH): ${d.review.zh.replace(/\s+/g, ' ').trim()}\n`;
+      }
+      md += `\n`;
     }
   }
 

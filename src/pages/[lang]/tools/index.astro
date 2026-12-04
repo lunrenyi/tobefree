@@ -1,8 +1,8 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ToolCard from '../../../components/ToolCard.astro';
-import { CATEGORIES, pick, categoryById, type Locale } from '../../../consts';
-import { useTranslations, type Lang } from '../../../i18n/utils';
+import { SITE, CATEGORIES, pick, categoryById, type Locale } from '../../../consts';
+import { useTranslations, localizedPath, type Lang } from '../../../i18n/utils';
 import { getAllTools, localePaths } from '../../../lib/tools';
 
 export function getStaticPaths() {
@@ -42,9 +42,32 @@ function searchString(tool: (typeof all)[number]): string {
     .join(' ')
     .toLowerCase();
 }
+const abs = (p: string) => new URL(p, SITE.url).href;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('nav.home'), item: abs(localizedPath(lang, '')) },
+      { '@type': 'ListItem', position: 2, name: pageSeo.title, item: abs(localizedPath(lang, 'tools')) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: pageSeo.title,
+    description: pageSeo.description,
+    url: abs(localizedPath(lang, 'tools')),
+    mainEntity: {
+      '@type': 'ItemList',
+      name: pageSeo.title,
+      numberOfItems: all.length,
+    },
+  },
+];
 ---
 
-<BaseLayout title={pageSeo.title} description={pageSeo.description}>
+<BaseLayout title={pageSeo.title} description={pageSeo.description} jsonLd={jsonLd}>
   <section class="section container">
     <div class="section-head">
       <p class="eyebrow">{t('site.name')}</p>
@@ -175,6 +198,11 @@ function searchString(tool: (typeof all)[number]): string {
   }
 
   search?.addEventListener('input', apply);
+  const initialQ = new URLSearchParams(window.location.search).get('q');
+  if (initialQ && search) {
+    search.value = initialQ;
+    apply();
+  }
   for (const chip of chips) {
     chip.addEventListener('click', () => {
       chips.forEach((c) => c.classList.remove('active'));

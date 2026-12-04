@@ -10,6 +10,7 @@ export function onRequest(context) {
     status: 302,
     headers: {
       Location: target,
+      Vary: 'Accept-Language',
       'Cache-Control': 'no-store',
     },
   });

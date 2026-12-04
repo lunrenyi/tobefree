@@ -19,7 +19,8 @@ const loc = lang as Locale;
 const t = useTranslations(lang);
 
 const all = await getAllTools();
-const popular = await getPopular();
+const popularAll = await getPopular();
+const popular = popularAll.slice(0, 18);
 const featured = await getFeatured();
 const selfMade = await getSelfMade();
 const skillsCount = (await getAllSkills()).length;
@@ -36,23 +37,42 @@ const stats = [
   { n: `${openCount}`, label: t('hero.stat.opensource') },
 ];
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: SITE.name,
-  url: SITE.url,
-  description: t('site.description'),
-  inLanguage: lang === 'zh' ? 'zh-CN' : 'en-US',
-};
+const abs = (p: string) => new URL(p, SITE.url).href;
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: SITE.name,
+    url: abs(localizedPath(lang, '')),
+    description: t('site.description'),
+    inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${abs(localizedPath(lang, 'tools'))}?q={search_term_string}`,
+      },
+      'query-input': 'required name=search_term_string',
+    },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE.name,
+    url: SITE.url,
+    logo: abs('/apple-touch-icon.png'),
+    sameAs: [SITE.repo],
+  },
+];
 
 const pageSeo = {
   zh: {
-    title: '免费无广告软件推荐',
-    description: `To Be Free 收录 ${all.length} 款真正免费、可用、无广告或少打扰的软件工具，覆盖办公、设计、开发、隐私、系统实用和音视频场景。`,
+    title: '免费无广告软件目录与精选推荐',
+    description: `To Be Free 收录 ${all.length} 款真正免费、无广告、无追踪的开源软件与 ${skillsCount} 个 MCP/Agent 技能，覆盖 AI、办公、设计、开发与隐私场景。`,
   },
   en: {
     title: 'Free, Ad-Free Software Directory',
-    description: `To Be Free curates ${all.length} genuinely free, usable and low-friction tools for office work, design, development, privacy, utilities and media workflows.`,
+    description: `To Be Free curates ${all.length} genuinely free, ad-free, no-tracking software tools and ${skillsCount} open-source MCP servers & Agent Skills.`,
   },
 }[lang];
 ---
@@ -91,6 +111,13 @@ const pageSeo = {
         <div class="grid cards-grid">
           {popular.map((tool) => <ToolCard tool={tool} lang={lang} />)}
         </div>
+        {popularAll.length > popular.length && (
+          <div style="text-align: center; margin-top: 2rem;">
+            <a class="btn btn-ghost" href={localizedPath(lang, 'tools')}>
+              {lang === 'zh' ? `浏览全部 ${all.length} 款免费软件 →` : `Browse all ${all.length} free tools →`}
+            </a>
+          </div>
+        )}
       </div>
     </section>
   )}

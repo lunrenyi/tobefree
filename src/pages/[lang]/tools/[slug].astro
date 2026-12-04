@@ -13,6 +13,7 @@ import {
 import { locales, useTranslations, localizedPath, type Lang } from '../../../i18n/utils';
 import { getAllTools, related } from '../../../lib/tools';
 import { getAllCollectionPages } from '../../../lib/collections';
+import { SCHEMA_APP_CATEGORY } from '../../../lib/seo';
 
 export async function getStaticPaths() {
   const tools = await getAllTools();
@@ -98,15 +99,25 @@ const jsonLd = [
     '@type': 'SoftwareApplication',
     name: d.name,
     description: pick(d.description, loc),
-    applicationCategory: cat ? pick(cat.label, 'en') : 'Utility',
-    operatingSystem: d.platforms.join(', '),
+    applicationCategory: SCHEMA_APP_CATEGORY[d.category] ?? 'UtilitiesApplication',
+    operatingSystem: d.platforms.join(', ') || 'Cross-platform',
     url: d.website,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': abs(localizedPath(lang, `tools/${tool.id}`)),
+    },
     ...(d.download ? { downloadUrl: d.download } : {}),
     ...(d.repo ? { sameAs: d.repo } : {}),
     ...(d.license ? { license: d.license } : {}),
     featureList: d.badges.map((b) => badgeById[b] ? pick(badgeById[b].label, loc) : b),
     datePublished: d.added,
-    inLanguage: lang === 'zh' ? 'zh-CN' : 'en-US',
+    dateModified: d.added,
+    inLanguage: lang === 'zh' ? 'zh-CN' : 'en',
+    publisher: {
+      '@type': 'Organization',
+      name: SITE.name,
+      url: SITE.url,
+    },
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     isAccessibleForFree: true,
   },
