@@ -2,6 +2,7 @@
 import { marked } from 'marked';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SkillCard from '../../../components/SkillCard.astro';
+import EmbedBadge from '../../../components/EmbedBadge.astro';
 import { SITE, badgeById, skillKindById, pick, type Locale } from '../../../consts';
 import { locales, useTranslations, localizedPath, type Lang } from '../../../i18n/utils';
 import { getAllSkills, relatedSkills } from '../../../lib/skills';
@@ -230,6 +231,7 @@ const jsonLd = [
             </>
           )}
         </dl>
+        <EmbedBadge lang={lang} name={d.name} pageUrl={abs(localizedPath(lang, `skills/${skill.id}`))} />
       </aside>
     </div>
 

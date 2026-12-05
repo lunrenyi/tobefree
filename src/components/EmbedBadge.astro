@@ -1,0 +1,235 @@
+---
+import { SITE } from '../consts';
+import { localizedPath, type Lang } from '../i18n/utils';
+
+interface Props {
+  lang: Lang;
+  name: string;
+  pageUrl: string;
+}
+
+const { lang, name, pageUrl } = Astro.props;
+const badgeLight = `${SITE.url}/badge.svg`;
+const badgeDark = `${SITE.url}/badge-dark.svg`;
+const badgeCompact = `${SITE.url}/badge-compact.svg`;
+const altText = `Listed on To Be Free — ${name}`;
+
+const mdLight = `[![${altText}](${badgeLight})](${pageUrl})`;
+const mdDark = `[![${altText}](${badgeDark})](${pageUrl})`;
+const mdCompact = `[![${altText}](${badgeCompact})](${pageUrl})`;
+
+const htmlLight = `<a href="${pageUrl}" target="_blank" rel="noopener"><img src="${badgeLight}" alt="${altText}" height="48" /></a>`;
+const htmlDark = `<a href="${pageUrl}" target="_blank" rel="noopener"><img src="${badgeDark}" alt="${altText}" height="48" /></a>`;
+const htmlCompact = `<a href="${pageUrl}" target="_blank" rel="noopener"><img src="${badgeCompact}" alt="${altText}" height="22" /></a>`;
+
+const copyLabel = lang === 'zh' ? '复制 Markdown' : 'Copy Markdown';
+const copyHtmlLabel = lang === 'zh' ? '复制 HTML' : 'Copy HTML';
+const copiedLabel = lang === 'zh' ? '已复制' : 'Copied';
+---
+
+<details class="embed-badge" data-embed-badge>
+  <summary class="embed-summary">
+    <span>🏷️ {lang === 'zh' ? '开发者徽章（嵌入 README）' : 'Maker Badge (for README)'}</span>
+    <span class="chev" aria-hidden="true">▾</span>
+  </summary>
+
+  <div class="embed-body">
+    <p class="embed-hint">
+      {lang === 'zh'
+        ? `如果你是 ${name} 的维护者，可以把这枚无追踪 SVG 徽章放进 GitHub README 或官网：`
+        : `Maintain ${name}? Embed this zero-tracking SVG badge in your GitHub README or site:`}
+    </p>
+
+    <div class="embed-variants" role="tablist" aria-label={lang === 'zh' ? '徽章样式' : 'Badge style'}>
+      <button type="button" class="v-btn active" data-variant="light" data-src="/badge.svg" data-md={mdLight} data-html={htmlLight}>
+        {lang === 'zh' ? '浅色' : 'Light'}
+      </button>
+      <button type="button" class="v-btn" data-variant="dark" data-src="/badge-dark.svg" data-md={mdDark} data-html={htmlDark}>
+        {lang === 'zh' ? '深色' : 'Dark'}
+      </button>
+      <button type="button" class="v-btn" data-variant="compact" data-src="/badge-compact.svg" data-md={mdCompact} data-html={htmlCompact}>
+        {lang === 'zh' ? '紧凑' : 'Compact'}
+      </button>
+    </div>
+
+    <div class="embed-preview">
+      <img src="/badge.svg" alt={altText} loading="lazy" data-preview-img />
+    </div>
+
+    <div class="embed-actions">
+      <button type="button" class="eb-copy primary" data-copy-kind="md" data-label={copyLabel} data-copied={copiedLabel}>
+        {copyLabel}
+      </button>
+      <button type="button" class="eb-copy" data-copy-kind="html" data-label={copyHtmlLabel} data-copied={copiedLabel}>
+        {copyHtmlLabel}
+      </button>
+    </div>
+
+    <p class="embed-supporter">
+      <a href={localizedPath(lang, 'supporters')}>
+        {lang === 'zh' ? '挂上徽章或推荐本站可申请登上支持者榜 →' : 'Share or embed to join the Supporters Wall →'}
+      </a>
+    </p>
+  </div>
+</details>
+
+<style>
+  .embed-badge {
+    margin-top: 1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 0.9rem 1.1rem;
+  }
+  .embed-summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    cursor: pointer;
+    list-style: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+  .embed-summary::-webkit-details-marker {
+    display: none;
+  }
+  .embed-badge[open] .chev {
+    transform: rotate(180deg);
+  }
+  .chev {
+    color: var(--text-faint);
+    transition: transform 0.15s var(--ease);
+  }
+  .embed-body {
+    margin-top: 0.85rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--border-soft);
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .embed-hint {
+    font-size: 0.82rem;
+    color: var(--text-soft);
+    line-height: 1.55;
+  }
+  .embed-variants {
+    display: flex;
+    gap: 0.35rem;
+  }
+  .v-btn {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text-soft);
+    cursor: pointer;
+  }
+  .v-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .embed-preview {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem;
+    border-radius: var(--radius-sm);
+    background: var(--bg-soft);
+    border: 1px dashed var(--border);
+  }
+  .embed-preview img {
+    display: block;
+    max-height: 48px;
+    width: auto;
+  }
+  .embed-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.45rem;
+  }
+  .eb-copy {
+    font-family: var(--font-sans);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.45rem 0.6rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+  }
+  .eb-copy.primary {
+    background: var(--accent-soft);
+    border-color: transparent;
+    color: var(--accent-ink);
+  }
+  .eb-copy:hover {
+    border-color: var(--accent);
+  }
+  .eb-copy.done {
+    background: var(--green-soft);
+    border-color: transparent;
+    color: var(--green);
+  }
+  .embed-supporter {
+    font-size: 0.78rem;
+  }
+  .embed-supporter a {
+    color: var(--text-soft);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+  .embed-supporter a:hover {
+    color: var(--accent-ink);
+  }
+</style>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-embed-badge]')) {
+    const vBtns = Array.from(root.querySelectorAll<HTMLButtonElement>('.v-btn'));
+    const img = root.querySelector<HTMLImageElement>('[data-preview-img]');
+    const copyBtns = Array.from(root.querySelectorAll<HTMLButtonElement>('.eb-copy'));
+    let activeBtn = vBtns[0];
+
+    for (const btn of vBtns) {
+      btn.addEventListener('click', () => {
+        vBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeBtn = btn;
+        if (img && btn.dataset.src) img.src = btn.dataset.src;
+      });
+    }
+
+    for (const btn of copyBtns) {
+      btn.addEventListener('click', async () => {
+        if (!activeBtn) return;
+        const kind = btn.dataset.copyKind === 'html' ? 'html' : 'md';
+        const text = activeBtn.dataset[kind] || '';
+        try {
+          await navigator.clipboard.writeText(text);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          ta.remove();
+        }
+        btn.textContent = btn.dataset.copied || 'Copied';
+        btn.classList.add('done');
+        setTimeout(() => {
+          btn.textContent = btn.dataset.label || 'Copy';
+          btn.classList.remove('done');
+        }, 1600);
+      });
+    }
+  }
+</script>

@@ -2,6 +2,7 @@
 import { marked } from 'marked';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ToolCard from '../../../components/ToolCard.astro';
+import EmbedBadge from '../../../components/EmbedBadge.astro';
 import {
   SITE,
   badgeById,
@@ -240,6 +241,7 @@ const jsonLd = [
             </>
           )}
         </dl>
+        <EmbedBadge lang={lang} name={d.name} pageUrl={abs(localizedPath(lang, `tools/${tool.id}`))} />
       </aside>
     </div>
 
