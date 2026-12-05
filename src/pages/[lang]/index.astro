@@ -86,6 +86,9 @@ const pageSeo = {
       <p class="lede" set:html={t('hero.subtitle')} />
       <div class="cta">
         <a class="btn btn-primary" href={localizedPath(lang, 'tools')}>{t('hero.cta.browse')} →</a>
+        <a class="btn btn-ghost" href={localizedPath(lang, 'starter-pack')}>
+          🚀 {lang === 'zh' ? '一键装机清单' : 'PC Starter Pack'}
+        </a>
         <a class="btn btn-ghost" href={localizedPath(lang, 'about')}>{t('hero.cta.about')}</a>
       </div>
       <ul class="stats">

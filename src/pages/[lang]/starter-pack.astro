@@ -1,0 +1,1032 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE, pick, type Locale } from '../../consts';
+import { localizedPath, useTranslations, type Lang } from '../../i18n/utils';
+import { getAllTools, localePaths } from '../../lib/tools';
+import { STARTER_APPS, STARTER_GROUPS, STARTER_PRESETS } from '../../lib/starter-pack';
+
+export function getStaticPaths() {
+  return localePaths();
+}
+
+const { lang } = Astro.props as { lang: Lang };
+const loc = lang as Locale;
+const t = useTranslations(lang);
+const abs = (p: string) => new URL(p, SITE.url).href;
+
+const allTools = await getAllTools();
+const toolMap = new Map(allTools.map((tool) => [tool.id, tool]));
+
+const resolvedApps = STARTER_APPS
+  .map((spec) => {
+    const tool = toolMap.get(spec.slug);
+    if (!tool) return null;
+    return {
+      ...spec,
+      name: tool.data.name,
+      tagline: pick(tool.data.tagline, loc),
+      license: tool.data.license || (lang === 'zh' ? '免费' : 'Free'),
+      openSource: tool.data.badges.includes('open-source'),
+      href: localizedPath(lang, `tools/${tool.id}`),
+    };
+  })
+  .filter((x): x is NonNullable<typeof x> => x !== null);
+
+const pageTitle =
+  lang === 'zh'
+    ? '新电脑免费无广告装机清单生成器（winget / Homebrew / Flatpak）'
+    : 'Ad-Free New PC Starter Pack Generator (winget / Homebrew / Flatpak)';
+const pageDescription =
+  lang === 'zh'
+    ? `勾选 ${resolvedApps.length} 款免费、无广告、无捆绑软件，一键生成 Windows winget、macOS Homebrew 或 Linux Flatpak 官方源安装命令与可分享装机清单，零安装器套壳。`
+    : `Pick from ${resolvedApps.length} genuinely free, ad-free apps and generate one clean official command or downloadable script for Windows (winget), macOS (Homebrew), or Linux (Flatpak) — no bundled installers.`;
+
+const faq =
+  lang === 'zh'
+    ? [
+        {
+          q: '为什么用 winget / Homebrew / Flatpak 装机，而不是去下载站下 exe/dmg？',
+          a: '下载站经常把免费软件重新打包塞进全家桶和推广插件。winget（Windows 官方）、Homebrew（macOS 开源事实标准）和 Flathub（Linux 官方应用源）直接从开源仓库或软件官方源拉取安装包并校验哈希，一条命令静默装完，后续还能一键全部更新。',
+        },
+        {
+          q: 'Windows 需要提前装 winget 吗？',
+          a: 'Windows 11 和绝大多数已更新的 Windows 10 已内置 winget，直接打开终端（PowerShell）粘贴命令即可。如果提示找不到命令，在微软商店免费更新一下「应用安装程序（App Installer）」即可。',
+        },
+        {
+          q: 'macOS 没有安装 Homebrew 怎么办？',
+          a: '先在终端运行官网命令安装 Homebrew（https://brew.sh），之后粘贴本页生成的 brew 命令即可批量装完所有勾选软件，全程不经过第三方镜像打包。',
+        },
+        {
+          q: '分享装机链接会上传我的数据吗？',
+          a: '不会。本站纯静态零追踪，「分享装机清单」只是把你勾选的系统和软件代号拼在 URL 参数里（例如 ?os=win&apps=firefox,7-zip），完全在你的浏览器本地完成，不经过任何服务器。',
+        },
+      ]
+    : [
+        {
+          q: 'Why install via winget, Homebrew, or Flatpak instead of downloading installers manually?',
+          a: 'Third-party download portals often wrap freeware in adware or outdated binaries. Official package managers (Microsoft winget, Homebrew, and Flathub) pull verified packages directly from official releases with checksum verification, skip click-next wizards, and let you update every app later with one command.',
+        },
+        {
+          q: 'Does Windows include winget out of the box?',
+          a: 'Yes on Windows 11 and up-to-date Windows 10. Open PowerShell or Windows Terminal and paste the generated command. If winget is missing on an older build, install "App Installer" from the Microsoft Store.',
+        },
+        {
+          q: 'What if I have not installed Homebrew on macOS yet?',
+          a: 'Install Homebrew once from https://brew.sh, then paste the generated command or run the downloaded .sh script to install all selected GUI apps (casks) and CLI tools cleanly.',
+        },
+        {
+          q: 'Does "Share My Pack" store anything on a server?',
+          a: 'No. To Be Free is 100% static with zero tracking. Your share link simply encodes the chosen OS and app slugs into the URL query string (?os=mac&apps=firefox,obsidian,vlc) right in your browser.',
+        },
+      ];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: pageTitle,
+    description: pageDescription,
+    url: abs(localizedPath(lang, 'starter-pack')),
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Windows, macOS, Linux',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: t('nav.home'), item: abs(localizedPath(lang, '')) },
+      { '@type': 'ListItem', position: 2, name: lang === 'zh' ? '装机清单生成器' : 'Starter Pack', item: abs(localizedPath(lang, 'starter-pack')) },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faq.map(({ q, a }) => ({
+      '@type': 'Question',
+      name: q,
+      acceptedAnswer: { '@type': 'Answer', text: a },
+    })),
+  },
+];
+
+const winCount = resolvedApps.filter((a) => a.winget).length;
+const macCount = resolvedApps.filter((a) => a.brewCask || a.brewFormula).length;
+const linuxCount = resolvedApps.filter((a) => a.flatpak).length;
+
+const clientPayload = {
+  lang,
+  apps: resolvedApps.map((a) => ({
+    slug: a.slug,
+    name: a.name,
+    winget: a.winget || '',
+    brewCask: a.brewCask || '',
+    brewFormula: a.brewFormula || '',
+    flatpak: a.flatpak || '',
+  })),
+  presets: Object.fromEntries(STARTER_PRESETS.map((p) => [p.id, p.slugs])),
+};
+---
+
+<BaseLayout title={pageTitle} description={pageDescription} jsonLd={jsonLd}>
+  <article class="starter container section">
+    <header class="hero-head">
+      <p class="eyebrow">🚀 {lang === 'zh' ? '开源无广告版 Ninite · 零捆绑' : 'Open-Source Ad-Free Ninite Alternative'}</p>
+      <h1>{lang === 'zh' ? '新电脑免费无广告装机生成器' : 'New PC Ad-Free Starter Pack'}</h1>
+      <p class="lede">
+        {lang === 'zh'
+          ? '勾选你想要的免费无广告软件，一键生成官方源安装命令或脚本（winget / Homebrew / Flatpak）。零下载器套壳、零广告追踪，还能把自己的装机清单生成链接分享给朋友。'
+          : 'Check the genuinely free, ad-free apps you want and get one clean official package-manager command or downloadable script (winget / Homebrew / Flatpak). Zero adware wrappers, zero tracking — plus instant shareable links.'}
+      </p>
+    </header>
+
+    <!-- Controls: OS switcher + Presets + Search -->
+    <section class="toolbar" aria-label={lang === 'zh' ? '装机选项' : 'Starter pack controls'}>
+      <div class="os-tabs" role="tablist" aria-label={lang === 'zh' ? '选择操作系统' : 'Select operating system'}>
+        <button type="button" class="os-tab active" data-os="win" role="tab" aria-selected="true">
+          🪟 Windows <span class="tab-sub">winget · {winCount}</span>
+        </button>
+        <button type="button" class="os-tab" data-os="mac" role="tab" aria-selected="false">
+          🍎 macOS <span class="tab-sub">Homebrew · {macCount}</span>
+        </button>
+        <button type="button" class="os-tab" data-os="linux" role="tab" aria-selected="false">
+          🐧 Linux <span class="tab-sub">Flatpak · {linuxCount}</span>
+        </button>
+      </div>
+
+      <div class="preset-row">
+        <span class="row-label">{lang === 'zh' ? '一键场景预设：' : 'Quick presets:'}</span>
+        <div class="presets">
+          {STARTER_PRESETS.map((p) => (
+            <button type="button" class="preset-btn" data-preset={p.id}>
+              <span aria-hidden="true">{p.icon}</span> {pick(p.label, loc)}
+            </button>
+          ))}
+          <button type="button" class="preset-btn ghost" data-clear>
+            {lang === 'zh' ? '清空' : 'Clear'}
+          </button>
+        </div>
+      </div>
+
+      <div class="filter-row">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input
+            id="sp-search"
+            type="search"
+            autocomplete="off"
+            placeholder={lang === 'zh' ? '快速筛选软件名或用途（如 PDF、录屏、终端）…' : 'Filter apps by name or purpose (e.g. PDF, video, terminal)…'}
+          />
+        </div>
+        <div class="selected-pill">
+          <strong id="sp-count">0</strong>
+          <span>{lang === 'zh' ? '款已选' : 'selected'}</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 2-column layout: App Picker + Sticky Command Panel -->
+    <div class="workspace">
+      <div class="picker" id="sp-picker">
+        {STARTER_GROUPS.map((group) => {
+          const items = resolvedApps.filter((a) => a.group === group.id);
+          return (
+            <section class="group" data-group={group.id}>
+              <h2 class="group-title">
+                <span aria-hidden="true">{group.icon}</span> {pick(group.label, loc)}
+              </h2>
+              <div class="app-grid">
+                {items.map((app) => (
+                  <label
+                    class="app-card"
+                    data-slug={app.slug}
+                    data-has-win={app.winget ? '1' : '0'}
+                    data-has-mac={app.brewCask || app.brewFormula ? '1' : '0'}
+                    data-has-linux={app.flatpak ? '1' : '0'}
+                    data-search={`${app.name} ${app.slug} ${app.tagline} ${app.license}`.toLowerCase()}
+                  >
+                    <input type="checkbox" class="app-check" value={app.slug} />
+                    <div class="app-info">
+                      <div class="app-top">
+                        <span class="app-name">{app.name}</span>
+                        <span class="app-lic">{app.openSource ? app.license : (lang === 'zh' ? '免费' : 'Free')}</span>
+                        <a
+                          class="app-detail"
+                          href={app.href}
+                          target="_blank"
+                          rel="noopener"
+                          title={lang === 'zh' ? `查看 ${app.name} 评测` : `Read ${app.name} review`}
+                          aria-label={`${app.name} review`}
+                        >
+                          ↗
+                        </a>
+                      </div>
+                      <p class="app-tag">{app.tagline}</p>
+                    </div>
+                  </label>
+                ))}
+              </div>
+            </section>
+          );
+        })}
+        <p id="sp-no-match" class="no-match" hidden>
+          {lang === 'zh' ? '当前系统下没有匹配的软件，试试换个关键词或切换操作系统。' : 'No matching apps for this OS. Try another keyword or switch platforms.'}
+        </p>
+      </div>
+
+      <!-- Sticky Command Output Panel -->
+      <aside class="dock" aria-live="polite">
+        <div class="dock-head">
+          <div>
+            <p class="dock-eyebrow" id="sp-dock-os">Windows · winget</p>
+            <h2>{lang === 'zh' ? '一键装机命令' : 'Install Command'}</h2>
+          </div>
+          <span class="dock-badge" id="sp-dock-count">0</span>
+        </div>
+
+        <p class="dock-tip" id="sp-dock-tip">
+          {lang === 'zh'
+            ? '打开 PowerShell 或 Windows 终端，粘贴运行即可从微软官方源静默安装。'
+            : 'Open PowerShell or Windows Terminal and paste to install cleanly from Microsoft’s official winget repo.'}
+        </p>
+
+        <pre class="cmd-box"><code id="sp-cmd"></code></pre>
+
+        <div class="dock-actions">
+          <button
+            type="button"
+            class="btn btn-primary full"
+            id="sp-copy-cmd"
+            data-label={lang === 'zh' ? '📋 复制安装命令' : '📋 Copy Command'}
+            data-copied={lang === 'zh' ? '✓ 已复制到剪贴板' : '✓ Copied!'}
+          >
+            {lang === 'zh' ? '📋 复制安装命令' : '📋 Copy Command'}
+          </button>
+
+          <div class="dock-sub-actions">
+            <button type="button" class="btn btn-ghost" id="sp-download">
+              {lang === 'zh' ? '💾 下载脚本' : '💾 Download Script'}
+            </button>
+            <button
+              type="button"
+              class="btn btn-ghost"
+              id="sp-share"
+              data-label={lang === 'zh' ? '🔗 分享我的清单' : '🔗 Share Pack URL'}
+              data-copied={lang === 'zh' ? '✓ 分享链接已复制' : '✓ Share Link Copied'}
+            >
+              {lang === 'zh' ? '🔗 分享我的清单' : '🔗 Share Pack URL'}
+            </button>
+          </div>
+        </div>
+
+        <p class="dock-note">
+          {lang === 'zh'
+            ? '所有包 ID 均直接对应官方源（winget / Homebrew / Flathub），无第三方打包、无任何追踪。'
+            : 'All package IDs point straight to official sources (winget / Homebrew / Flathub) — zero third-party wrappers or tracking.'}
+        </p>
+      </aside>
+    </div>
+
+    <!-- FAQ -->
+    <section class="faq-block">
+      <h2>{lang === 'zh' ? '常见问题' : 'Frequently Asked Questions'}</h2>
+      <dl class="faq-list">
+        {faq.map(({ q, a }) => (
+          <div class="qa">
+            <dt>{q}</dt>
+            <dd>{a}</dd>
+          </div>
+        ))}
+      </dl>
+    </section>
+  </article>
+
+  <script id="sp-data" type="application/json" set:html={JSON.stringify(clientPayload)} />
+</BaseLayout>
+
+<style>
+  .starter {
+    padding-block: 2.2rem 2rem;
+  }
+  .hero-head {
+    max-width: 780px;
+    margin-bottom: 2rem;
+  }
+  .hero-head h1 {
+    font-size: clamp(1.9rem, 5vw, 2.9rem);
+    margin-top: 0.45rem;
+  }
+  .lede {
+    color: var(--text-soft);
+    font-size: 1.06rem;
+    margin-top: 0.8rem;
+    line-height: 1.75;
+  }
+
+  .toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.2rem 1.3rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.8rem;
+  }
+  .os-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+  .os-tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.95rem;
+    font-weight: 700;
+    padding: 0.6rem 1.05rem;
+    border-radius: 12px;
+    border: 1.5px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+  }
+  .os-tab:hover {
+    border-color: var(--accent);
+  }
+  .os-tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .tab-sub {
+    font-size: 0.78rem;
+    font-weight: 500;
+    opacity: 0.85;
+  }
+
+  .preset-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+  }
+  .row-label {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--text-faint);
+  }
+  .presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+  }
+  .preset-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--font-sans);
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 0.38rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text-soft);
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+  }
+  .preset-btn:hover,
+  .preset-btn.active {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+  }
+  .preset-btn.ghost {
+    background: transparent;
+    color: var(--text-faint);
+  }
+
+  .filter-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+  }
+  .search-box {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    flex: 1 1 280px;
+    max-width: 480px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 0.25rem 1rem;
+  }
+  .search-box:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
+  .search-box input {
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--text);
+    font-family: var(--font-sans);
+    font-size: 0.92rem;
+    width: 100%;
+    padding: 0.35rem 0;
+  }
+  .selected-pill {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.35rem;
+    padding: 0.35rem 0.9rem;
+    border-radius: 999px;
+    background: var(--green-soft);
+    color: var(--green);
+    font-size: 0.86rem;
+    font-weight: 700;
+  }
+  .selected-pill strong {
+    font-family: var(--font-mono);
+    font-size: 1rem;
+  }
+
+  .workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(300px, 0.95fr);
+    gap: 1.6rem;
+    align-items: start;
+  }
+  .group {
+    margin-bottom: 1.7rem;
+  }
+  .group[hidden] {
+    display: none;
+  }
+  .group-title {
+    font-size: 1.15rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .app-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+    gap: 0.7rem;
+  }
+  .app-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    padding: 0.8rem 0.9rem;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: border-color 0.15s, background-color 0.15s, transform 0.15s;
+  }
+  .app-card[hidden] {
+    display: none;
+  }
+  .app-card:hover {
+    border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+    transform: translateY(-1px);
+  }
+  .app-card:has(.app-check:checked) {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent-soft) 50%, var(--surface));
+  }
+  .app-check {
+    margin-top: 0.22rem;
+    width: 17px;
+    height: 17px;
+    accent-color: var(--accent);
+    flex-shrink: 0;
+    cursor: pointer;
+  }
+  .app-info {
+    min-width: 0;
+    flex: 1;
+  }
+  .app-top {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .app-name {
+    font-weight: 700;
+    font-size: 0.94rem;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .app-lic {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    color: var(--text-faint);
+    background: var(--surface-2);
+    border: 1px solid var(--border-soft);
+    padding: 0.08rem 0.38rem;
+    border-radius: 6px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .app-detail {
+    margin-left: auto;
+    font-size: 0.82rem;
+    color: var(--text-faint);
+    padding: 0 0.2rem;
+    flex-shrink: 0;
+  }
+  .app-detail:hover {
+    color: var(--accent-ink);
+  }
+  .app-tag {
+    font-size: 0.8rem;
+    color: var(--text-soft);
+    line-height: 1.45;
+    margin-top: 0.25rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .no-match {
+    text-align: center;
+    padding: 2.5rem 1rem;
+    color: var(--text-faint);
+  }
+
+  /* Sticky Command Dock */
+  .dock {
+    position: sticky;
+    top: 78px;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 1.25rem;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .dock-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+  }
+  .dock-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 700;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+  .dock-head h2 {
+    font-size: 1.25rem;
+    margin-top: 0.15rem;
+  }
+  .dock-badge {
+    min-width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent-ink);
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.95rem;
+  }
+  .dock-tip {
+    font-size: 0.84rem;
+    color: var(--text-soft);
+    line-height: 1.55;
+  }
+  .cmd-box {
+    background: #1b1612;
+    color: #f3e9dc;
+    border-radius: var(--radius);
+    padding: 0.95rem 1rem;
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    line-height: 1.6;
+    overflow-x: auto;
+    max-height: 290px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    word-break: break-all;
+    border: 1px solid #352b22;
+  }
+  .dock-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+  }
+  .btn.full {
+    width: 100%;
+    justify-content: center;
+  }
+  .dock-sub-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+  .dock-sub-actions .btn {
+    justify-content: center;
+    font-size: 0.83rem;
+    padding: 0.58rem 0.75rem;
+  }
+  .btn.copied {
+    background: var(--green) !important;
+    border-color: var(--green) !important;
+    color: #fff !important;
+  }
+  .dock-note {
+    font-size: 0.77rem;
+    color: var(--text-faint);
+    line-height: 1.5;
+  }
+
+  /* FAQ */
+  .faq-block {
+    margin-top: 3.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border);
+    max-width: 820px;
+  }
+  .faq-block h2 {
+    font-size: 1.55rem;
+    margin-bottom: 1.2rem;
+  }
+  .faq-list {
+    display: grid;
+    gap: 0.9rem;
+  }
+  .qa {
+    padding: 1.1rem 1.3rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+  }
+  .qa dt {
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+    font-size: 1rem;
+  }
+  .qa dd {
+    color: var(--text-soft);
+    font-size: 0.94rem;
+    line-height: 1.7;
+  }
+
+  @media (max-width: 920px) {
+    .workspace {
+      grid-template-columns: 1fr;
+    }
+    .dock {
+      position: static;
+    }
+  }
+</style>
+
+<script>
+  interface AppItem {
+    slug: string;
+    name: string;
+    winget: string;
+    brewCask: string;
+    brewFormula: string;
+    flatpak: string;
+  }
+  interface Payload {
+    lang: 'zh' | 'en';
+    apps: AppItem[];
+    presets: Record<string, string[]>;
+  }
+
+  const raw = document.getElementById('sp-data')?.textContent;
+  if (raw) {
+    const data = JSON.parse(raw) as Payload;
+    const isZh = data.lang === 'zh';
+    const appBySlug = new Map(data.apps.map((a) => [a.slug, a]));
+
+    const osTabs = Array.from(document.querySelectorAll<HTMLButtonElement>('.os-tab'));
+    const presetBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-preset]'));
+    const clearBtn = document.querySelector<HTMLButtonElement>('[data-clear]');
+    const searchInput = document.getElementById('sp-search') as HTMLInputElement | null;
+    const groups = Array.from(document.querySelectorAll<HTMLElement>('.group'));
+    const cards = Array.from(document.querySelectorAll<HTMLLabelElement>('.app-card'));
+    const noMatch = document.getElementById('sp-no-match');
+    const countEl = document.getElementById('sp-count');
+    const dockCountEl = document.getElementById('sp-dock-count');
+    const dockOsEl = document.getElementById('sp-dock-os');
+    const dockTipEl = document.getElementById('sp-dock-tip');
+    const cmdEl = document.getElementById('sp-cmd');
+    const copyCmdBtn = document.getElementById('sp-copy-cmd') as HTMLButtonElement | null;
+    const downloadBtn = document.getElementById('sp-download') as HTMLButtonElement | null;
+    const shareBtn = document.getElementById('sp-share') as HTMLButtonElement | null;
+
+    type OS = 'win' | 'mac' | 'linux';
+    let currentOs: OS = 'win';
+    const selected = new Set<string>();
+
+    function detectOs(): OS {
+      const ua = navigator.userAgent.toLowerCase();
+      if (ua.includes('mac os') || ua.includes('macintosh')) return 'mac';
+      if (ua.includes('linux') && !ua.includes('android')) return 'linux';
+      return 'win';
+    }
+
+    function supportsOs(app: AppItem, os: OS): boolean {
+      if (os === 'win') return Boolean(app.winget);
+      if (os === 'mac') return Boolean(app.brewCask || app.brewFormula);
+      return Boolean(app.flatpak);
+    }
+
+    function activeSelected(): AppItem[] {
+      return data.apps.filter((a) => selected.has(a.slug) && supportsOs(a, currentOs));
+    }
+
+    function buildCommand(os: OS, items: AppItem[]): string {
+      if (!items.length) {
+        return isZh
+          ? '# ← 在左侧勾选软件，或点击上方「一键场景预设」'
+          : '# ← Check apps on the left or click a quick preset above';
+      }
+      if (os === 'win') {
+        const ids = items.map((a) => a.winget).filter(Boolean);
+        return `winget install --id ${ids.join(' ')} -e --accept-package-agreements --accept-source-agreements`;
+      }
+      if (os === 'mac') {
+        const casks = items.map((a) => a.brewCask).filter(Boolean);
+        const formulae = items.map((a) => a.brewFormula).filter(Boolean);
+        const parts: string[] = [];
+        if (casks.length) parts.push(`brew install --cask ${casks.join(' ')}`);
+        if (formulae.length) parts.push(`brew install ${formulae.join(' ')}`);
+        return parts.join(' && \\\n  ');
+      }
+      const fp = items.map((a) => a.flatpak).filter(Boolean);
+      return `flatpak install -y flathub ${fp.join(' ')}`;
+    }
+
+    function buildScript(os: OS, items: AppItem[]): { filename: string; content: string } {
+      const names = items.map((a) => a.name).join(', ');
+      const shareUrl = buildShareUrl();
+      if (os === 'win') {
+        const lines = [
+          '# To Be Free — Ad-Free Windows Starter Pack',
+          `# Selected (${items.length}): ${names}`,
+          `# Share link: ${shareUrl}`,
+          '',
+          '$packages = @(',
+          ...items.map((a) => `  "${a.winget}"`),
+          ')',
+          'foreach ($pkg in $packages) {',
+          '  Write-Host "Installing $pkg..." -ForegroundColor Green',
+          '  winget install --id $pkg -e --accept-package-agreements --accept-source-agreements',
+          '}',
+          'Write-Host "All done! Enjoy your ad-free setup." -ForegroundColor Cyan',
+        ];
+        return { filename: 'tobefree-starter-pack.ps1', content: lines.join('\r\n') };
+      }
+      if (os === 'mac') {
+        const casks = items.map((a) => a.brewCask).filter(Boolean);
+        const formulae = items.map((a) => a.brewFormula).filter(Boolean);
+        const lines = [
+          '#!/usr/bin/env bash',
+          'set -e',
+          '# To Be Free — Ad-Free macOS Starter Pack',
+          `# Selected (${items.length}): ${names}`,
+          `# Share link: ${shareUrl}`,
+          '',
+          'if ! command -v brew >/dev/null 2>&1; then',
+          '  echo "Homebrew is not installed. Visit https://brew.sh first."',
+          '  exit 1',
+          'fi',
+          ...(casks.length ? ['', `brew install --cask ${casks.join(' ')}`] : []),
+          ...(formulae.length ? ['', `brew install ${formulae.join(' ')}`] : []),
+          '',
+          'echo "All done! Enjoy your ad-free setup."',
+        ];
+        return { filename: 'tobefree-starter-pack-mac.sh', content: lines.join('\n') };
+      }
+      const fp = items.map((a) => a.flatpak).filter(Boolean);
+      const lines = [
+        '#!/usr/bin/env bash',
+        'set -e',
+        '# To Be Free — Ad-Free Linux Starter Pack (Flatpak)',
+        `# Selected (${items.length}): ${names}`,
+        `# Share link: ${shareUrl}`,
+        '',
+        'flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo',
+        `flatpak install -y flathub ${fp.join(' ')}`,
+        'echo "All done! Enjoy your ad-free setup."',
+      ];
+      return { filename: 'tobefree-starter-pack-linux.sh', content: lines.join('\n') };
+    }
+
+    function buildShareUrl(): string {
+      const items = activeSelected();
+      const url = new URL(window.location.href);
+      url.searchParams.set('os', currentOs);
+      if (items.length) {
+        url.searchParams.set('apps', items.map((a) => a.slug).join(','));
+      } else {
+        url.searchParams.delete('apps');
+      }
+      return url.toString();
+    }
+
+    function render() {
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      let visibleTotal = 0;
+
+      for (const tab of osTabs) {
+        const active = tab.dataset.os === currentOs;
+        tab.classList.toggle('active', active);
+        tab.setAttribute('aria-selected', String(active));
+      }
+
+      for (const card of cards) {
+        const slug = card.dataset.slug || '';
+        const hasOs =
+          currentOs === 'win'
+            ? card.dataset.hasWin === '1'
+            : currentOs === 'mac'
+              ? card.dataset.hasMac === '1'
+              : card.dataset.hasLinux === '1';
+        const matchQ = !q || (card.dataset.search || '').includes(q);
+        const show = hasOs && matchQ;
+        card.hidden = !show;
+        if (show) visibleTotal++;
+
+        const cb = card.querySelector<HTMLInputElement>('.app-check');
+        if (cb) cb.checked = selected.has(slug);
+      }
+
+      for (const group of groups) {
+        const anyVisible = Boolean(group.querySelector('.app-card:not([hidden])'));
+        group.hidden = !anyVisible;
+      }
+      if (noMatch) noMatch.hidden = visibleTotal !== 0;
+
+      const items = activeSelected();
+      if (countEl) countEl.textContent = String(items.length);
+      if (dockCountEl) dockCountEl.textContent = String(items.length);
+
+      if (dockOsEl) {
+        dockOsEl.textContent =
+          currentOs === 'win'
+            ? 'Windows · winget'
+            : currentOs === 'mac'
+              ? 'macOS · Homebrew'
+              : 'Linux · Flatpak (Flathub)';
+      }
+      if (dockTipEl) {
+        dockTipEl.textContent =
+          currentOs === 'win'
+            ? isZh
+              ? '打开 PowerShell 或 Windows 终端，粘贴运行即可从微软官方源静默安装。'
+              : 'Open PowerShell or Windows Terminal and paste to install cleanly from Microsoft’s official winget repo.'
+            : currentOs === 'mac'
+              ? isZh
+                ? '打开 macOS 终端，粘贴运行即可通过 Homebrew 自动安装 GUI 应用与命令行工具。'
+                : 'Open macOS Terminal and paste to install selected GUI casks and CLI formulae via Homebrew.'
+              : isZh
+                ? '打开 Linux 终端，粘贴运行即可通过 Flathub 官方源批量安装沙箱化应用。'
+                : 'Open your Linux terminal and paste to batch-install verified Flathub apps via Flatpak.';
+      }
+
+      if (cmdEl) cmdEl.textContent = buildCommand(currentOs, items);
+      if (copyCmdBtn) copyCmdBtn.disabled = items.length === 0;
+      if (downloadBtn) downloadBtn.disabled = items.length === 0;
+      if (shareBtn) shareBtn.disabled = items.length === 0;
+    }
+
+    async function copyText(text: string, btn: HTMLButtonElement) {
+      try {
+        await navigator.clipboard.writeText(text);
+      } catch {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+      btn.textContent = btn.dataset.copied || 'Copied';
+      btn.classList.add('copied');
+      setTimeout(() => {
+        btn.textContent = btn.dataset.label || 'Copy';
+        btn.classList.remove('copied');
+      }, 1700);
+    }
+
+    // Event wiring
+    for (const tab of osTabs) {
+      tab.addEventListener('click', () => {
+        currentOs = (tab.dataset.os as OS) || 'win';
+        render();
+      });
+    }
+
+    for (const card of cards) {
+      const cb = card.querySelector<HTMLInputElement>('.app-check');
+      const link = card.querySelector<HTMLAnchorElement>('.app-detail');
+      link?.addEventListener('click', (e) => e.stopPropagation());
+      cb?.addEventListener('change', () => {
+        const slug = cb.value;
+        if (cb.checked) selected.add(slug);
+        else selected.delete(slug);
+        presetBtns.forEach((b) => b.classList.remove('active'));
+        render();
+      });
+    }
+
+    for (const btn of presetBtns) {
+      btn.addEventListener('click', () => {
+        const id = btn.dataset.preset || '';
+        const slugs = data.presets[id] || [];
+        selected.clear();
+        for (const s of slugs) {
+          if (appBySlug.has(s)) selected.add(s);
+        }
+        presetBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        render();
+      });
+    }
+
+    clearBtn?.addEventListener('click', () => {
+      selected.clear();
+      presetBtns.forEach((b) => b.classList.remove('active'));
+      render();
+    });
+
+    searchInput?.addEventListener('input', render);
+
+    copyCmdBtn?.addEventListener('click', () => {
+      const items = activeSelected();
+      if (!items.length || !copyCmdBtn) return;
+      copyText(buildCommand(currentOs, items), copyCmdBtn);
+    });
+
+    downloadBtn?.addEventListener('click', () => {
+      const items = activeSelected();
+      if (!items.length) return;
+      const { filename, content } = buildScript(currentOs, items);
+      const blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    });
+
+    shareBtn?.addEventListener('click', () => {
+      if (!shareBtn) return;
+      const url = buildShareUrl();
+      window.history.replaceState(null, '', url);
+      copyText(url, shareBtn);
+    });
+
+    // Init from URL params or default OS + Everyday preset
+    const params = new URLSearchParams(window.location.search);
+    const paramOs = params.get('os');
+    if (paramOs === 'win' || paramOs === 'mac' || paramOs === 'linux') {
+      currentOs = paramOs;
+    } else {
+      currentOs = detectOs();
+    }
+
+    const paramApps = params.get('apps');
+    if (paramApps) {
+      for (const s of paramApps.split(',').map((x) => x.trim())) {
+        if (appBySlug.has(s)) selected.add(s);
+      }
+    } else {
+      for (const s of data.presets.everyday || []) {
+        if (appBySlug.has(s)) selected.add(s);
+      }
+      presetBtns[0]?.classList.add('active');
+    }
+
+    render();
+  }
+</script>

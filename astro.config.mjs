@@ -121,6 +121,7 @@ function buildLastmodMap() {
     map.set(`/${lang}/tools/`, siteLatest);
     map.set(`/${lang}/skills/`, skillsLatest);
     map.set(`/${lang}/collections/`, colsLatest);
+    map.set(`/${lang}/starter-pack/`, '2026-12-05');
   }
 
   return { map, siteLatest };

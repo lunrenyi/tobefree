@@ -36,6 +36,7 @@ export const GET: APIRoute = async () => {
   md += `- [English Home](${abs(localizedPath('en', ''))}) | [中文首页](${abs(localizedPath('zh', ''))})\n`;
   md += `- [All Software Tools (${tools.length})](${abs(localizedPath('en', 'tools'))}) | [全部软件](${abs(localizedPath('zh', 'tools'))})\n`;
   md += `- [All Skills & MCP (${skills.length})](${abs(localizedPath('en', 'skills'))}) | [全部技能与 MCP](${abs(localizedPath('zh', 'skills'))})\n`;
+  md += `- [Ad-Free New PC Starter Pack Generator (winget / Homebrew / Flatpak)](${abs(localizedPath('en', 'starter-pack'))}) | [新电脑一键装机命令生成器](${abs(localizedPath('zh', 'starter-pack'))})\n`;
   md += `- [Inclusion Standards](${abs(localizedPath('en', 'about'))}) | [收录标准](${abs(localizedPath('zh', 'about'))})\n\n`;
 
   md += `## Software Categories (${CATEGORIES.length})\n\n`;
