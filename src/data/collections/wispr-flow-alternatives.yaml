@@ -1,0 +1,47 @@
+title:
+  zh: Wispr Flow / Superwhisper 免费离线语音输入替代
+  en: Free Offline Wispr Flow & Superwhisper Alternatives
+description:
+  zh: 8 款在自己电脑或浏览器本地跑 Whisper / Parakeet / SenseVoice 的免费语音输入与转写工具，不传录音上云、不收月费。
+  en: 8 free local speech-to-text and voice-typing alternatives to Wispr Flow and Superwhisper — run Whisper, Parakeet, or SenseVoice offline with zero subscriptions or cloud audio uploads.
+intro:
+  zh: Wispr Flow、Superwhisper 这类 AI 语音听写软件每月动辄收 10～15 美元订阅费，还常常把你的口述录音发往云端处理。如今本地 Whisper、Parakeet 和 SenseVoice 模型在普通笔记本上就能秒级出字：无论是全局按快捷键随时语音输入、浏览器内直接听写，还是把一小时会议录音转成带时间轴字幕，这里都有彻底免费的离线方案。
+  en: Subscription voice-dictation apps like Wispr Flow and Superwhisper charge $10–$15/month and often send your voice to cloud servers. Modern local Whisper, Parakeet, and SenseVoice models transcribe in real time right on your laptop — covering global push-to-talk dictation, browser typing, and full meeting transcripts for free.
+criteria:
+  zh:
+    - 语音识别在本地设备完成，录音不上传外部服务器。
+    - 没有按分钟计费、没有字数上限、无需订阅。
+    - 不要求注册账号，模型下载一次后断网可用。
+    - 覆盖全局按键语音输入、浏览器听写与长音频文件转字幕三类场景。
+  en:
+    - Transcription runs locally on your machine; audio never leaves your device.
+    - No per-minute fees, word caps, or recurring subscriptions.
+    - No account required; works offline after a one-time model download.
+    - Covers global push-to-talk dictation, browser typing, and long-file transcription.
+tools:
+  - handy
+  - yap-voice-typing
+  - whisper-cpp
+  - faster-whisper
+  - buzz
+  - vibe
+  - sensevoice
+  - natively
+skills: []
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 最像 Wispr Flow「在任何软件里按住快捷键说话就上屏」的是哪一款？
+      a: Handy（MIT 开源，支持 Windows / macOS / Linux）。内置本地 Whisper 和极速 Parakeet 模型，在聊天框、编辑器、文档里按住快捷键说完松手，文字直接输入光标处，全程断网零月费。
+    - q: 只想在 Chrome / Firefox 网页框里语音打字，不想装桌面软件？
+      a: 用 Yap Voice Typing 浏览器扩展：在浏览器内部本地跑 Whisper，支持 99 种语言，免注册、无限制。
+    - q: 要把一小时的会议录音或视频导出带时间轴的 SRT 字幕，选哪个？
+      a: 桌面图形界面选 Vibe 或 Buzz；中文/粤语/东亚语种追求极致速度选阿里开源的 SenseVoice；命令行批处理选 whisper.cpp 或 faster-whisper。
+  en:
+    - q: Which tool is the closest drop-in replacement for Wispr Flow’s push-to-talk dictation?
+      a: Handy (MIT-licensed for Windows, macOS, and Linux). Hold a shortcut in any app, speak, release, and local Whisper or Parakeet models type straight into your cursor completely offline.
+    - q: What if I only want voice typing inside Chrome or Firefox?
+      a: Yap Voice Typing runs Whisper locally inside your browser across 99 languages with no sign-up or usage limits.
+    - q: Which tool is best for transcribing hour-long meetings or generating SRT subtitles?
+      a: Vibe and Buzz give clean desktop GUIs for file transcription and subtitles; SenseVoice excels at ultra-fast CJK/English recognition, and whisper.cpp / faster-whisper shine for CLI batch scripts.

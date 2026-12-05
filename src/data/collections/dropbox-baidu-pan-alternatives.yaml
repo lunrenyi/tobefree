@@ -1,0 +1,47 @@
+title:
+  zh: Dropbox / 百度网盘 / Google 相册自建与免费同步替代
+  en: Free Dropbox, Google Drive & Google Photos Alternatives
+description:
+  zh: 8 款开源的文件同步、局域网直传、自建私人网盘与相册管理工具，不限速、不审查删文件、不收空间扩容月租。
+  en: 8 open-source tools for P2P file sync, LAN transfers, self-hosted cloud drives, and private photo libraries — zero speed caps, zero storage rent, full ownership.
+intro:
+  zh: 商业网盘的套路大家都熟：免费空间越缩越小、下载速度卡到几十 KB、照片隐私被扫、甚至突然和谐你的备份文件。用开源方案把文件主权拿回来其实有不同门槛：零服务器就能点对点同步的 Syncthing 和 LocalSend，以及在旧电脑或 NAS 上搭出比商业云盘更好用的 Nextcloud 与 Immich。
+  en: Commercial cloud storage squeezes free quotas, throttles downloads, and charges perpetual rent for your own files and family photos. Taking back ownership ranges from zero-server P2P sync (Syncthing, LocalSend) to self-hosting full replacements for Google Drive (Nextcloud) and Google Photos (Immich).
+criteria:
+  zh:
+    - 100% 开源透明，文件只存在于你自己的设备或自有服务器上。
+    - 绝不人为限速，没有会员提速通道。
+    - 既包含零服务器的纯点对点方案，也包含 NAS/服务器自建方案。
+    - 支持端到端加密备份，防止任何第三方窥探。
+  en:
+    - 100% open source; files stay solely on your devices or your own server.
+    - Zero artificial bandwidth throttling or storage tier traps.
+    - Covers zero-server P2P tools as well as full NAS/Docker self-hosting.
+    - Supports client-side encryption for zero-knowledge offsite backups.
+tools:
+  - nextcloud
+  - syncthing
+  - localsend
+  - immich
+  - ente-photos
+  - rclone
+  - kopia
+  - cryptomator
+skills: []
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 没有公网服务器或 NAS，怎么在电脑和手机间免费同步传文件？
+      a: 多设备持续自动同步文件夹用 Syncthing（点对点加密、零云端中转）；临时给手机、平板、同事传大文件用 LocalSend（开源跨平台版 AirDrop，局域网满速直传）。
+    - q: 想彻底替代 Google 相册和 iCloud 照片备份，选哪个？
+      a: 自己有 NAS 或旧主机首选 Immich：界面体验、手机自动备份、本地人脸与语义搜图几乎媲美 Google Photos；如果希望连服务端也端到端加密可看 Ente Photos。
+    - q: 如果还是要把冷备份存一份在第三方对象存储/网盘里，怎么保证不被偷看？
+      a: 用 Cryptomator 或 Kopia / Rclone（开启 Crypt 加密）先在本地把文件名和内容彻底加密再上传，服务商看到的只有乱码密文。
+  en:
+    - q: How do I sync and share files across devices without renting a server?
+      a: Use Syncthing for continuous, encrypted peer-to-peer folder sync across computers and phones, and LocalSend for instant cross-platform AirDrop-style transfers over Wi-Fi.
+    - q: What is the best self-hosted alternative to Google Photos?
+      a: Immich delivers mobile auto-backup, timeline scrubbing, and local AI search that feels remarkably close to Google Photos — all on your own hardware. Ente Photos adds end-to-end encrypted cloud/self-hosted storage.
+    - q: How can I encrypt backups before storing a copy on cheap cloud storage?
+      a: Encrypt locally first with Cryptomator, Kopia, or Rclone Crypt so the storage provider only ever sees ciphertext.

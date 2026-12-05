@@ -1,0 +1,48 @@
+title:
+  zh: TeamViewer / 向日葵 / ToDesk 免费远程替代
+  en: Free TeamViewer & AnyDesk Alternatives (No Limits)
+description:
+  zh: 9 款不误判「商业用途」、不限速、无弹窗广告的开源远程桌面与内网直连工具，支持自建中继或点对点直连，帮父母修电脑和远程办公都省心。
+  en: 9 open-source remote desktop and mesh-networking alternatives to TeamViewer and AnyDesk — no "commercial use detected" lockouts, no session timers, self-hostable relays.
+intro:
+  zh: 商业远程桌面软件几乎都有同一套剧本：免费期很好用，用熟之后开始弹出「检测到商业用途」、强制 5 分钟断线、画质限 720p 或逼着买会员。这里的开源替代覆盖三类需求：像 TeamViewer 一样输连接码即连的 RustDesk、超低延迟 4K/60 帧串流的 Sunshine+Moonlight，以及免客户端网页直连的 Guacamole 与 MeshCentral。
+  en: 'Commercial remote desktop tools follow the same playbook: generous at first, then "commercial use detected" pop-ups, 5-minute disconnects, and throttled frame rates. This list covers drop-in ID-based remote support (RustDesk), ultra-low-latency 4K streaming (Sunshine + Moonlight), and browser-based self-hosted fleet access.'
+criteria:
+  zh:
+    - 没有「疑似商业用途」误封，不限时、不强制降画质。
+    - 支持点对点直连或自建中继服务器，画面流量掌握在自己手里。
+    - 全员开源或核心免费，无启动广告与静默后台驻留推销。
+    - 覆盖跨平台桌面控制、高帧率串流与内网组网三种主流方案。
+  en:
+    - Zero "commercial use suspected" lockouts or artificial session timers.
+    - Supports P2P direct connections or self-hosted relays you control.
+    - Open-source core with no pop-up ads or upsell banners.
+    - Covers helpdesk remote control, high-FPS streaming, and mesh VPN access.
+tools:
+  - rustdesk
+  - moonlight
+  - sunshine
+  - remmina
+  - meshcentral
+  - guacamole
+  - tigervnc
+  - freerdp
+  - tailscale
+skills: []
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 操作习惯最像 TeamViewer / ToDesk 的是哪一款？
+      a: RustDesk。输入对方 ID 和临时密码就能连，支持 Windows、macOS、Linux、Android、iOS 全端；如果官方公共中继偶发偏慢，用一台入门云服务器 5 分钟就能搭自己的私有中继，彻底不限速。
+    - q: 远程写代码、剪视频或玩游戏，想要极低延迟选哪个？
+      a: 被控端装 Sunshine，主控端装 Moonlight，再配合 Tailscale 异地组网，可实现接近局域网体验的高帧率超低延迟串流，画质远超常规远程桌面。
+    - q: 公司内网或家庭 NAS 有多台电脑要管理，不想每台都装客户端怎么办？
+      a: 自建 Apache Guacamole 或 MeshCentral，直接用浏览器就能安全连接内网所有机器的 RDP / VNC / SSH。
+  en:
+    - q: Which tool is the closest drop-in replacement for TeamViewer or AnyDesk?
+      a: RustDesk. It uses the familiar ID + password flow across Windows, macOS, Linux, iOS, and Android, and you can host your own lightweight relay server in minutes for guaranteed speed and privacy.
+    - q: What gives the lowest latency for remote coding, editing, or gaming?
+      a: Run Sunshine on the host and Moonlight on the client (paired with Tailscale for remote access) — hardware-accelerated 60–120 FPS streaming with far less lag than standard RDP/VNC.
+    - q: Can I access remote machines from a browser without installing a client?
+      a: Yes — self-host Apache Guacamole or MeshCentral to reach RDP, VNC, and SSH sessions directly in any web browser.

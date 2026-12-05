@@ -1,0 +1,50 @@
+title:
+  zh: 印象笔记 / OneNote 免费本地笔记替代
+  en: Free Evernote & OneNote Alternatives (Local-First)
+description:
+  zh: 10 款把笔记存在本地硬盘、无开屏广告、支持 Markdown 与双向链接的免费笔记软件，彻底告别印象笔记弹窗广告与限设备同步。
+  en: 10 local-first, ad-free note-taking alternatives to Evernote and OneNote — keep Markdown notes on your own disk with no device limits or upgrade pop-ups.
+intro:
+  zh: 印象笔记免费版限 2 台设备、广告满天飞，OneNote 则把笔记绑死在微软私有云格式里难迁移。写给未来十年的知识库，最核心的标准只有两条：**数据存在你自己能打开的本地文件里，软件本身干净不打扰**。这 10 款涵盖纯本地 Markdown、开源加密同步、大纲双链和手写 PDF 笔记。
+  en: Evernote’s free tier is cramped with device caps and upgrade pop-ups, while OneNote locks notebooks into proprietary cloud sync. Notes you expect to read ten years from now belong in open, local-first files inside calm, ad-free apps — spanning Markdown vaults, encrypted sync, outliners, and stylus notebooks.
+criteria:
+  zh:
+    - 核心写作与整理功能永久免费，无开屏广告、无 2 台设备上限。
+    - 支持本地存储与开放格式导出（Markdown / HTML / PDF），随时可迁走。
+    - 断网离线可完整读写搜索，不依赖厂商云端是否存活。
+    - 覆盖长文写作、知识图谱、加密同步与手写笔记四类习惯。
+  en:
+    - Core writing and organization free forever with zero ads or 2-device caps.
+    - Local storage with open export formats (Markdown, HTML, PDF) for easy exit.
+    - Full offline reading, editing, and search.
+    - Covers long-form writing, knowledge graphs, encrypted sync, and handwriting.
+tools:
+  - obsidian
+  - joplin
+  - logseq
+  - appflowy
+  - siyuan
+  - trilium-notes
+  - standard-notes
+  - anytype
+  - zettlr
+  - xournalpp
+skills:
+  - obsidian-skills
+featured: false
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 从印象笔记迁移出来，最顺手的是哪一款？
+      a: Joplin（完全开源，原生支持导入印象笔记 `.enex` 导出包、网页剪藏和端到端加密同步到 WebDAV/Nextcloud）；如果更喜欢纯本地 Markdown 文件夹 + 强大插件生态，选 Obsidian。
+    - q: 中文体验好、支持块级引用和类似 Notion/双链混合排版选哪个？
+      a: 思源笔记（SiYuan，开源、本地优先、中文社区非常活跃）或 Logseq（纯开源大纲双链笔记）。
+    - q: 习惯像 OneNote 那样拿手写笔在平板或电脑上画草图、标 PDF 选哪个？
+      a: Xournal++ 是开源免费的手写笔记与 PDF 批注神器，支持压感笔和 LaTeX 公式插入，完全离线。
+  en:
+    - q: Which app makes migrating away from Evernote easiest?
+      a: Joplin imports Evernote `.enex` files cleanly, ships a web clipper, and supports end-to-end encrypted sync over WebDAV/Nextcloud/S3. If you prefer plain Markdown folders with a vast plugin ecosystem, pick Obsidian.
+    - q: What replaces OneNote for stylus handwriting and PDF markup?
+      a: Xournal++ is an open-source, offline handwriting notebook and PDF annotator with pressure-sensitive pen support and LaTeX insertion.
+    - q: Which options are 100% open source with built-in encryption or self-hosting?
+      a: Joplin, Standard Notes, Trilium Notes, Logseq, and SiYuan are all open source and let you keep or self-host your entire knowledge base.

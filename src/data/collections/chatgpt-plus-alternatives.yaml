@@ -1,0 +1,49 @@
+title:
+  zh: ChatGPT Plus 本地离线与开源免费替代
+  en: Free Local & Open-Source ChatGPT Plus Alternatives
+description:
+  zh: 10 款开源免费的本地大模型运行器与多模型聊天客户端，支持离线跑 DeepSeek/Qwen/Llama，或自带 API 按量付费，免去每月 20 美元订阅与隐私担忧。
+  en: 10 free local LLM runners and open-source chat clients replacing ChatGPT Plus — run DeepSeek, Qwen, or Llama offline on your own hardware, or connect BYOK APIs with zero monthly fee.
+intro:
+  zh: ChatGPT Plus 一年要花 240 美元，而且你输入的每一段合同、代码和个人日记都要上传到外部服务器。借助如今成熟的开源模型和本地客户端，普通笔记本就能断网运行相当好用的本地大模型；即便需要云端旗舰模型，用开源客户端直连按量付费 API 也常常比固定月租省得多。
+  en: ChatGPT Plus costs $240/year and sends every prompt, draft, and document to remote servers. Today’s open-source local runners let an everyday laptop run capable models completely offline — and when you do want frontier cloud models, open BYOK clients let you pay only for what you use.
+criteria:
+  zh:
+    - 客户端核心功能免费，不强制注册厂商账号。
+    - 支持本机离线运行开源大模型权重，聊天记录留在本地。
+    - 支持导入知识库文档（RAG）或对接多个 OpenAI 兼容 API。
+    - 清晰标注开源协议与硬件显存要求。
+  en:
+    - Free core client with no forced vendor sign-up.
+    - Runs open-weight models locally with conversation history kept on-device.
+    - Supports local document RAG and/or bring-your-own OpenAI-compatible APIs.
+    - Clear license and local hardware requirements per tool.
+tools:
+  - ollama
+  - lm-studio
+  - open-webui
+  - cherry-studio
+  - jan
+  - anythingllm
+  - librechat
+  - chatbox
+  - llama-cpp
+  - sglang
+skills: []
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 零基础新手在自己电脑上跑离线大模型，最省事的组合是什么？
+      a: 图形界面一步到位选 LM Studio 或 Jan（打开应用直接搜模型下载就能聊）；如果想同时兼顾「本地 Ollama 模型 + 各家云端 API + 本地知识库 + MCP 工具」，中文用户首选开源桌面端 Cherry Studio。
+    - q: 想要一个长得最像 ChatGPT 网页版、还能给全家或团队自建共享的界面？
+      a: Open WebUI + Ollama 是目前最成熟的组合：支持多用户权限、文档上传问答、联网搜索和语音对话，Docker 一条命令就能跑在 NAS 或服务器上。
+    - q: 普通 16GB 内存电脑能跑得动离线大模型吗？
+      a: 可以。16GB 内存电脑（尤其是 Apple Silicon Mac 或带 8GB 显存独显的 PC）可以流畅运行 7B～14B 量化版开源模型，处理日常写作、翻译、总结与基础代码问答完全够用。
+  en:
+    - q: What is the easiest beginner setup to run an offline AI chat on my own computer?
+      a: Jan (open source) and LM Studio give you a click-to-download model picker and clean desktop chat with zero terminal work. If you also want BYOK cloud models, local RAG, and MCP tools in one app, pick Cherry Studio.
+    - q: What looks and feels closest to ChatGPT’s web interface for self-hosting?
+      a: Open WebUI paired with Ollama is the gold standard — full ChatGPT-style UI, document uploads, web search, and multi-user support via a single Docker container.
+    - q: Can a normal 16 GB RAM laptop run useful offline models?
+      a: Yes. Modern quantized 7B–14B models run smoothly on 16 GB laptops (especially Apple Silicon or 8 GB+ VRAM GPUs) for writing, summarizing, translation, and everyday coding help.

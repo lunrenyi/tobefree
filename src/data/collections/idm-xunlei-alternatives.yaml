@@ -1,0 +1,48 @@
+title:
+  zh: 迅雷 / IDM 免费无广告下载器替代
+  en: Free IDM & Torrent Downloader Alternatives (No Throttling)
+description:
+  zh: 9 款开源不限速、无广告、无「开会员提速」套路的免费多线程下载器、BT 磁力客户端与视频下载工具。
+  en: 9 open-source, unthrottled download managers, BitTorrent clients, and video downloaders replacing paid IDM and ad-heavy clients.
+intro:
+  zh: Windows 上最知名的多线程下载器 IDM 是收费软件，而国内老牌下载器则充斥着开屏广告、资讯弹窗、捆绑插件和「不开会员就限速」。这里挑出 9 款真正干净的开源替代：既有高颜值现代多线程下载器，也有老牌稳定的 BT 客户端和全网视频抓取神器，装完就能跑满宽带。
+  en: IDM requires a paid license, while many "free" download managers bundle adware, news feeds, or artificial speed caps. These 9 open-source replacements cover multi-threaded HTTP downloads, clean BitTorrent/magnet clients, and command-line video archivers — running at full line speed with zero ads.
+criteria:
+  zh:
+    - 完全免费开源，绝无「会员加速」「试用过期弹窗」。
+    - 不捆绑广告插件、不劫持浏览器主页、不偷偷后台上传。
+    - 支持多线程断点续传、浏览器接管或磁力 BT 下载。
+    - 只指向官方仓库与官方发布页。
+  en:
+    - 100% free and open source — no trial nags or paid "speed boosts".
+    - Zero bundled adware, browser hijacks, or hidden background uploads.
+    - Covers multi-threaded HTTP, browser integration, BitTorrent, and video.
+    - Links strictly to official repositories and releases.
+tools:
+  - ab-download-manager
+  - gopeed
+  - motrix
+  - aria2
+  - qbittorrent
+  - transmission
+  - yt-dlp
+  - unfetch
+  - surge-dl
+skills: []
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 想找最像 IDM 的多线程 HTTP 下载器，选哪个？
+      a: 首选 AB Download Manager 或 Gopeed：两者界面现代、支持多线程分段提速和浏览器扩展自动嗅探接管，完全免费开源且跨平台。
+    - q: 下 BT 种子和磁力链接，彻底替代迅雷选哪个？
+      a: 桌面首选 qBittorrent（开源无广告、功能全、支持限速排程和 RSS 自动追更）；追求极简轻量选 Transmission。
+    - q: 想保存 YouTube、B 站等网页视频和音频用什么？
+      a: yt-dlp 是全球最强的开源命令行媒体下载工具，支持上千个视频网站，配合 FFmpeg 可自动合并高清音视频与字幕。
+  en:
+    - q: Which tool is the closest free replacement for IDM?
+      a: AB Download Manager and Gopeed both offer modern UIs, multi-connection acceleration, queue scheduling, and browser extensions under open-source licenses.
+    - q: What is the cleanest ad-free BitTorrent client?
+      a: qBittorrent is the community gold standard — open source, fast, zero ads, with built-in search and RSS rules. Transmission is great if you prefer a minimal UI.
+    - q: How do I download online videos without sketchy ad-filled converter websites?
+      a: Use yt-dlp locally from your terminal (with FFmpeg) — it supports over a thousand sites cleanly with zero pop-ups or malware.

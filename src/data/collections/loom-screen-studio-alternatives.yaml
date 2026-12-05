@@ -1,0 +1,45 @@
+title:
+  zh: Loom / Screen Studio 免费开源录屏替代
+  en: Free Open-Source Loom & Screen Studio Alternatives
+description:
+  zh: 6 款无水印、不限时长、无需登录云账号的免费开源录屏与 GIF 制作工具，覆盖 Windows、macOS、Linux 全平台。
+  en: 6 open-source, watermark-free screen recorders and GIF editors replacing Loom and Screen Studio across Windows, macOS, and Linux — unlimited length, local files, zero login.
+intro:
+  zh: Loom 免费版限制 5 分钟时长和 25 条视频上限，Screen Studio 则是高价买断/订阅软件。日常录课程、录产品演示、录 Bug 复现动图，其实完全没必要为录屏交月租——这 6 款开源工具按 Windows、macOS、Linux 和场景精准覆盖，录完直接存本地，不限时长不加水印。
+  en: Loom caps free recordings at 5 minutes and 25 videos, while polished desktop recorders charge hefty fees. Whether you are recording tutorials, product demos, or quick bug-report GIFs, these 6 open-source recorders save clean local files with zero time limits or watermarks.
+criteria:
+  zh:
+    - 100% 开源免费，彻底无水印、无 5 分钟时长上限。
+    - 视频与动图直接保存在本机，不强制上传到云端才能分享。
+    - 分别覆盖全功能多轨录屏、macOS 轻量内录、Windows 逐帧 GIF 编辑。
+    - 无需注册任何账号，断网照常录制。
+  en:
+    - 100% open source with zero watermarks or 5-minute limits.
+    - Saves recordings directly on your device with no forced cloud hosting.
+    - Covers multi-track studio capture, native macOS system audio, and frame-by-frame GIFs.
+    - Account-free and completely offline.
+tools:
+  - obs-studio
+  - quickrecorder
+  - kap
+  - screentogif
+  - sharex
+  - flameshot
+skills: []
+featured: false
+added: '2026-12-05'
+faq:
+  zh:
+    - q: macOS 上想轻量录屏还能同时录电脑系统声音，选哪个？
+      a: QuickRecorder。原生 Swift + ScreenCaptureKit 编写，无需装虚拟声卡驱动就能录内录音频、单窗口和画中画摄像头，体积小、零水印；如果偏爱极简菜单栏导 GIF 可选 Kap。
+    - q: Windows 上做产品演示 GIF 或长教程录屏，怎么搭配？
+      a: 短演示和逐帧修剪 GIF 用 ScreenToGif（内置帧编辑器能删停顿帧、加按键提示）；长视频课程、多轨麦克风+桌面声音分轨录制用 OBS Studio；快速截图标注用 ShareX。
+    - q: Linux 跨平台截图标注与录屏用什么？
+      a: 截图标注首选开源跨平台的 Flameshot，录屏首选 OBS Studio（均支持 X11 与 Wayland）。
+  en:
+    - q: What is the cleanest free macOS recorder that captures system audio?
+      a: QuickRecorder uses Apple’s native ScreenCaptureKit to record screens, single windows, and system audio without third-party virtual audio drivers. Kap is another clean MIT-licensed menu-bar option for quick GIFs.
+    - q: What works best on Windows for demo GIFs vs. full tutorials?
+      a: Use ScreenToGif for crisp short demos with built-in frame-by-frame trimming, OBS Studio for full multi-track lectures and tutorials, and ShareX for instant annotated screenshots.
+    - q: Are there open-source options that work smoothly on Linux too?
+      a: Yes — OBS Studio for recording and Flameshot for annotated screenshots both work cleanly across Linux, Windows, and macOS.

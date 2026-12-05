@@ -1,0 +1,48 @@
+title:
+  zh: Figma / Illustrator 免费开源设计替代
+  en: Free Open-Source Figma & Illustrator Alternatives
+description:
+  zh: 7 款免费开源的 UI 原型设计、矢量插画与白板工具，支持自建部署、标准 SVG 与离线编辑，告别 Figma 席位涨价与 Adobe 订阅。
+  en: 7 free UI design, vector illustration, and diagramming alternatives to Figma and Adobe Illustrator — open SVG standards, offline capability, and self-hosting with zero seat fees.
+intro:
+  zh: UI 与矢量设计长期被 Adobe Illustrator 的昂贵订阅和 Figma 的团队席位收费牢牢锁死，一旦停费连自己的设计稿都难顺畅交接。这里把 UI 界面协作、专业矢量排版、免费 Sketch/Figma 文件打开工具以及手绘线框白板一次配齐，个人与小团队都能零成本出图。
+  en: UI and vector design are heavily locked behind Adobe subscriptions and Figma’s per-seat Dev Mode fees. This collection pairs open-source UI prototyping, pro-grade SVG illustration, native offline Figma-file viewers, and fast wireframe whiteboards so solo makers and teams own their design files.
+criteria:
+  zh:
+    - 核心设计与导出功能永久免费，不限制画板数和项目数。
+    - 支持开放标准格式（SVG / PNG / PDF / CSS Token），不怕厂商锁死。
+    - 优先开源、可自建或离线桌面运行，无广告干扰。
+    - 分别覆盖 UI 设计协作、矢量插画与快速线框原型场景。
+  en:
+    - Core design and export tools permanently free with no project caps.
+    - Open file standards (SVG, PNG, PDF, CSS tokens) to prevent vendor lock-in.
+    - Prioritizes open source, self-hosting, or offline desktop apps.
+    - Covers collaborative UI design, vector art, and rapid wireframing.
+tools:
+  - penpot
+  - inkscape
+  - lunacy
+  - quant-ux
+  - excalidraw
+  - tldraw
+  - krita
+skills:
+  - frontend-design
+  - ui-ux-pro-max
+featured: false
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 最接近 Figma、还支持团队自建部署的开源工具是哪款？
+      a: Penpot。它是全球最成熟的开源 UI 设计与原型平台，原生基于 SVG 和 CSS Grid/Flexbox，开发切图导出代码非常顺滑，支持官方免费云版也支持 Docker 私有自建。
+    - q: 替代 Adobe Illustrator 画 Logo、图标和印刷级矢量图选哪个？
+      a: Inkscape。老牌 GPL 开源矢量设计软件，跨平台离线运行，对 SVG 标准支持极深，完全免费商用；如果偏手绘插画和数字绘画则选 Krita。
+    - q: 手头有现成的 `.fig` 或 `.sketch` 文件，不想买付费软件怎么免费离线打开？
+      a: Lunacy（跨平台原生桌面免费无广告）可以直接离线打开并编辑 Sketch 与 Figma 文件，还支持无网使用。
+  en:
+    - q: What is the closest open-source equivalent to Figma?
+      a: Penpot — natively built on open SVG and CSS Flex/Grid layouts, with full prototyping and dev handoff, usable free online or self-hosted via Docker with zero seat fees.
+    - q: Which tool best replaces Adobe Illustrator for logos, icons, and print vectors?
+      a: Inkscape is the long-standing cross-platform open-source vector editor with deep SVG support and commercial freedom; pair it with Krita for digital illustration.
+    - q: What if I just want fast UI wireframes or need to open `.sketch` / `.fig` files offline?
+      a: Excalidraw and tldraw are unbeatable for rapid hand-drawn wireframes, while Lunacy opens and edits Sketch and Figma files natively offline for free.

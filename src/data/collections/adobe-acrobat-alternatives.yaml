@@ -1,0 +1,50 @@
+title:
+  zh: Adobe Acrobat 免费替代方案：阅读、合并、批注与 OCR
+  en: Free Adobe Acrobat Alternatives (Read, Merge, Annotate & OCR)
+description:
+  zh: 10 款真正免费的 Adobe Acrobat 替代工具，覆盖轻量极速阅读、拆分合并、手写批注、扫描件 OCR 与 PDF 转 Markdown，全部本地离线、无水印无订阅。
+  en: 10 genuinely free Adobe Acrobat alternatives for fast reading, merging, splitting, annotation, local OCR, and PDF-to-Markdown conversion — offline, watermark-free, no subscription.
+intro:
+  zh: Adobe Acrobat Pro 按年收高额订阅费，而大多数人平时用到的其实就四件事：快速打开看一眼、把几份 PDF 合并拆分、在上面划重点签名、或者把扫描件转成可搜索文字。这份清单拆解了这四个高频场景的免费无广告替代方案，文件全部在本机处理，不必把合同、简历或证件传到在线网站。
+  en: 'Adobe Acrobat Pro charges a steep yearly subscription when most people only need four jobs: fast viewing, merging/splitting pages, annotating or signing, and running OCR on scans. This guide maps genuinely free, local-first alternatives to each workflow so sensitive contracts and IDs never touch an online PDF converter.'
+criteria:
+  zh:
+    - 文件全部在本地处理，不强制上传到第三方服务器。
+    - 导出与保存不加水印、不限页数、不锁基础功能。
+    - 不强制注册账号，不含弹窗推广与捆绑安装。
+    - 覆盖阅读、合并拆分、批注与 OCR 四个核心 Acrobat 场景。
+  en:
+    - Processes PDFs locally without forcing cloud uploads.
+    - Zero watermarks, page caps, or locked basic saves.
+    - No forced sign-in, pop-up ads, or bundled installers.
+    - Covers reading, merging/splitting, annotating, and OCR.
+tools:
+  - solopdf
+  - stirling-pdf
+  - pdfsam-basic
+  - pdfarranger
+  - okular
+  - sumatra-pdf
+  - xournalpp
+  - ocrmypdf
+  - mineru
+  - docling
+skills:
+  - solopdf-mcp
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 只想快速看 PDF，哪个最轻最快？
+      a: Windows 选 SumatraPDF（秒开、几 MB 体积），跨平台需要批注和表单填写选 Okular。
+    - q: 要把 PDF 合并、拆分、压缩、加密、转图片，选哪个？
+      a: 个人桌面一键操作选 SoloPDF 或 PDFsam Basic / PDF Arranger；如果想要全套 50+ PDF 工具箱并支持团队/NAS 内网使用，选开源自建的 Stirling-PDF。
+    - q: 扫描版 PDF 怎么免费转可搜索文字或 Markdown？
+      a: 保留原版面仅加可搜索文字层用 OCRmyPDF；要把复杂学术论文、公式表格转成干净 Markdown 喂给笔记或大模型，选 MinerU 或 MIT 开源的 Docling。
+  en:
+    - q: What is the fastest lightweight PDF reader to replace Acrobat Reader?
+      a: SumatraPDF on Windows opens huge files almost instantaneously; Okular is the go-to cross-platform choice if you also want rich annotations and form filling.
+    - q: Which tool replaces Acrobat Pro for merging, splitting, and converting PDFs?
+      a: SoloPDF, PDFsam Basic, and PDF Arranger handle everyday desktop page work offline. For a full 50+ operation Swiss Army knife you can self-host locally, pick Stirling-PDF.
+    - q: How do I OCR scanned PDFs without paying Adobe?
+      a: Use OCRmyPDF to embed an invisible searchable text layer while keeping pages identical, or MinerU / Docling to turn complex multi-column PDFs with tables and formulas into clean Markdown.

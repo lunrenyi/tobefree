@@ -1,0 +1,46 @@
+title:
+  zh: Microsoft Office / WPS 无广告免费替代软件
+  en: Free Microsoft Office & WPS Alternatives (Zero Ads)
+description:
+  zh: 7 款无广告、无会员弹窗的免费办公套件与文档排版工具，兼容 docx/xlsx/pptx，彻底告别 WPS 稻壳弹窗与 Office 365 年费订阅。
+  en: 7 ad-free, subscription-free office suites and document tools compatible with DOCX, XLSX, and PPTX — escape Office 365 subscriptions and ad-heavy freemium suites.
+intro:
+  zh: Microsoft 365 按年续费，而国内不少免费办公软件则在启动页、模板栏、PDF 导出和云同步里塞满会员弹窗与广告。如果你需要一份打开就能安安静静写文档、算表格、做汇报、写论文的工具箱，这里按「微软格式兼容性」和「专业排版写作」挑出了真正干净的开源方案。
+  en: Microsoft 365 locks everyday documents behind an annual subscription, while many free commercial suites fill menus with upsells and template ads. Whether you need high DOCX/XLSX fidelity for office collaboration or rock-solid long-form typesetting, these open-source tools stay completely clean and offline-ready.
+criteria:
+  zh:
+    - 完全免费且无开屏广告、无模板推广弹窗。
+    - 文档默认保存在本地硬盘，不强迫登录账号或强制上传云端。
+    - 明确标注对微软 docx/xlsx/pptx 格式的兼容表现。
+    - 全部开源，个人与商业办公均可放心使用。
+  en:
+    - Completely free with zero splash ads or upgrade nags.
+    - Saves files locally by default with no forced cloud sign-in.
+    - Honest notes on DOCX, XLSX, and PPTX compatibility.
+    - Open source and safe for both personal and commercial work.
+tools:
+  - libreoffice
+  - onlyoffice-desktop-editors
+  - typst
+  - scribus
+  - pandoc
+  - drawio
+  - solopdf
+skills: []
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: LibreOffice 和 ONLYOFFICE 哪个更兼容微软 Office 格式？
+      a: 如果经常和用微软 Office 的同事来回改复杂 Word/PPT，ONLYOFFICE 桌面版的界面和 OOXML 排版还原度更接近微软原版；如果重度使用大型电子表格公式、宏和本地稳定性，LibreOffice 的历史沉淀更深厚。
+    - q: 写长篇学术论文、技术标书或简历，有没有比 Word 更好排版的免费工具？
+      a: 推荐 Typst——比 LaTeX 上手简单得多、毫秒级实时预览，彻底告别 Word 改一行字全篇版式崩掉的噩梦。
+    - q: WPS 里的流程图和 PDF 编辑功能用什么免费替代？
+      a: 画流程图、架构图用开源离线的 draw.io；处理 PDF 合并、批注与转换用 SoloPDF 或 Stirling-PDF，全套零会员费。
+  en:
+    - q: Between LibreOffice and ONLYOFFICE, which has better Microsoft Office compatibility?
+      a: ONLYOFFICE Desktop Editors closely mirrors Microsoft’s ribbon UI and OOXML rendering when exchanging complex DOCX/PPTX files. LibreOffice shines for heavy spreadsheets, offline durability, and broader legacy format support.
+    - q: Is there a cleaner free alternative to Word for theses, resumes, or technical papers?
+      a: Typst compiles in milliseconds with clean markup and publication-grade typography — far easier to learn than LaTeX and immune to Word’s layout breakage.
+    - q: What replaces Visio diagrams and built-in PDF tools?
+      a: Pair draw.io for offline flowcharts and architecture diagrams with SoloPDF for local PDF tasks.

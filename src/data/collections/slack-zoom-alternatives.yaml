@@ -1,0 +1,47 @@
+title:
+  zh: Slack / Zoom / Teams 免费开源团队沟通与会议替代
+  en: Free Open-Source Slack & Zoom Alternatives
+description:
+  zh: 8 款不限 90 天消息历史、不限 40 分钟会议时长的开源团队聊天与视频会议工具，支持免注册开会或团队私有化自建。
+  en: 8 open-source team chat and video meeting alternatives to Slack, Zoom, and Teams — no 90-day message deletion, no 40-minute meeting cutoffs, self-hostable and private.
+intro:
+  zh: Slack 免费版只保留 90 天历史消息，Zoom 免费版开满 40 分钟强制踢人，商业 IM 还会把整个公司的沟通沉淀锁在厂商云里。这 8 款开源沟通与视频会议工具既支持免费使用，也支持一条 Docker 命令私有化自建：历史消息永久留存、视频会议不限时、甚至打开链接免注册就能开会。
+  en: Slack hides messages older than 90 days on its free plan, and Zoom cuts group calls at 40 minutes. These 8 open-source chat and conferencing tools keep your full history forever, remove meeting timers, and let teams self-host or spin up account-free browser calls in seconds.
+criteria:
+  zh:
+    - 100% 开源，不删除历史消息、不设 40 分钟视频会议上限。
+    - 支持私有服务器自建或端到端加密，沟通数据归团队所有。
+    - 覆盖类似 Slack 的话题聊天、类似 Discord 的语音社区和免登录视频会议。
+    - 无广告、无数据画像变现。
+  en:
+    - 100% open source with unlimited message history and no 40-minute call cutoffs.
+    - Self-hostable and/or end-to-end encrypted so your team owns its conversations.
+    - Covers threaded team chat, voice channels, and instant browser video meetings.
+    - Zero ads or data monetization.
+tools:
+  - zulip
+  - mattermost
+  - rocketchat
+  - element
+  - jitsi-meet
+  - jami
+  - revolt
+  - mumble
+skills: []
+featured: false
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 只想免注册发个链接立刻开不限时的视频会议，替代 Zoom 选哪个？
+      a: Jitsi Meet。直接浏览器打开建房、分享链接就能多人高清视频与共享屏幕，无 40 分钟限制，也支持公司用 Docker 自建在内网里。
+    - q: 替代 Slack 做远程团队文字协作，Mattermost、Zulip 和 Element 怎么选？
+      a: 界面和习惯最像 Slack 选 Mattermost 或 Rocket.Chat；需要高度有序的「话题线程」防止群聊刷屏选 Zulip（很多顶级开源社区如 Rust/Python 都在用）；看重跨组织联邦互通与端到端加密选基于 Matrix 协议的 Element。
+    - q: 需要超低延迟语音开黑或纯语音团队频道，替代 Discord/Teamspeak 选哪个？
+      a: 纯低延迟加密语音选老牌开源的 Mumble；想要接近 Discord 的文字+语音频道自建社区选 Revolt。
+  en:
+    - q: What is the fastest free Zoom replacement with no 40-minute cutoff?
+      a: Jitsi Meet runs directly in the browser with screen sharing and no session timer — and teams can self-host it on their own server in minutes.
+    - q: Between Mattermost, Zulip, and Element, which best replaces Slack?
+      a: Mattermost and Rocket.Chat feel closest to Slack’s classic layout; Zulip excels at structured topic threading for async engineering teams; Element (Matrix) adds federation and default end-to-end encryption.
+    - q: What works best for low-latency voice channels without Discord?
+      a: Mumble offers ultra-low-latency encrypted voice with minimal overhead, while Revolt provides a self-hostable Discord-style community experience.

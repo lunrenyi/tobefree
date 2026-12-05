@@ -1,0 +1,45 @@
+title:
+  zh: Postman 免费离线开源 API 调试替代
+  en: Free Offline Open-Source Postman Alternatives
+description:
+  zh: 6 款拒绝强制云登录的开源 API 调试与抓包工具，接口集合直接以纯文本文件存进 Git 仓库，断网可用、团队免费共享。
+  en: 6 open-source, offline-first alternatives to Postman — store API collections as plain files in Git with zero forced cloud login or team seat paywalls.
+intro:
+  zh: Postman 强制要求登录云账号、把接口集合同步到厂商服务器，并不断收紧免费版的本地 Scratch Pad 与团队协作人数限制，让无数后端与前端开发者苦不堪言。这批开源替代把「本地离线优先 + Git 友好」还给了开发者：不用登录、不限集合数量、内网断网照常调试。
+  en: 'Postman’s forced cloud sign-in, removal of offline Scratch Pad workflows, and tight team limits pushed developers to look elsewhere. These open-source tools restore local-first API debugging: no account wall, plain-file collections versioned straight in Git, and full offline operation.'
+criteria:
+  zh:
+    - 无需登录云账号，彻底离线可用。
+    - 支持导入已有 Postman Collection / OpenAPI 规范，迁移成本低。
+    - 接口用例与环境变量留在本机或 Git 仓库，不强制上传。
+    - 开源免费，无团队人数收费墙。
+  en:
+    - Zero mandatory cloud account; works completely offline.
+    - Imports existing Postman Collections and OpenAPI specs smoothly.
+    - Collections and secrets stay on disk or in your own Git repo.
+    - Open source with no per-seat paywalls for sharing collections.
+tools:
+  - bruno
+  - hoppscotch
+  - yaak
+  - mitmproxy
+  - cyberchef
+  - devtoys
+skills: []
+featured: false
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 团队想把 API 集合放进 Git 一起协作，彻底替代 Postman 选哪个？
+      a: Bruno。它把每条接口存成干净的纯文本 `.bru` 文件，直接放在代码仓库里随 PR 评审同步，免账号、免云同步费，还支持直接导入 Postman 导出文件。
+    - q: 想要颜值极高、原生活泼快速的桌面客户端选哪个？
+      a: Yaak（Insomnia 原作者用 Rust + Tauri 打造，开源轻量，支持 REST、GraphQL、gRPC、WebSocket 和 SSE）；如果偏好浏览器网页版或团队自建，选 Hoppscotch。
+    - q: 需要抓包拦截修改 HTTPS 请求、编解码 JWT/Base64 搭配什么？
+      a: 抓包用开源的 mitmproxy，本地离线的 JWT 解析、JSON 格式化、编解码用 CyberChef 或 DevToys。
+  en:
+    - q: Which tool is best for Git-based API collections without Postman’s cloud?
+      a: Bruno stores every request as a readable `.bru` file right inside your Git repository, supports direct Postman collection imports, and needs zero sign-up.
+    - q: What if I want a super fast native desktop UI or a self-hosted web client?
+      a: Pick Yaak (built in Rust/Tauri by the original creator of Insomnia) for a snappy native REST/GraphQL/gRPC/SSE client, or Hoppscotch for a fast web/self-hosted API workspace.
+    - q: What pairs well for HTTPS traffic inspection and payload decoding?
+      a: Use mitmproxy to inspect and replay live HTTP/HTTPS traffic locally, and CyberChef or DevToys for offline JWT, Base64, and JSON utilities.

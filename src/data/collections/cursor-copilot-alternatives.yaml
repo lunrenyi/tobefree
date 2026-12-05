@@ -1,0 +1,53 @@
+title:
+  zh: Cursor / GitHub Copilot 免费开源 AI 编程替代
+  en: Free Open-Source Cursor & GitHub Copilot Alternatives
+description:
+  zh: 11 款开源免费的 AI 编程编辑器、VS Code 插件与终端 Coding Agent，支持自带 API Key 或接本机 Ollama 模型，彻底摆脱每月 20 美元固定订阅。
+  en: 11 free, open-source AI coding editors, IDE extensions, and terminal coding agents replacing Cursor and GitHub Copilot — bring your own API key or run local Ollama models.
+intro:
+  zh: Cursor Pro 和 GitHub Copilot 每月固定收订阅费，还有看不清的请求配额限制。开源 AI 编程生态现在已经非常成熟：无论你是想在 VS Code / VSCodium 里装开源 Agent 插件，还是直接在终端用命令行 Coding Agent 自动读仓改代码，或者完全离线接本地模型，这 11 款工具都能零订阅费上手。
+  en: Cursor Pro and GitHub Copilot lock you into monthly subscriptions and opaque fast-request quotas. The open-source AI coding stack now rivals them across IDE extensions, forked editors, and terminal agents — letting you pay raw API rates, use free tiers, or run models completely offline via Ollama.
+criteria:
+  zh:
+    - 客户端或插件本体完全开源，不收额外软件订阅费。
+    - 支持自由切换模型（BYOK 自带 API Key、免费额度或本地 Ollama/vLLM）。
+    - 支持 MCP 协议或本地沙箱执行，代码权限与数据流向清晰可控。
+    - 明确区分软件免费与云端模型 API 费用。
+  en:
+    - Open-source client or extension with zero software subscription fee.
+    - 'Model-agnostic: bring your own API key, use free tiers, or run local Ollama/vLLM.'
+    - Supports MCP or sandboxed execution with clear privacy boundaries.
+    - Transparent distinction between free software and optional cloud token costs.
+tools:
+  - cline
+  - roo-code
+  - aider
+  - opencode
+  - openhands
+  - continue
+  - goose
+  - gemini-cli
+  - codex-cli
+  - tabby
+  - void-editor
+skills:
+  - awesome-copilot
+  - antfu-skills
+  - supabase-agent-skills
+featured: true
+added: '2026-12-05'
+faq:
+  zh:
+    - q: 习惯在 VS Code 里用图形界面让 AI 改整个项目，选哪个？
+      a: 首选 Cline 或它的增强分支 Roo Code：MIT/Apache 开源，直接在侧边栏读文件、跑终端命令、看 Diff 确认，支持几乎所有云端和本地模型；如果想要独立编辑器形态可看 Void Editor，想要类似 Copilot 的行内自动补全选 Continue 或自建 Tabby。
+    - q: 终端里有没有免费好用的开源 Coding Agent？
+      a: OpenCode、Aider、Goose、OpenAI Codex CLI 和 Google Gemini CLI 都是高星开源终端 Agent：其中 Gemini CLI 自带免费个人额度，Codex CLI 和 OpenCode 支持直连本机 Ollama，OpenHands 还默认在 Docker 沙箱里隔离执行。
+    - q: 完全一分钱不花、纯离线写代码可行吗？
+      a: 可行：本机用 Ollama 跑 Qwen2.5-Coder / DeepSeek 等开源代码模型，前端接 Continue、Cline 或 OpenCode，全链路零成本且代码不出内网，代价是复杂跨文件重构能力仍弱于顶级云端模型。
+  en:
+    - q: What is the closest open-source alternative inside VS Code?
+      a: Cline and Roo Code give full agentic multi-file editing, terminal execution, and diff review inside VS Code/VSCodium with any model provider. Add Continue or self-hosted Tabby for inline tab autocomplete.
+    - q: Which terminal coding agents are open source?
+      a: OpenCode, Aider, Goose, OpenAI Codex CLI, and Google Gemini CLI are all Apache/MIT open source. Gemini CLI offers a free personal tier, while OpenCode, Aider, and Codex CLI can point straight to local Ollama or vLLM.
+    - q: Can I code with AI 100% free and offline?
+      a: Yes — pair local Ollama with a strong open coding model and connect Continue, Cline, or OpenCode. Zero token fees and complete code privacy, bounded only by your local RAM/GPU.
