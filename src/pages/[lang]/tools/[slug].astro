@@ -241,7 +241,12 @@ const jsonLd = [
             </>
           )}
         </dl>
-        <EmbedBadge lang={lang} name={d.name} pageUrl={abs(localizedPath(lang, `tools/${tool.id}`))} />
+        <EmbedBadge
+          lang={lang}
+          name={d.name}
+          pageUrl={abs(localizedPath(lang, `tools/${tool.id}`))}
+          yamlPath={`src/data/tools/${tool.id}.yaml`}
+        />
       </aside>
     </div>
 

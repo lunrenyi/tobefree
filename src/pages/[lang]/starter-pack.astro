@@ -118,9 +118,12 @@ const linuxCount = resolvedApps.filter((a) => a.flatpak).length;
 
 const clientPayload = {
   lang,
+  siteUrl: SITE.url,
   apps: resolvedApps.map((a) => ({
     slug: a.slug,
     name: a.name,
+    tagline: a.tagline,
+    url: abs(a.href),
     winget: a.winget || '',
     brewCask: a.brewCask || '',
     brewFormula: a.brewFormula || '',
@@ -279,6 +282,15 @@ const clientPayload = {
               {lang === 'zh' ? '🔗 分享我的清单' : '🔗 Share Pack URL'}
             </button>
           </div>
+          <button
+            type="button"
+            class="btn btn-ghost full dock-md-btn"
+            id="sp-copy-md"
+            data-label={lang === 'zh' ? '📝 复制 Markdown 装机单（贴 README / 博客）' : '📝 Copy Markdown Stack (for README / /uses)'}
+            data-copied={lang === 'zh' ? '✓ Markdown 清单已复制' : '✓ Markdown Stack Copied'}
+          >
+            {lang === 'zh' ? '📝 复制 Markdown 装机单（贴 README / 博客）' : '📝 Copy Markdown Stack (for README / /uses)'}
+          </button>
         </div>
 
         <p class="dock-note">
@@ -650,6 +662,10 @@ const clientPayload = {
     font-size: 0.83rem;
     padding: 0.58rem 0.75rem;
   }
+  .dock-md-btn {
+    font-size: 0.82rem;
+    padding: 0.54rem 0.75rem;
+  }
   .btn.copied {
     background: var(--green) !important;
     border-color: var(--green) !important;
@@ -707,6 +723,8 @@ const clientPayload = {
   interface AppItem {
     slug: string;
     name: string;
+    tagline: string;
+    url: string;
     winget: string;
     brewCask: string;
     brewFormula: string;
@@ -714,6 +732,7 @@ const clientPayload = {
   }
   interface Payload {
     lang: 'zh' | 'en';
+    siteUrl: string;
     apps: AppItem[];
     presets: Record<string, string[]>;
   }
@@ -739,6 +758,7 @@ const clientPayload = {
     const copyCmdBtn = document.getElementById('sp-copy-cmd') as HTMLButtonElement | null;
     const downloadBtn = document.getElementById('sp-download') as HTMLButtonElement | null;
     const shareBtn = document.getElementById('sp-share') as HTMLButtonElement | null;
+    const copyMdBtn = document.getElementById('sp-copy-md') as HTMLButtonElement | null;
 
     type OS = 'win' | 'mac' | 'linux';
     let currentOs: OS = 'win';
@@ -851,6 +871,42 @@ const clientPayload = {
       return url.toString();
     }
 
+    function buildMarkdown(os: OS, items: AppItem[]): string {
+      const shareUrl = buildShareUrl();
+      const cmd = buildCommand(os, items);
+      const osLabel = os === 'win' ? 'Windows (winget)' : os === 'mac' ? 'macOS (Homebrew)' : 'Linux (Flatpak)';
+      const langShell = os === 'win' ? 'powershell' : 'bash';
+      const list = items.map((a) => `- **[${a.name}](${a.url})** — ${a.tagline}`).join('\n');
+      if (isZh) {
+        return [
+          `### 我的 ${osLabel} 免费无广告装机清单（共 ${items.length} 款）`,
+          '',
+          list,
+          '',
+          '一键安装命令：',
+          '',
+          '```' + langShell,
+          cmd,
+          '```',
+          '',
+          `> 清单生成与一键定制：[To Be Free 装机生成器](${shareUrl})`,
+        ].join('\n');
+      }
+      return [
+        `### My Ad-Free ${osLabel} Starter Stack (${items.length} apps)`,
+        '',
+        list,
+        '',
+        'One-liner install command:',
+        '',
+        '```' + langShell,
+        cmd,
+        '```',
+        '',
+        `> Customize or fork this stack on [To Be Free Starter Pack](${shareUrl})`,
+      ].join('\n');
+    }
+
     function render() {
       const q = (searchInput?.value || '').trim().toLowerCase();
       let visibleTotal = 0;
@@ -915,6 +971,7 @@ const clientPayload = {
       if (copyCmdBtn) copyCmdBtn.disabled = items.length === 0;
       if (downloadBtn) downloadBtn.disabled = items.length === 0;
       if (shareBtn) shareBtn.disabled = items.length === 0;
+      if (copyMdBtn) copyMdBtn.disabled = items.length === 0;
     }
 
     async function copyText(text: string, btn: HTMLButtonElement) {
@@ -1004,6 +1061,12 @@ const clientPayload = {
       const url = buildShareUrl();
       window.history.replaceState(null, '', url);
       copyText(url, shareBtn);
+    });
+
+    copyMdBtn?.addEventListener('click', () => {
+      const items = activeSelected();
+      if (!items.length || !copyMdBtn) return;
+      copyText(buildMarkdown(currentOs, items), copyMdBtn);
     });
 
     // Init from URL params or default OS + Everyday preset

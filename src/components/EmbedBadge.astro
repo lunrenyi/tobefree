@@ -6,13 +6,15 @@ interface Props {
   lang: Lang;
   name: string;
   pageUrl: string;
+  yamlPath?: string;
 }
 
-const { lang, name, pageUrl } = Astro.props;
+const { lang, name, pageUrl, yamlPath } = Astro.props;
+const editUrl = yamlPath ? `${SITE.repo}/edit/main/${yamlPath}` : `${SITE.repo}/issues/new`;
 const badgeLight = `${SITE.url}/badge.svg`;
 const badgeDark = `${SITE.url}/badge-dark.svg`;
 const badgeCompact = `${SITE.url}/badge-compact.svg`;
-const altText = `Listed on To Be Free — ${name}`;
+const altText = `Listed on To Be Free — ${name} (Free · Ad-Free · No Tracking)`;
 
 const mdLight = `[![${altText}](${badgeLight})](${pageUrl})`;
 const mdDark = `[![${altText}](${badgeDark})](${pageUrl})`;
@@ -27,17 +29,17 @@ const copyHtmlLabel = lang === 'zh' ? '复制 HTML' : 'Copy HTML';
 const copiedLabel = lang === 'zh' ? '已复制' : 'Copied';
 ---
 
-<details class="embed-badge" data-embed-badge>
+<details class="embed-badge" data-embed-badge open>
   <summary class="embed-summary">
-    <span>🏷️ {lang === 'zh' ? '开发者徽章（嵌入 README）' : 'Maker Badge (for README)'}</span>
+    <span>🏷️ {lang === 'zh' ? '维护者联动 · 零追踪徽章' : 'For Maintainers · Clean Badge'}</span>
     <span class="chev" aria-hidden="true">▾</span>
   </summary>
 
   <div class="embed-body">
     <p class="embed-hint">
       {lang === 'zh'
-        ? `如果你是 ${name} 的维护者，可以把这枚无追踪 SVG 徽章放进 GitHub README 或官网：`
-        : `Maintain ${name}? Embed this zero-tracking SVG badge in your GitHub README or site:`}
+        ? `你是 ${name} 的作者或维护者？可以把这枚无追踪 SVG 徽章放进 README，向用户展示已通过「真免费 · 无广告 · 零追踪」核验：`
+        : `Maintain ${name}? Show users it passed our Free · Ad-Free · No Tracking check with this zero-tracking SVG badge:`}
     </p>
 
     <div class="embed-variants" role="tablist" aria-label={lang === 'zh' ? '徽章样式' : 'Badge style'}>
@@ -65,11 +67,14 @@ const copiedLabel = lang === 'zh' ? '已复制' : 'Copied';
       </button>
     </div>
 
-    <p class="embed-supporter">
+    <div class="embed-links">
       <a href={localizedPath(lang, 'supporters')}>
-        {lang === 'zh' ? '挂上徽章或推荐本站可申请登上支持者榜 →' : 'Share or embed to join the Supporters Wall →'}
+        {lang === 'zh' ? '挂徽章或分享后可登上支持者榜 →' : 'Embed or share to join Supporters Wall →'}
       </a>
-    </p>
+      <a href={editUrl} target="_blank" rel="noopener">
+        {lang === 'zh' ? '信息有误？在 GitHub 更新本条目 ↗' : 'Spot outdated info? Edit on GitHub ↗'}
+      </a>
+    </div>
   </div>
 </details>
 
@@ -179,15 +184,18 @@ const copiedLabel = lang === 'zh' ? '已复制' : 'Copied';
     border-color: transparent;
     color: var(--green);
   }
-  .embed-supporter {
+  .embed-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
     font-size: 0.78rem;
   }
-  .embed-supporter a {
+  .embed-links a {
     color: var(--text-soft);
     text-decoration: underline;
     text-underline-offset: 2px;
   }
-  .embed-supporter a:hover {
+  .embed-links a:hover {
     color: var(--accent-ink);
   }
 </style>

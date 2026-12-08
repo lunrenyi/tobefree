@@ -31,3 +31,6 @@ Thumbs.db
 
 # browser automation artifacts
 .playwright-mcp/
+
+# local developer outreach lists (never commit third-party contact info)
+.outreach/

@@ -14,7 +14,8 @@
     "admin": "node tools/admin.mjs",
     "cli": "node tools/cli.mjs",
     "mcp": "node tools/mcp-server.mjs",
-    "indexnow": "node tools/indexnow.mjs"
+    "indexnow": "node tools/indexnow.mjs",
+    "outreach": "node tools/outreach-scan.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.2.1",
