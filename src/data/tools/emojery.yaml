@@ -1,0 +1,56 @@
+name: Emojery
+accent: '#F59E0B'
+initials: EM
+category: browser
+price: free
+license: GPL-3.0
+website: https://emojery.app
+download: https://github.com/khasky/emojery#install
+repo: https://github.com/khasky/emojery
+featured: false
+popular: false
+selfMade: false
+added: '2026-12-09'
+tags:
+  - 浏览器扩展
+  - Emoji
+  - 表情反应
+  - 开源
+  - 隐私
+  - browser-extension
+platforms:
+  - web
+badges:
+  - open-source
+  - no-ads
+  - no-tracking
+  - cross-platform
+tagline:
+  zh: 为 GitHub、YouTube、Reddit 等站点原生点赞旁加上 600+ 开源可验证 Emoji 表情反应
+  en: Open-source browser extension adding 600+ verifiable emoji reactions beside Likes, Stars and upvotes
+description:
+  zh: GPL-3.0 开源浏览器扩展，在 GitHub、GitLab、YouTube、Reddit、Amazon、X、IMDb 等站点的点赞或星标旁嵌入独立的 600+ Emoji 反应层，支持 26 种语言搜索与深浅色主题自适应，所有公开计数均可通过开源工具独立复算验证。
+  en: A GPL-3.0 browser extension that places a 600+ emoji reaction palette beside native Like, Star and upvote buttons on GitHub, GitLab, YouTube, Reddit, Amazon, X and more — with 26-language search, auto light/dark theming, and publicly auditable counts.
+review:
+  zh: |-
+    GPL-3.0 开源协议，支持 Chrome、Firefox、Edge 及各类 Chromium 衍生浏览器，完全免费、无付费档、无广告、无第三方追踪，依靠捐赠维持运营。
+
+    大多数网站只给用户提供「点赞」「星标」或「顶/踩」这几种单一反应。Emojery 在网页原有按钮旁叠加了一层独立的完整 Emoji 反应面板：内置 600+ 个 Noto Emoji，支持 26 种语言关键词检索（输中文、英文或日文都能找到对应表情），也能按站点单独开关，甚至可以设置点选正向/负向 Emoji 时顺带触发原站点的点赞或踩。
+
+    技术上最值得称道的是它的防刷与透明机制：每条反应在本地设备签名后以化名写入公开的只追加日志，约每 30 分钟锚定到 Sigstore Rekor 并镜像至公开 GitHub 仓库与 Software Heritage，任何人都可用开源工具 `npx @emojery/verifier` 独立复算公开总数。
+
+    要说清楚的：
+
+    - 查看全站反应计数无需登录，但提交自己的 Emoji 反应时需要使用个人 Google、Apple 或 Microsoft 账号登录一次（用于一账号一票防刷，公开日志中仅显示化名，不暴露真实姓名或邮箱）。
+    - 你的个人反应历史默认保存在本地浏览器，支持检索与单文件导出迁移；跨用户的公开计数依赖项目方维护的公共日志与同步服务。
+  en: |-
+    Licensed under GPL-3.0 for Chrome, Firefox, Edge and Chromium-based browsers. Completely free with no paid tier, no ads, and no third-party trackers, funded solely by donations.
+
+    Most platforms reduce expression to a single Like, Star or upvote button. Emojery layers an independent 600+ Noto Emoji reaction picker right beside each site's native controls on GitHub, GitLab, YouTube, Reddit, Amazon, X, Threads, IMDb and more — complete with 26-language keyword search, per-site toggles, adaptive light/dark styling, and optional auto-pressing of the site's native Like/Dislike button.
+
+    What sets it apart is its verifiable anti-spam architecture: reactions are signed on your device, published under a pseudonym to a public append-only log anchored roughly every 30 minutes to Sigstore Rekor, mirrored to GitHub and archived by Software Heritage. Anyone can recount the public totals independently with the open-source verifier (`npx @emojery/verifier`).
+
+    Worth noting:
+
+    - Reading reaction counts requires no account, while submitting a reaction requires signing in once with a personal Google, Apple or Microsoft account (one reaction per person to prevent bot padding; the public log records only a pseudonym, never your name or email).
+    - Your own reaction history stays local on your device and can be exported as a single file, while shared public counts depend on Emojery's public log and backend servers.
