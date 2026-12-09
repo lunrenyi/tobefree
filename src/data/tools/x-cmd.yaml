@@ -3,7 +3,7 @@ accent: "#0284C7"
 initials: XC
 category: dev
 price: free
-license: MIT
+license: Apache-2.0
 website: https://x-cmd.com
 download: https://x-cmd.com/start/
 repo: https://github.com/x-cmd/x-cmd
